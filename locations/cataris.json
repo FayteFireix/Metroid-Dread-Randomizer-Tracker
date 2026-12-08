@@ -1,0 +1,1088 @@
+[
+	// Cataris
+	{
+		"name": "Cataris",
+		"chest_opened_img": "images/item_sphere.png",
+		"children": [
+		{
+			"name": "Rooms",
+			"children": [
+			{
+				"name": "Above Z-57 Fight",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Above Z-57 Missile Pack",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4858,
+						"y": 3385
+					},
+					{
+						"map": "cataris",
+						"x": 996,
+						"y": 721
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						
+						
+						"@area/daipurcat, $OpenGrapple, [varia], screw, morph",
+						"@area/ghaoracat, varia, kraid, diffusion, morph, screw, $OpenGrapple",
+						"@area/ghaoracat, varia, wave, morph, screw, $OpenGrapple",
+						"@area/ghaoracat, varia, morph, pbomb, screw, $OpenGrapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Z-57 Arena",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Z-57 Arena",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4908,
+						"y": 3459
+					},
+					{
+						"map": "cataris",
+						"x": 1050,
+						"y": 790
+						
+					}
+					],
+					"sections": [
+					{
+						"name": "Reward",
+						"chest_unopened_img": "images/dna.png",
+						"capture_item": true,
+						"access_rules": [
+						"thex, @tech/chute"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Defeat Z-57",
+						"chest_unopened_img": "images/z57.png",
+						"capture_item": false,
+						"hosted_item": "z57",
+						"access_rules": [ 
+						"thex, @tech/chute" 
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Dairon Transport Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Dairon Transport Missile Pack",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4946,
+						"y": 2705
+					},
+					{
+						"map": "cataris",
+						"x": 1091,
+						"y": 41
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/arttracat, cpumpn, @tech/vert, $OpenCharge, speed",
+							"@area/arttracat, cpumpn, magnet, $OpenCharge, speed",
+							"@area/artredcat, cpumpn, grappgle, $OpenCharge, speed",
+							"@area/daitracat, speed",
+							"@area/ghaoracat, cpump4, speed, varia, @tech/advwall, kraid, diffuison, $OpenGrapple, $OpenCharge, @tech/laybomb",
+							"@area/ghaoracat, cpump4, speed, varia, @tech/advwall, wave, @tech/laybomb, $OpenGrapple, $OpenCharge",
+							"@area/ghaoracat, cpump4, speed, varia, @tech/advwall, @tech/laybomb, pbomb, $OpenGrapple, $OpenCharge",
+							"@area/ghaoracat, cpump4, speed, varia, @tech/advwall, space, $OpenCharge, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Diffusion Beam Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Diffusion Beam",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4283,
+						"y": 3393
+					},
+					{
+						"map": "cataris",
+						"x": 415,
+						"y": 720
+					}
+					],
+					"sections": [
+					{
+						"name": "Diffusion Beam",
+						"chest_unopened_img": "images/diffusion.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/artredcat, $OpenGrapple, varia, wave",
+						"@area/artredcat, $OpenMissile, varia, kraid, grapple",
+						"@area/artredcat, $OpenMissile, varia, kraid, magnet",
+						"@area/artredcat, $OpenMissile, varia, kraid, @tech/advwall",
+						"@area/artredcat, $OpenMissile, varia, kraid, @tech/ibj",
+						"{@area/daipurcat, wave}",
+						"@area/daipurcat, $OpenMissile, diffusion, morph",
+						"@area/artredcat, $OpenAccess, $OpenMissile, morph, varia, wave",
+						"@area/artredcat, @tech/laybomb, varia, wave",
+						"@area/ghaoracat, varia, morph, kraid, $OpenMissile",
+						"@area/ghaoracat, varia, morph, kraid, diffusion",
+						"@area/ghaoracat, varia, morph, wave",
+						"@area/ghaoracat, varia, morph, diffusion, pbomb",
+						"@area/ghaoracat, varia, morph, diffusion, $OpenMissile",
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Under Kraid",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4320,
+						"y": 3415
+					},
+					{
+						"map": "cataris",
+						"x": 461,
+						"y": 746
+					}
+					],
+					"sections": [
+					{
+						"name": "Under Kraid Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{@area/artredcat, $OpenAccess, morph, wave, varia}",
+						"{@area/artredcat, @tech/laybomb, wave, varia}",
+						"@area/artredcat, $OpenGrapple, bomb, grapple, varia, [gravity]",
+						"@area/artredcat, kraid, bomb, grapple, varia, [gravity]",
+						"{@area/daipurcat, wave}",
+						"{@area/ghaoracat, varia, morph, kraid, $OpenMissile}",
+						"@area/ghaoracat, varia, @tech/laybomb, kraid, $OpenMissile, gravity",
+						"{@area/ghaoracat, varia, morph, kraid, diffusion}",
+						"@area/ghaoracat, varia, @tech/laybomb, kraid, diffusion, gravity",
+						"{@area/ghaoracat, varia, morph, wave}",
+						"@area/ghaoracat, varia, @tech/laybomb, kraid, wave, gravity",
+						"{@area/ghaoracat, varia, morph, pbomb, diffusion}",
+						"@area/ghaoracat, varia, @tech/laybomb, pbomb, diffusion, gravity"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},			
+			{
+				"name": "Double Obsydomithon Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Double Obsydomithon Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5281,
+						"y": 2833
+					},
+					{
+						"map": "cataris",
+						"x": 1422,
+						"y": 165
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"varia, @tech/advwall, wide, @tech/laybomb",
+							"{@area/artredcat, @tech/laybomb, $OpenCharge, varia, emmi3, @tech/advwall, wave}",
+							"{@area/artredcat, @tech/laybomb, cpump2, varia, emmi3, @tech/advwall, wave}",
+							"{@area/arttracat, $OpenCharge, cpump1, morph, @tech/advwall, varia}",
+							"{@area/arttracat, $OpenCharge, cpump1, morph, magnet, varia}",
+							"{@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge, @tech/advwall}",
+							"@area/ghaoracat, @tech/laybomb, wide varia, wave, morph, $OpenGrapple, $OpenCharge, @tech/advwall",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "E.M.M.I.-03MB",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Green EMMI",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4416,
+						"y": 2878
+					},
+					{
+						"map": "cataris",
+						"x": 556,
+						"y": 216
+					}
+					],
+					"sections": [
+					{
+						"name": "Defeat Green EMMI",
+						"chest_unopened_img": "images/emmi3.png",
+						"capture_item": true,
+						"hosted_item": "emmi3",
+						"access_rules": [ 
+						"@area/artredcat, $OpenAccess, morph, magnet, $OpenWide",
+						"@area/artredcat, $OpenAccess, morph, space, $OpenWide",
+						"@area/artredcat, @tech/laybomb, magnet, $OpenWide",
+						"@area/artredcat, @tech/laybomb, space, $OpenWide",
+						"@area/ghaoracat, varia, magnet, $OpenWide",
+						"@area/ghaoracat, varia, space, $OpenWide",
+						"@area/ghaoracat, varia, grapple, morph, $OpenWide"
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Exits West",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Exits West",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4352,
+						"y": 3019
+					},
+					{
+						"map": "cataris",
+						"x": 491,
+						"y": 353
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/artredcat, morph}",
+							"@area/artredcat, @tech/shutter, morph, @tech/vert",
+							"@area/artredcat, $OpenAccess, morph, grapple, [magnet]",
+							"@area/artredcat, $OpenAccess, morph, grapple, [space]",
+							"@area/artredcat, $OpenAccess, morph, magnet",
+							"@area/artredcat, $OpenAccess, morph, space",
+							"{@area/arttracat, cpump1, cpump3, @tech/advwall, $OpenCharge, $OpenCloak}",
+							"@area/arttracat, cpump1, cpump3, @tech/advwall, $OpenCharge, $OpenCloak, morph",
+							"{@area/ghaoracat, varia, magnet}",
+							"@area/ghaoracat, varia, magnet, morph",
+							"{@area/ghaoracat, varia, space}",
+							"@area/ghaoracat, varia, space, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Hidden Missile Room",
+				"access_rules": [ "morph" ],
+				"children": [
+				{
+					"name": "EMMI Zone Hidden Missile Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5014,
+						"y": 3019
+					},
+					{
+						"map": "cataris",
+						"x": 1160,
+						"y": 354
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|cat|sav|e, morph}",
+							"$IsStart|cat|sav|e, morph, grapple",
+							"$IsStart|cat|sav|e, @tech/advwall, morph",
+							"$IsStart|cat|sav|e, @tech/vert, morph",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, spin",
+							"{@area/artredcat, emmi3, morph}",
+							"@area/artredcat, emmi3, morph, grapple",
+							"@area/artredcat, emmi3, morph, magnet",
+							"@area/artredcat, emmi3, @tech/advwall, morph",
+							"@are/artredcat, emmi3, @tech/vert, morph",
+							"@area/artblucat, morph, @tech/shutter, $OpenCharge, magnet",
+							"@area/artblucat, morph, @tech/shutter, $OpenCharge, grapple",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, morph, grapple",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, morph, magnet",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, morph, @tech/advwall",
+							"@area/ghaoracat, varia, wave, $OpenGrapple, $OpenCharge, morph, grapple",
+							"@area/ghaoracat, varia, wave, $OpenGrapple, $OpenCharge, morph, magnet",
+							"@area/ghaoracat, varia, wave, $OpenGrapple, $OpenCharge, morph, @tech/advwall",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, grapple",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, magnet",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, @tech/advwall"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Item Tunnel",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Power Bomb EMMI Tunnel",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4567,
+						"y": 3065
+					},
+					{
+						"map": "cataris",
+						"x": 707,
+						"y": 401
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"morph, speed, pbomb, emmi3" 
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Kraid Arena",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Kraid Arena",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4134,
+						"y": 3394
+					},
+					{
+						"map": "cataris",
+						"x": 264,
+						"y": 732
+					}
+					],
+					"sections": [
+					{
+						"name": "Reward",
+						"chest_unopened_img": "images/dna.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"morph, varia, magnet, [diffusion]",
+						"morph, varia, magnet, [wave]",
+						"morph, varia, @tech/chute",
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Defeat Kraid",
+						"chest_unopened_img": "images/kraid.png",
+						"capture_item": false,
+						"hosted_item": "kraid",
+						"access_rules": [ 
+						"morph, varia, magnet, diffusion",
+						"morph, varia, magnet, diffusion",
+						"morph, varia, @tech/chute, diffusion",
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Kraid Eyedoor Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Kraid Eyedoor Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4254,
+						"y": 3326
+					},
+					{
+						"map": "cataris",
+						"x": 398,
+						"y": 656
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Tank",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/artredcat, @tech/laybomb, varia, [gravity]",
+						"@area/ghaoracat, varia, @tech/laybomb, [gravity]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Lava Button East Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Lava Button East Access",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5472,
+						"y": 3064
+					},
+					{
+						"map": "cataris",
+						"x": 1610,
+						"y": 397
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|cat|sav|e, $OpenCharge}",
+							"$IsStart|cat|sav|e, $OpenCharge, [varia]",
+							"$IsStart|cat|sav|e, $OpenCharge, cpump2",
+							"$IsStart|cat|sav|e, cpump2, $OpenCharge, [varia]",
+							"@area/arttracat, cpump2, $OpenCharge, [gravity]",
+							"@area/arttracat, $OpenCharge, cpump1, @tech/advwall",
+							"@area/arttracat, $OpenCharge, cpump1, magnet",
+							"@area/arttracat, cpump1, magnet, morph, [varia]",
+							"{@area/artredcat, cpump2, emmi3}",
+							"@area/artredcat, cpump2, $OpenCharge, [varia]",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, varia, magnet, cbut2, $OpenCharge",
+							"@area/ghaoracat, varia, space, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, space, cbut2, $OpenCharge"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Artaria (Red)",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Artaria Red Teleport Missile+",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4058,
+						"y": 3128
+					},
+					{
+						"map": "cataris",
+						"x": 198,
+						"y": 460
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/missile+.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/artredcat, morph",
+							"@area/ghaoracat, varia, @tech/laybomb",
+							"@area/ghaoracat, varia, morph, $OpenAccess"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Artaria (Blue)",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Teleport to Artaria (Blue) Missile Pack",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5597,
+						"y": 2944
+					},
+					{
+						"map": "cataris",
+						"x": 1736,
+						"y": 277
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|cat|sav|e, $OpenCharge, varia}",
+							"$IsStart|cat|sav|e, $OpenCharge, @tech/advwall, @tech/laybomb, varia",
+							"{@area/artredcat, @tech/shutter, morph, $OpenCharge, varia}",
+							"{@area/artredcat, emmi3, morph, cpump2}",
+							"@area/artredcat, emmi3, morph, cpump2, @tech/advwall, @tech/laybomb",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, varia, @tech/advwall, @tech/laybomb",
+							"{@area/arttracat, $OpenCharge, cpump1, @tech/advwall, Varia}",
+							"{@area/arttracat, $OpenCharge, cpump1, magnet, varia}",
+							"{@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge}",
+							"@area/ghaoracat, varia, kraid, diffuison, $OpenGrapple, $OpenCharge, @tech/laybomb, @tech/advwall",
+							"{@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge}",
+							"@area/ghaoracat, varia, wave, @tech/laybomb, $OpenGrapple, $OpenCharge, @tech/advwall",
+							"{@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge}",
+							"@area/ghaoracat, varia, @tech/laybomb, pbomb, $OpenGrapple, $OpenCharge, @tech/advwall",
+							"{@area/ghaoracat, varia, space, $OpenCharge}",
+							"@area/ghaoracat, varia, space, $OpenCharge, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Artaria (Blue)",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Teleport to Artaria (Blue) Power Bomb Tank",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5413,
+						"y": 2831
+					},
+					{
+						"map": "cataris",
+						"x": 1550,
+						"y": 165
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/artredcat, morph, @tech/shutter, $OpenCharge, grapple}",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, $OpenGrapple, magnet, [varia], @tech/laybomb",
+							"{@area/artredcat, emmi3, morph, cpump2, @tech/advwall}",
+							"@area/artredcat, emmi3, @tech/laybomb, cpump2, @tech/advwall",
+							"{@area/arttracat, $OpenCharge, cpump1, @tech/advwall, varia}",
+							"{@area/arttracat, $OpenCharge, cpump1, magnet, varia}",
+							"{@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, @tech/advwall}",
+							"{@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge, @tech/advwall}",
+							"{@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, @tech/advwall}",
+							"{@area/ghaoracat, varia, space, $OpenCharge, @tech/advwall}",
+							"@area/ghaoracat, varia, magnet, @tech/laybomb, $OpenGrapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Dairon",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Teleport to Dairon Missile Pack",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4381,
+						"y": 3190
+					},
+					{
+						"map": "cataris",
+						"x": 522,
+						"y": 522
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/arttracat, $OpenGrapple, cpump1, morph}",
+							"@area/arttracat, $OpenGrapple, cpump1, morph, gravity",
+							"@area/artredcat, $OpenGrapple, morph, diffusion, varia",
+							"@area/artredcat, kraid, morph, diffusion, varia",
+							"@area/artredcat, $OpenAccess, morph, varia, wave",
+							"@area/artredcat, @tech/laybomb, morph, varia, wave",
+							"{@area/daipurcat, diffusion, varia}",
+							"@area/daipurcat, morph, diffusion, varia",
+							"@area/artredcat, $OpenAccess, morph, varia, $OpenGrapple, gravity",
+							"@area/artredcat, @tech/laybomb, morph, varia, $OpenGrapple, gravity",
+							"@area/ghaoracat, varia, morph, kraid, diffusion",
+							"@area/ghaoracat, varia, morph, wave",
+							"@area/ghaoracat, varia, morph, pbomb, [gravity]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Ghavoran",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Teleport to Ghavoran Top",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4178,
+						"y": 2936
+					},
+					{
+						"map": "cataris",
+						"x": 318,
+						"y": 268
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/artredcat, magnet}",
+							"@area/artredcat, magnet, morph, [varia]",
+							"@area/artredcat, grapple, [magnet], morph, [varia]",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, @tech/advwall, [varia]",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, @tech/vert, [varia]",
+							"{@area/ghaoracat, varia}",
+							"@area/ghaoracat, varia, grapple, morph",
+							"@area/ghaoracat, varia, magnet, morph",
+							"@area/ghaoracat, varia, space, morph",
+							"@area/ghaoracat, varia, speed, [space], morph"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Teleport to Ghavoran Bottom",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4238,
+						"y": 3072
+					},
+					{
+						"map": "cataris",
+						"x": 375,
+						"y": 405
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/artredcat, $OpenAccess, morph}",
+							"@area/artredcat, $OpenAccess, morph, speed, varia, [gravity]",
+							"{@area/ghaoracat, varia}",
+							"@area/ghaoracat, morph, speed, varia, [gravity]",
+						
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Thermal Device Room North",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Thermal Device North (Left)",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5056,
+						"y": 2883
+					},
+					{
+						"map": "cataris",
+						"x": 1195,
+						"y": 219
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "/images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/artredcat, $OpenAccess, magnet, morph}",
+							"{@area/artredcat, $OpenAccess, space, morph}",
+							"{@area/artredcat, @tech/laybomb, magnet}",
+							"{@area/artredcat, @tech/laybomb, space}",
+							"@area/artredcat, cpumpn, morph, @tech/shutter, @tech/advwall, $OpenCharge",
+							"@area/artredcat, cpumpn, morph, @tech/shutter, grapple, $OpenCharge",
+							"{@area/arttracat, cpump1, cpump3, @tech/advwall, $OpenCharge, $OpenCloak}",
+							"@area/arttracat, cpump1, cpump3, cbut2, @tech/advwall, $OpenCharge, $OpenCloak",
+							"@area/arttracat, cpump1, cpump3, @tech/advwall, $OpenCharge, $OpenCloak, gravity",
+							"{@area/ghaoracat, varia, magnet}",
+							"{@area/ghaoracat, varia, space}",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, wave, morph, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, varia, magnet, cbut2, $OpenCharge",
+							"@area/ghaoracat, varia, space, $OpenCharge, gravity",
+							"@area/ghaoracat, varia, space, cbut2, $OpenCharge"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Thermal Device North (Right)",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5102,
+						"y": 2865
+					},
+					{
+						"map": "cataris",
+						"x": 1239,
+						"y": 201
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Tank",
+						"chest_unopened_img": "/images/energytank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/artredcat, $OpenAccess, magnet, morph}",
+							"{@area/artredcat, $OpenAccess, space, morph}",
+							"{@area/artredcat, @tech/laybomb, magnet}",
+							"{@area/artredcat, @tech/laybomb, space}",
+							"{$IsStart|cat|sav|e, $OpenCharge, @tech/advwall}",
+							"{$IsStart|cat|sav|e, $OpenCharge, grapple}",
+							"{$IsStart|cat|sav|e, $OpenCharge, magnet}",
+							"{@area/arttracat, cpump1, @tech/advwall, $OpenCharge, $OpenCloak}",
+							"{@area/artredcat, morph, @tech/shutter, $OpenCharge, grapple}",
+							"{@area/artredcat, morph, @tech/shutter, $OpenCharge, magnet}",
+							"{@area/artredcat, morph, @tech/shutter, $OpenCharge, @tech/advwall}",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, magnet",
+							"@area/artredcat, morph, @tech/shutter, $OpenCharge, varia, @tech/advwall",
+							"@area/artredcat, emmi3, morph, cpump2, @tech/advwall",
+							"{@area/arttracat, cpump1, cpump3, @tech/advwall, $OpenCharge, $OpenCloak}",
+							"@area/arttracat, cpump1, cpump3, cbut2, @tech/advwall, $OpenCharge, $OpenCloak, magnet",
+							"@area/arttracat, cpump1, cpump3, @tech/advwall, $OpenCharge, $OpenCloak, gravity, magnet",
+							"{@area/ghaoracat, varia, magnet}",
+							"{@area/ghaoracat, varia, space}",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, wave, morph, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, wave, morph, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, morph, pbomb, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, morph, pbomb, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, cbut2, $OpenCharge",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, space, $OpenCharge, gravity",
+							"@area/ghaoracat, magnet, $OpenCloak, varia, space, cbut2, $OpenCharge",
+							"@area/ghaoracat, $nocpump4, varia, @tech/advwall, kraid, diffuison, $OpenGrapple, $OpenCharge, @tech/laybomb",
+							"@area/ghaoracat, $nocpump4, varia, @tech/advwall, wave, @tech/laybomb, $OpenGrapple, $OpenCharge",
+							"@area/ghaoracat, $nocpump4, varia, @tech/advwall, @tech/laybomb, pbomb, $OpenGrapple, $OpenCharge",
+							"@area/ghaoracat, $nocpump4, varia, @tech/advwall, space, $OpenCharge, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				},
+
+				]
+			},
+			{
+				"name": "Transport to Artaria - Thermal Device",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Transport To Artaria",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5208,
+						"y": 3450
+					},
+					{
+						"map": "cataris",
+						"x": 1347,
+						"y": 786
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Tank",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|cat|sav|e, $OpenCharge, cpump2, [gravity], morph",
+							"$IsStart|cat|sav|e, $OpenCharge, cpump2, cbut1, morph",
+							"{@area/arttracat}",
+							"@area/arttracat, morph",
+							"@area/ghaoracat, morph, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, morph, varia, kraid, diffusion, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, morph, varia, wave, morph, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, morph, varia, wave, morph, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, morph, varia, morph, pbomb, $OpenGrapple, $OpenCharge, gravity",
+							"@area/ghaoracat, morph, varia, morph, pbomb, $OpenGrapple, $OpenCharge, cbut2",
+							"@area/ghaoracat, morph, varia, magnet, cbut2, $OpenCharge",
+							"@area/ghaoracat, morph, varia, space, $OpenCharge, gravity",
+							"@area/ghaoracat, morph, varia, space, cbut2, $OpenCharge"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Underlava Puzzle Room 2",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Underlava Puzzle Room 2",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4690,
+						"y": 3368
+					},
+					{
+						"map": "cataris",
+						"x": 833,
+						"y": 697
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "/images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/arttracat, cpump1, @tech/advwall, wave, morph, [varia]}",
+							"{@area/arttracat, cpump1, @tech/vert, wave, morph, [varia]}",
+							"{@area/arttracat, cpump1, grapple, wave, morph, [varia]}",
+							"{@area/daipurcat, $OpenGrapple, @lock/wavedoor, morph}",
+							"{@area/artredcat, $OpenAccess, $OpenWave, magnet, morph}",
+							"{@area/artredcat, $OpenAccess, $OpenWave, space, morph}",
+							"@area/daipurcat, $OpenWave, speed, grapple, morph, varia, [gravity]",
+							"{@area/ghaoracat, varia, morph, kraid, diffusion, $OpenWave}",
+							"@area/ghaoracat, varia, speed, gravity, $OpenWave, grapple, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Z-57 Heat Room East (Right)",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Z-57 Heat Room East",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 5133,
+						"y": 3252
+					},
+					{
+						"map": "cataris",
+						"x": 1273,
+						"y": 590
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|cat|sav|e, $OpenCharge, cpump2",
+							"@area/artredcat, $OpenCharge, $OpenAccess, magnet, morph, [varia]",
+							"@area/artredcat, $OpenCharge, $OpenAccess, space, morph, [varia]",
+							"@area/artredcat, $OpenCharge, @tech/laybomb, magnet, morph, [varia]",
+							"@area/artredcat, $OpenCharge, @tech/laybomb, space, morph, [varia]",
+							"@area/arttracat, $OpenCharge, cpump1, @tech/advwall, [varia]",
+							"@area/arttracat, $OpenCharge, cpump1, magnet, [varia]",
+							"@area/arttracat, @tech/ibj, $OpenCharge, cpump1, [varia]",
+							"@area/artredcat, $OpenCharge, cpump1, @tech/advwall, [varia]",
+							"@area/artredcat, $OpenCharge, cpump1, magnet, [varia]",
+							"@area/artredcat, $OpenCharge, morph, @tech/shutter, [varia]",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple",
+							"@area/ghaoracat, varia, wave, $OpenGrapple, morph",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Z-57 Heat Room West (Left)",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Z-57 Heat Room West",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4740,
+						"y": 3224
+					},
+					{
+						"map": "cataris",
+						"x": 881,
+						"y": 557
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|cat|sav|e, $OpenCharge, cpump2, [varia]",
+							"{@area/artredcat, $OpenAccess, magnet, morph}",
+							"{@area/artredcat, $OpenAccess, space, morph}",
+							"{@area/artredcat, @tech/laybomb, magnet, morph}",
+							"{@area/artredcat, @tech/laybomb, space, morph}",
+							"@area/artredcat, $OpenAccess, magnet, morph, varia",
+							"@area/artredcat, $OpenAccess, space, morph, varia",
+							"@area/artredcat, @tech/laybomb, magnet, morph, varia",
+							"@area/artredcat, @tech/laybomb, space, morph, varia",
+							"{@area/arttracat, cpump1, @tech/advwall, [varia]}",
+							"@area/arttracat, cpump1, @tech/advwall, morph, [varia]",
+							"{@area/arttracat, cpump1, magnet, [varia]}",
+							"@area/arttracat, cpump1, magnet, morph, [varia]",
+							"@area/artredcat, @tech/shutter, morph, [varia]",
+							"{@area/daipurcat, $OpenGrapple, varia}",
+							"@area/daipurcat, $OpenGrapple, varia, morph",
+							"@area/ghaoracat, varia, kraid, diffusion, $OpenGrapple, morph",
+							"@area/ghaoracat, varia, wave, $OpenGrapple, morph",
+							"@area/ghaoracat, varia, morph, pbomb, $OpenGrapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Region Transition Nodes",
+				"access_rules": [ "" ],
+// Enter Cataris
+				"children": [
+				{
+					"name": "arttracat",
+					"access_rules": [
+						"$LeadsTo|catexperim"
+					]
+				}
+				]
+			}			
+			]
+		}
+		]
+	}
+]

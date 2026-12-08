@@ -1,0 +1,1889 @@
+[
+	//Artaria
+	{
+        "name": "Artaria",
+		
+		"chest_opened_img": "images/item_sphere.png",
+        "children": [
+		{
+			"name": "Rooms",
+			"children": [
+			{
+				"name": "Arbitrary Enky Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Arbitrary Enky Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3891,
+						"y": 3774
+					},
+					{
+						"map": "artaria",
+						"x": 1686,
+						"y": 399
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, $OpenAccess}",
+							"$IsStart|art|int|c, $OpenAccess, morph",
+							"{$IsStart|art|int|c, $OpenCloak, []}",
+							"$IsStart|art|int|c, $OpenCloak, [], morph",
+							"{$IsStart|art|int|c, $OpenCloak, @tech/advwall}",
+							"$IsStart|art|int|c, $OpenCloak, @tech/advwall, morph",
+							"{$IsStart|art|int|c, $OpenCloak, @tech/vert}",
+							"$IsStart|art|int|c, $OpenCloak, @tech/vert, morph",
+							"{$IsStart|art|int|c, $OpenCloak, grapple}",
+							"$IsStart|art|int|c, $OpenCloak, grapple, morph",
+							"{$IsStart|art|int|c, $OpenCloak, magnet}",
+							"$IsStart|art|int|c, $OpenCloak, magnet, morph",
+							"{$IsStart|art|int|c, $OpenWave, @tech/vert}",
+							"$IsStart|art|int|c, $OpenWave, @tech/vert, morph",
+							"{$IsStart|art|map|c, @tech/advwall, grapple}",
+							"{$IsStart|art|map|c, @tech/advwall, gravity}",
+							"{$IsStart|art|map|c, @tech/advwall, magnet}",
+							"{$IsStart|art|map|c, @tech/wideblock, apump}",
+							"{$IsStart|art|map|c, speed}",
+							"$IsStart|art|map|c, morph",
+							"{$IsStart|art|nav|n}",
+							"$IsStart|art|nav|n, morph",
+							"{$IsStart|art|sav|e, $OpenCharge, apump}",
+							"$IsStart|art|sav|e, $OpenCharge, apump, morph", 
+							"{$IsStart|art|sav|e, $OpenCharge, wave}",
+							"$IsStart|art|sav|e, $OpenCharge, morph, wave",
+							"{$IsStart|art|sav|e, apump, wave}",
+							"$IsStart|art|sav|e, apump, morph, wave",
+							"{$IsStart|art|sav|n, speed}",
+							"$IsStart|art|sav|n, morph, speed",
+							"{$IsStart|art|sav|s}",
+							"$IsStart|art|sav|s, morph",
+							"{$IsStart|art|sav|w, @tech/wideblock, apump}",
+							"{$IsStart|art|sav|w, @tech/advwall, grapple}",
+							"{$IsStart|art|sav|w, @tech/advwall, gravity}",
+							"{$IsStart|art|sav|w, @tech/advwall, magnet}",
+							"{$IsStart|art|sav|w, speed}",
+							"$IsStart|art|sav|w, morph",
+							"@area/burtraart, bomb, grapple, [gravity], morph, screw, wave",
+							"@area/burtraart, gravity, morph, plasma, screw, wave",
+							"@area/catbluart, grapple, morph, wave",
+							"@area/catredart, $novlock, $OpenAccess, morph, gravity",
+							"@area/catredart, $OpenAccess, @tech/laybomb",
+							"@area/catredart, $OpenAccess, diffusion, morph, gravity, vlock",
+							"{@area/cattraart, apump}",
+							"@area/cattraart, apump, morph",
+							"{@area/daitraart, speed}",
+							"@area/daitraart, morph, speed",
+							"{@area/daiyelart, $OpenWide}",
+							"@area/daiyelart, $OpenWide, morph"
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Charge Beam Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Charge Beam Access",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3167,
+						"y": 4332
+					},
+					{
+						"map": "artaria",
+						"x": 971,
+						"y": 958
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, @tech/chute, [gravity], speed",
+							"$IsStart|art|int|c, $OpenCharge, morph, pbomb",
+							"$IsStart|art|int|c, $OpenAccess, $OpenMissile, morph, pbomb",
+							"$IsStart|art|int|c, $OpenMissile, @tech/advwall, morph, pbomb",
+							"$IsStart|art|int|c, $OpenMissile, @tech/hori, morph, pbomb",
+							"$IsStart|art|int|c, $OpenMissile, @tech/vert, morph, pbomb",
+							"$IsStart|art|map|c, @tech/chute, [gravity], speed",
+							"$IsStart|art|map|c, morph, pbomb",
+							"$IsStart|art|nav|n, $OpenAccess, @tech/chute, [gravity], speed",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, morph, pbomb",
+							"$IsStart|art|sav|e, @tech/chute, apump, [gravity], speed",
+							"$IsStart|art|sav|e, apump, morph, pbomb",
+							"$IsStart|art|sav|n, @tech/chute, [gravity], speed]",
+							"$IsStart|art|sav|n, morph, pbomb, speed",
+							"$IsStart|art|sav|s, @tech/chute, [gravity], speed",
+							"$IsStart|art|sav|s, morph, pbomb",
+							"$IsStart|art|sav|w, @tech/chute, [gravity], speed",
+							"$IsStart|art|sav|w, morph, pbomb",
+							"@area/burtraart, @tech/laybomb, grapple, [gravity], pbomb, screw, wave",
+							"@area/burtraart, @tech/laybomb, [gravity], screw, speed",
+							"@area/burtraart, gravity, morph, pbomb, plasma, screw, wave",
+							"@area/burtraart, gravity, morph, plasma, speed, screw, wave",
+							"@area/catbluart, morph, grapple, wave, pbomb",
+							"@area/catbluart, morph, grapple, @tech/chute, speed, [gravity]",
+							"@area/catredart, $novlock, morph, pbomb",
+							"@area/catredart, $novlock, @tech/chute, [gravity], speed",
+							"@area/cattraart, @tech/chute, apump, [gravity], speed",
+							"@area/cattraart, @tech/chute, [gravity], speed, vlock",
+							"@area/cattraart, @tech/laybomb, pbomb, vlock",
+							"@area/cattraart, apump, morph, pbomb",
+							"@area/daitraart, @tech/chute, [gravity], speed",
+							"@area/daitraart, morph, pbomb, speed",
+							"@area/daiyelart, $OpenWide, @tech/chute, [gravity], speed",
+							"@area/daiyelart, $OpenWide, morph, pbomb",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Charge Beam Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Charge Beam Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3082,
+						"y": 4361
+					},
+					{
+						"map": "artaria",
+						"x": 868,
+						"y": 988
+					}
+					],
+					"sections": [
+					{
+						"name": "Charge Beam",
+						"chest_unopened_img": "images/charge.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess, $OpenMissile",
+							"$IsStart|art|int|c, $OpenCharge",
+							"$IsStart|art|map|c, $OpenAccess, $OpenMissile",
+							"$IsStart|art|nav|n, $OpenCloak, $OpenCharge, wave",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenMissile",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, wave",
+							"$IsStart|art|sav|e, $OpenMissile, apump, wave",
+							"$IsStart|art|sav|n, $OpenAccess, $OpenMissile, speed",
+							"$IsStart|art|sav|w, $OpenAccess, $OpenMissile",
+							"@area/burtraart, $OpenAccess, $OpenMissile, @tech/laybomb, grapple, [gravity], screw, wave",
+							"@area/burtraart, $OpenAccess, $OpenMissile, gravity, morph, plasma, screw, wave",
+							"@area/catbluart, $OpenAccess, $OpenMissile, morph, grapple, wave",
+							"@area/catredart, $OpenAccess, $OpenMissile, $novlock",
+							"@area/catredart, $OpenAccess, $OpenMissile, apump",
+							"@area/catredart, $OpenAccess, $OpenMissile, @tech/laybomb, vlock",
+							"@area/catredart, $OpenAccess, $OpenMissile, diffusion, vlock",
+							"@area/daitraart, $OpenAccess, $OpenMissile, speed",
+							"@area/daiyelart, $OpenAccess, $OpenMissile, wide",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/laybomb",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape Charge Beam Room",
+						"chest_unopened_img": "images/charge.png",
+						"chest_opened_img": "images/charge.png",
+						"capture_item": false,
+						"hosted_item": "daction",
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenCharge",
+							"$IsStart|art|map|c, $OpenCharge, $OpenAccess, $OpenMissile",
+							"$IsStart|art|nav|n, $OpenCharge, $OpenCloak, $OpenCharge, wave",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenCharge, $OpenMissile, apump",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenCharge, $OpenMissile, wave",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump, wave",
+							"$IsStart|art|sav|n, $OpenCharge, $OpenAccess, $OpenMissile, speed",
+							"$IsStart|art|sav|w, $OpenCharge, $OpenAccess, $OpenMissile",
+							"@area/burtraart, $OpenCharge, $OpenAccess, $OpenMissile, @tech/laybomb, grapple, [gravity], screw, wave",
+							"@area/burtraart, $OpenCharge, $OpenAccess, $OpenMissile, gravity, morph, plasma, screw, wave",
+							"@area/catbluart, $OpenCharge, $OpenAccess, $OpenMissile, morph, grapple, wave",
+							"@area/catredart, $OpenCharge, $OpenAccess, $OpenMissile, $novlock",
+							"@area/catredart, $OpenCharge, $OpenAccess, $OpenMissile, apump",
+							"@area/catredart, $OpenCharge, $OpenAccess, $OpenMissile, @tech/laybomb, vlock",
+							"@area/catredart, $OpenCharge, $OpenAccess, $OpenMissile, diffusion, vlock",
+							"@area/daitraart, $OpenCharge, $OpenAccess, $OpenMissile, speed",
+							"@area/daiyelart, $OpenCharge, $OpenAccess, $OpenMissile, wide",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/laybomb",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave"				
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Charge Tutorial",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Charge Tutorial",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3835,
+						"y": 4359
+					},
+					{
+						"map": "artaria",
+						"x": 1626,
+						"y": 984
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Tank",
+						"chest_unopened_img": "images/energytank.png",
+						"capture_item": false,
+						"access_rules": [ 
+						"$IsStart|art|int|c, $OpenCharge",
+						"$IsStart|art|nav|n, $OpenCharge, $OpenAccess, $OpenMissile",
+						"$IsStart|art|nav|n, $OpenCharge, $OpenCloak, wave",
+						"$IsStart|art|sav|e, $OpenCharge, $OpenAccess, apump",
+						"$IsStart|art|sav|e, $OpenCharge, $OpenAccess, wave",
+						"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump",
+						"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, wave",
+						"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb",
+						"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/laybomb",
+						"@area/cattraart, $OpenCharge, $OpenCloak, wave"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Corpius Arena",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Corpius Arena",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4356,
+						"y": 3946
+					},
+					{
+						"map": "artaria",
+						"x": 2142,
+						"y": 568
+					}
+					],
+					"sections": [
+					{
+						"name": "Defeat Corpius",
+						"chest_unopened_img": "images/corpius.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenCloak, []",
+							"$IsStart|art|int|c, $OpenCloak, @tech/advwall",
+							"$IsStart|art|int|c, $OpenCloak, @tech/vert",
+							"$IsStart|art|int|c, $OpenCloak, grapple",
+							"$IsStart|art|int|c, $OpenCloak, magnet",
+							"$IsStart|art|nav|n, $OpenCloak",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenCloak, apump",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenCloak, wave",
+							"$IsStart|art|sav|e, $OpenCloak, apump, wave",
+							"$IsStart|art|sav|n, $OpenAccess, $OpenCloak, speed, [wave]",
+							"$IsStart|art|sav|n, $OpenAccess, $OpenCloak, magnet, speed",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape Corpius",
+						"chest_unopened_img": "images/cloak.png",
+						"chest_opened_img": "images/cloak.png",
+						"capture_item": false,
+						"hosted_item": "corpius",
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenCloak, []",
+							"$IsStart|art|int|c, $OpenCloak, @tech/advwall",
+							"$IsStart|art|int|c, $OpenCloak, @tech/vert",
+							"$IsStart|art|int|c, $OpenCloak, grapple",
+							"$IsStart|art|int|c, $OpenCloak, magnet",
+							"$IsStart|art|nav|n, $OpenCloak",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenCloak, apump",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenCloak, wave",
+							"$IsStart|art|sav|e, $OpenCloak, apump, wave",
+							"$IsStart|art|sav|n, $OpenAccess, $OpenCloak, speed, [wave]",
+							"$IsStart|art|sav|n, $OpenAccess, $OpenCloak, magnet, speed",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave"						
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "David Jaffe Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "David Jaffe Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4109,
+						"y": 3805
+					},
+					{
+						"map": "artaria",
+						"x": 1899,
+						"y": 431
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": false,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess, $OpenCharge",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, []",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, grapple",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet",
+							"$IsStart|art|nav|n, $OpenCharge",
+							"$IsStart|art|sav|e, apump",
+							"$IsStart|art|sav|e, $OpenCharge, wave",
+							"$IsStart|art|sav|n, $OpenCharge, speed",
+							"$IsStart|art|sav|n, $OpenCloak, apump",
+							"@area/catredart, $OpenCharge, $novlock, $OpenAccess, gravity, morph",
+							"@area/catredart, $OpenAccess, $OpenCharge, @tech/laybomb",
+							"@area/catredart, $OpenAccess, $OpenCharge, diffusion, gravity, morph, vlock",
+							"@area/cattraart, $OpenCharge, apump, [varia]",
+							"@area/cattraart, $OpenCharge, wave, [varia]",
+							"@area/cattraart, $OpenCloak, apump",
+							"@area/cattraart, $OpenCloak, $OpenCharge, wave",
+							"@area/daitraart, speed, $OpenCharge",
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "E.M.M.I.-02SM",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "E.M.M.I.-02SM",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3886,
+						"y": 4136
+					},
+					{
+						"map": "artaria",
+						"x": 1679,
+						"y": 760
+					}
+					],
+					"sections": [
+					{
+						"name": "Reward",
+						"chest_unopened_img": "images/dna.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|nav|n, apump, $OpenCharge, $OpenAccess",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenCharge, @tech/wideblock",
+							"$IsStart|art|int|c, apump, $OpenCharge, $OpenAccess",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, @tech/wideblock",
+							"@area/cattraart, $OpenCharge, [varia], apump",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump",
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Defeat White EMMI",
+						"chest_unopened_img": "images/emmi.png",
+						"capture_item": false,
+						"hosted_item": "emmi2",
+						"access_rules": [ 
+							"$IsStart|art|int|c, apump, $OpenAccess, $OpenCharge, magnet",
+							"$IsStart|art|int|c, apump, $OpenAccess, $OpenCharge, @tech/vert",
+							"$IsStart|art|int|c, apump, $OpenAccess, $OpenCharge, @tech/advwall",
+							"$IsStart|art|int|c, $OpenAccess, @tech/wideblock, magnet",
+							"$IsStart|art|int|c, $OpenAccess, @tech/wideblock, @tech/vert",
+							"$IsStart|art|int|c, $OpenAccess, @tech/wideblock, @tech/advwall",
+							"$IsStart|art|nav|n, magnet, apump, $OpenCharge, $OpenAccess",
+							"$IsStart|art|nav|n, @tech/advwall, apump, $OpenCharge, $OpenAccess",
+							"$IsStart|art|nav|n, @tech/vert, apump, $OpenCharge, $OpenAccess",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenCharge, @tech/wideblock",
+							"$IsStart|art|nav|n, magnet, $OpenAccess, $OpenCharge, @tech/wideblock",
+							"$IsStart|art|nav|n, @tech/advwall, $OpenAccess, $OpenCharge, @tech/wideblock",
+							"$IsStart|art|nav|n, @tech/vert, $OpenAccess, $OpenCharge, @tech/wideblock",
+							"@area/cattraart, $OpenCharge, [varia], apump, magnet",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/vert",
+							"@area/cattraart, $OpenCharge, [vraia], apump, @tech/advwall",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, magnet",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/vert",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/advwall"
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "East Lava Missile Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "East Lava Missile Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4384,
+						"y": 3804
+					},
+					{
+						"map": "artaria",
+						"x": 2169,
+						"y": 434
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, $OpenCharge, $OpenAccess}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, magnet, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, grapple, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, gravity",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, space, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, speed, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, []}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, [], magnet, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, [], grapple, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, [], gravity",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, [], space, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, [], speed, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall, magnet, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall, grapple, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall, gravity",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall, space, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tehc/advwall, speed, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert, magnet, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert, grapple, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert, gravity",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert, space, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert, speed, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, grapple}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, grapple, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet, [varia]",
+							"{$IsStart|art|nav|n, $OpenCharge}",
+							"$IsStart|art|nav|n, $OpenCharge, magnet, [varia]",
+							"$IsStart|art|nav|n, $OpenCharge, grapple, [varia]",
+							"$IsStart|art|nav|n, $OpenCharge, gravity",							
+							"$IsStart|art|nav|n, $OpenCharge, space, [varia]",
+							"$IsStart|art|nav|n, $OpenCharge, speed, [varia]",
+							"{$IsStart|art|sav|e}",
+							"$IsStart|art|sav|e, $OpenCharge, magnet, [varia]",
+							"$IsStart|art|sav|e, $OpenCharge, grapple, [varia]",
+							"$IsStart|art|sav|e, $OpenCharge, gravity",							
+							"$IsStart|art|sav|e, $OpenCharge, space, [varia]",
+							"$IsStart|art|sav|e, $OpenCharge, speed, [varia]",
+							"{@area/cattraart, $OpenCharge}",
+							"{@area/cattraart, $OpenCloak}",
+							"@area/cattraart, $OpenCharge, magnet, [varia]",
+							"@area/cattraart, $OpenCharge, grapple, [varia]",
+							"@area/cattraart, $OpenCharge, gravity",							
+							"@area/cattraart, $OpenCharge, space, [varia]",
+							"@area/daitraart, $OpenCharge, speed, space, [varia]",
+							"@area/daitraart, $OpenCharge, speed, magnet, [varia]",
+							"@area/daitraart, $OpenCharge, speed, grapple, [varia]",
+							"{@area/daitraart, $OpenCharge, speed}"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Exit North",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Exit North",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3549,
+						"y": 3784
+					},
+					{
+						"map": "artaria",
+						"x": 1342,
+						"y": 413
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, $OpenAccess, wave}",
+							"$IsStart|art|int|c, $OpenAccess, speed",
+							"{$IsStart|art|int|c, $OpenWave, space, wave}",
+							"$IsStart|art|int|c, $OpenWave, speed",
+							"{$IsStart|art|nav|n, wave}",
+							"$IsStart|art|nav|n, speed",
+							"{$IsStart|art|sav|e, $OpenCharge, apump, wave",
+							"$IsStart|art|sav|e, $OpenCharge, apump, speed",
+							"{$IsStart|art|sav|e, $OpenCharge, wave}",
+							"$IsStart|art|sav|e, $OpenCharge, wave, speed",
+							"$IsStart|art|sav|e, apump, wave, speed",
+							"$IsStart|art|sav|n",
+							"{$IsStart|art|map|c, gravity, @tech/advwall, wave}",
+							"$IsStart|art|map|c, gravity, @tech/advwall, speed",
+							"{@area/cattraart, $OpenCharge, [varia], apump, wave}",
+							"@area/cattraart, $OpenCharge, [varia], apump, speed",
+							"{@area/cattraart, $OpenCloak, apump, wave}",
+							"@area/cattraart, $OpenCloak, apump, speed",
+							"{@area/cattraart, $OpenCloak, $OpenCharge, wave}",
+							"@area/cattraart, $OpenCloak, $OpenCharge, speed"
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Exit Northwest",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Exit Northwest",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3211,
+						"y": 3877
+					},
+					{
+						"map": "artaria",
+						"x": 1006,
+						"y": 502
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, speed, morph",
+							"$IsStart|art|sav|n, speed, morph" ,
+							"@area/cattraart, $OpenCharge, [varia], $OpenAccess, @tech/advwall, speed, morph",
+							"@area/cattraart, $OpenCloak, apump, $OpenAccess, speed, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone First Entrance",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone First Entrance",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3780,
+						"y": 3954
+					},
+					{
+						"map": "artaria",
+						"x": 1570,
+						"y": 582
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|nav|n, $OpenCloak, []",
+							"$IsStart|art|nav|n, $OpenCloak, @tech/advwall",
+							"$IsStart|art|nav|n, $OpenCloak, @tech/vert",
+							"$IsStart|art|nav|n, grapple",
+							"$IsStart|art|nav|n, magnet",
+							"$IsStart|art|nav|n, apump, @tech/advwall",
+							"$IsStart|art|nav|n, apump, @tech/vert",
+							"$IsStart|art|nav|n, apump, grapple",
+							"$IsStart|art|nav|n, apump, magnet",
+							"$IsStart|art|int|c, []",
+							"$IsStart|art|int|c, @tech/advwall",
+							"$IsStart|art|int|c, @tech/vert",
+							"$IsStart|art|int|c, grapple",
+							"$IsStart|art|int|c, magnet",
+							"$IsStart|art|sav|n, $OpenAccess, speed, wave",
+							"$IsStart|art|sav|n, $OpenAccess, morph, speed",
+							"$IsStart|art|sav|s, []",
+							"$IsStart|art|sav|s, @tech/advwall",
+							"$IsStart|art|sav|s, @tech/vert",
+							"$IsStart|art|sav|s, grapple",
+							"$IsStart|art|sav|s, magnet",
+							"$IsStart|art|sav|s, $OpenAccess, speed, wave",
+							"$IsStart|art|sav|s, $OpenAccess, morph, speed",
+							"{@area/cattraart, $OpenCharge, [varia], apump}",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/advwall",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/vert",
+							"@area/cattraart, $OpenCharge, [varia], apump, grapple",
+							"@area/cattraart, $OpenCharge, [varia], apump, magnet",
+							"{@area/cattraart, $OpenCharge, $OpenCloak, apump}",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/advwall",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/vert",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, grapple",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, magnet",
+							"{@area/cattraart, $OpenCharge, $OpenCloak, wave}",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave, @tech/advwall",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave, @tech/vert",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave, grapple",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave, magnet",
+							"@area/daitraart, apump, $OpenCharge, @tech/advwall",
+							"@area/daitraart, apump, $OpenCharge, @tech/vert",
+							"@area/daitraart, apump, $OpenCharge, grapple",
+							"@area/daitraart, apump, $OpenCharge, magnet"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Hub",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Hub",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3325,
+						"y": 3855
+					},
+					{
+						"map": "artaria",
+						"x": 1115,
+						"y": 481
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, @tech/advwall}",
+							"$IsStart|art|int|c, @tech/advwall, grapple, morph",
+							"$IsStart|art|int|c, @tech/advwall, magnet, morph",
+							"{$IsStart|art|int|c, @tech/hori}",
+							"$IsStart|art|int|c, @tech/hori, grapple, morph",
+							"$IsStart|art|int|c, @tech/hori, magnet, morph",
+							"{$IsStart|art|int|c, @tech/vert}",
+							"$IsStart|art|int|c, @tech/vert, morph",
+							"{$IsStart|art|nav|n}",
+							"$IsStart|art|nav|n, $OpenAccess, grapple, morph",
+							"$IsStart|art|nav|n, $OpenAccess, magnet, morph",
+							"$IsStart|art|nav|n, $OpenAccess, space, morph",
+							"$IsStart|art|nav|n, $OpenAccess, speed, morph",
+							"{$IsStart|art|sav|e, $OpenCharge, apump}",
+							"$IsStart|art|sav|e, $OpenCharge, apump, grapple, morph",
+							"$IsStart|art|sav|e, $OpenCharge, apump, magnet, morph",
+							"$IsStart|art|sav|e, $OpenCharge, apump, space, morph",
+							"$IsStart|art|sav|e, $OpenCharge, apump, speed, morph",
+							"{$IsStart|art|sav|e, $OpenCharge, wave}",
+							"$IsStart|art|sav|e, $OpenCharge, wave, grapple, morph",
+							"$IsStart|art|sav|e, $OpenCharge, wave, magnet, morph",
+							"$IsStart|art|sav|e, $OpenCharge, wave, space, morph",
+							"$IsStart|art|sav|e, $OpenCharge, wave, speed, morph",
+							"{$IsStart|art|sav|e, apump, wave}",
+							"$IsStart|art|sav|e, apump, wave, grapple, morph",
+							"$IsStart|art|sav|e, apump, wave, magnet, morph",
+							"$IsStart|art|sav|e, apump, wave, space, morph",
+							"$IsStart|art|sav|e, apump, wave, speed, morph",
+							"{$IsStart|art|sav|n, speed}",
+							"$IsStart|art|sav|n, morph, speed",
+							"{$IsStart|art|sav|s, @tech/advwall}",
+							"$IsStart|art|sav|s, @tech/advwall, grapple, morph",
+							"$IsStart|art|sav|s, @tech/advwall, magnet, morph",
+							"$IsStart|art|sav|s, space, morph",
+							"$IsStart|art|sav|s, speed, morph",
+							"{$IsStart|art|map|c, $OpenAccess, gravity, @tech/advwall}",
+							"{@area/catredart, $novlock, $OpenAccess, gravity}",
+							"{@area/catredart, $novlock, $OpenWave, gravity}",
+							"{@area/catredart, $novlock, $OpenAccess, @tech/laybomb}",
+							"{@area/catredart, $novlock, $OpenWave, @tech/laybomb}",
+							"{@area/catredart, $novlock, gravity, spin}",
+							"{@area/catredart, $novlock, @tech/laybomb, spin}",
+							"{@area/catredart, $OpenAccess, @tech/laybomb, vlock}",
+							"{@area/catredart, $OpenWave, @tech/laybomb, vlock}",
+							"{@area/catredart, @tech/laybomb, spin, vlock}",
+							"{@area/catredart, $OpenAccess, diffusion, gravity, vlock}",
+							"{@area/catredart, $OpenWave, diffusion, gravity, vlock}",
+							"{@area/catredart, @tech/laybomb, diffusion, vlock}",
+							"{@area/cattraart, $OpenCharge, [varia], apump}",
+							"@area/cattraart, $OpenCharge, [varia], apump, grapple, morph",
+							"@area/cattraart, $OpenCharge, [varia], apump, magnet, morph",
+							"@area/cattraart, $OpenCharge, [varia], apump, space, morph",
+							"@area/cattraart, $OpenCharge, [varia], apump, speed, morph",
+							"{@area/cattraart, $OpenCharge, [varia], wave}",
+							"@area/cattraart, $OpenCharge, [varia], wave, grapple, morph",
+							"@area/cattraart, $OpenCharge, [varia], wave, magnet, morph",
+							"@area/cattraart, $OpenCharge, [varia], wave, space, morph",
+							"@area/cattraart, $OpenCharge, [varia], wave, speed, morph",
+							"{@area/cattraart, $OpenCloak, $OpenCharge}",
+							"@area/cattraart, $OpenCloak, $OpenCharge, grapple, morph",
+							"@area/cattraart, $OpenCloak, $OpenCharge, magnet, morph",
+							"@area/cattraart, $OpenCloak, $OpenCharge, space, morph",
+							"@area/cattraart, $OpenCloak, $OpenCharge, speed, morph",
+							"{@area/cattraart, $OpenCloak, apump, wave}",
+							"@area/cattraart, $OpenCloak, apump, wave, grapple, morph",
+							"@area/cattraart, $OpenCloak, apump, wave, magnet, morph",
+							"@area/cattraart, $OpenCloak, apump, wave, space, morph",
+							"@area/cattraart, $OpenCloak, apump, wave, speed, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Spinner",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Spinner",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3526,
+						"y": 4039
+					},
+					{
+						"map": "artaria",
+						"x": 1317,
+						"y": 668
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|nav|n, apump}",
+							"$IsStart|art|nav|n, apump, grapple",
+							"{$IsStart|art|nav|n, @tech/advwall, @tech/wideblock, $OpenAccess}",
+							"$IsStart|art|nav|n, @tech/advwall, @tech/wideblock, grapple, $OpenAccess",
+							"{$IsStart|art|int|c, apump}",
+							"$IsStart|art|int|c, apump, grapple",
+							"{$IsStart|art|int|c, @tech/advwall, @tech/wideblock, $OpenAccess}",
+							"$IsStart|art|int|c, @tech/advwall, @tech/wideblock, $OpenAccess, grapple",
+							"{@area/cattraart, $OpenCharge, [varia], apump}",
+							"@area/cattraart, $OpenCharge, [varia], apump, grapple",
+							"{@area/cattraart, $OpenCloak, apump, wave}",
+							"@area/cattraart, $OpenCloak, apump, wave, grapple",
+							"{@area/cattraart, $OpenCloak, $OpenCharge, apump}",
+							"@area/cattraart, $OpenCloak, $OpenCharge, apump, grapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Energy Recharge Station South",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Energy Recharge Station South",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3246,
+						"y": 4238
+					},
+					{
+						"map": "artaria",
+						"x": 1039,
+						"y": 868
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|art|int|c, @tech/advwall",
+						"$IsStart|art|int|c, @tech/hori",
+						"$IsStart|art|int|c, @tech/vert",
+						"$IsStart|art|nav|n, apump, @tech/advwall",
+						"$IsStart|art|nav|n, apump, @tech/hori",
+						"$IsStart|art|nav|n, apump, @tech/vert",
+						"{$IsStart|art|nav|n, $OpenAccess}",
+						"$IsStart|art|nav|n, $OpenAccess, magnet",
+						"$IsStart|art|nav|n, $OpenAccess, @tech/advwall",
+						"$IsStart|art|nav|n, $OpenAccess, @tech/hori",
+						"$IsStart|art|nav|n, $OpenAccess, @tech/vert",
+						"{$IsStart|art|sav|e, $OpenCharge, apump}",
+						"$IsStart|art|sav|e, $OpenCharge, apump, @tech/advwall",
+						"$IsStart|art|sav|e, $OpenCharge, apump, @tech/vert",
+						"$IsStart|art|sav|e, $OpenCharge, apump, grapple",
+						"$IsStart|art|sav|e, $OpenCharge, apump, magnet",
+						"{$IsStart|art|sav|e, $OpenCharge, wave}",
+						"$IsStart|art|sav|e, $OpenCharge, @tech/advwall",
+						"$IsStart|art|sav|e, $OpenCharge, @tech/vert",
+						"$IsStart|art|sav|e, $OpenCharge, grapple",
+						"$IsStart|art|sav|e, $OpenCharge, magnet",
+						"{$IsStart|art|sav|e, apump, wave}",
+						"$IsStart|art|sav|e, apump, wave, @tech/advwall",
+						"$IsStart|art|sav|e, apump, wave, @tech/vert",
+						"$IsStart|art|sav|e, apump, wave, grapple",
+						"$IsStart|art|sav|e, apump, wave, magnet",
+						"$IsStart|art|sav|n, $OpenAccess, speed",
+						"{$IsStart|art|sav|s, $OpenAccess}",
+						"$IsStart|art|sav|s, @tech/advwall",
+						"$IsStart|art|sav|s, @tech/vert",
+						"$IsStart|art|sav|s, $OpenAccess, grapple",
+						"$IsStart|art|sav|s, $OpenAccess, magnet",
+						"{$IsStart|art|map|c, $OpenAccess}",
+						"$IsStart|art|map|c, $OpenAccess, @tech/advwall",
+						"$IsStart|art|map|c, $OpenAccess, @tech/vert",
+						"$IsStart|art|map|c, $OpenAccess, grapple",
+						"$IsStart|art|map|c, $OpenAccess, magnet",
+						"{@area/cattraart, $OpenCharge, @tech/laybomb, [varia], apump}",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, [varia], apump, @tech/advwall",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, [varia], apump, @tech/vert",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, [varia], apump, grapple",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, [varia], apump, magnet",
+						"{@area/cattraart, $OpenCharge, @tech/laybomb, $OpenCloak, apump}",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, $OpenCloak, apump, @tech/advwall",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, $OpenCloak, apump, @tech/vert",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, $OpenCloak, apump, grapple",
+						"@area/cattraart, $OpenCharge, @tech/laybomb, $OpenCloak, apump, magnet",
+						"{@area/cattraart, $OpenCharge, $OpenCloak, wave}",
+						"@area/cattraart, $OpenCharge, $OpenCloak, wave, @tech/advwall",
+						"@area/cattraart, $OpenCharge, $OpenCloak, wave, @tech/vert",
+						"@area/cattraart, $OpenCharge, $OpenCloak, wave, grapple",
+						"@area/cattraart, $OpenCharge, $OpenCloak, wave, magnet"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Freezer",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Freezer",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2659,
+						"y": 4089
+					},
+					{
+						"map": "artaria",
+						"x": 449,
+						"y": 716
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess, [gravity]",
+							"$IsStart|art|int|c, @tech/advwall, [gravity]",
+							"$IsStart|art|int|c, $OpenCharge, @tech/laybomb, pbomb, speed, [gravity]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenMissile, wave, [gravity]",
+							"$IsStart|art|map|c, $OpenAccess, [gravity]",
+							"$IsStart|art|map|c, $OpenAccess, [gravity]",
+							"$IsStart|art|map|c, $OpenAccess, $OpenMissile, morph, pbomb, speed, [gravity]",
+							"$IsStart|art|map|c, $OpenAccess, $OpenCharge, morph, pbomb, speed, [gravity]",
+							"@area/cattraart, $OpenCharge, [varia], $OpenAccess, gravity",
+							"@area/cattraart, $OpenCharge, varia, $OpenAccess, [gravity]",
+							"@area/cattraart, $OpenCharge, [varia], $OpenAccess, gravity, morph, pbomb",
+							"@area/cattraart, $OpenCharge, varia, $OpenAccess, [gravity], morph, pbomb",
+							"@area/cattraart, $OpenCloak, apump, [varia] $OpenAccess, gravity",
+							"@area/cattraart, $OpenCloak, apump, varia, $OpenAccess, [gravity]",
+							"@area/cattraart, $OpenCloak, apump, [varia], $OpenAccess, gravity, morph, pbomb",
+							"@area/cattraart, $OpenCloak, apump, varia, $OpenAccess, morph, pbomb, [gravity]",
+							"@area/cattraart, $OpenCloak, apump, varia, $OpenAccess, [gravity]",
+							"@area/cattraart, $OpenCloak, apump, [varia], $OpenAccess, [gravity]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Grapple Beam Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Grapple Beam Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3888,
+						"y": 3691
+					},
+					{
+						"map": "artaria",
+						"x": 1686,
+						"y": 315
+					}
+					],
+					"sections": [
+					{
+						"name": "Grapple Beam",
+						"chest_unopened_img": "images/grapple.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump, speed",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, wave, speed",
+							"$IsStart|art|sav|e, $OpenMissile, apump, wave, speed",
+							"$IsStart|art|sav|n, $OpenMissile",
+							"@area/daitraart, $OpenMissile",
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape Grapple Beam Room",
+						"chest_unopened_img": "images/grapple.png",
+						"chest_opened_img": "images/grapple.png",
+						"capture_item": false,
+						"access_rules": [ 
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump, speed, grapple",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump, speed, spin",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, apump, @tech/ibj",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, wave, speed, grapple",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, wave, speed, spin",
+							"$IsStart|art|sav|e, $OpenCharge, $OpenMissile, wave, speed, @tech/ibj",
+							"$IsStart|art|sav|e, $OpenMissile, apump, wave, speed, grapple",
+							"$IsStart|art|sav|e, $OpenMissile, apump, wave, speed, spin",
+							"$IsStart|art|sav|e, $OpenMissile, apump, wave, speed, @tech/ibj",
+							"$IsStart|art|sav|n, $OpenMissile, grapple",
+							"$IsStart|art|sav|n, $OpenMissile, spin",
+							"$IsStart|art|sav|n, $OpenMissile, @tech/ibj",
+							"@area/daitraart, $OpenMissile, grapple",
+							"@area/daitraart, $OpenMissile, spin",
+							"@area/daitraart, $OpenMissile, @tech/ibj"
+
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Hot Cataris Shortcut",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Hot Cataris Shortcut",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4752,
+						"y": 3767
+					},
+					{
+						"map": "artaria",
+						"x": 2543,
+						"y": 393
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, $OpenCharge, $OpenAccess}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, $OpenCloak, magnet, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, @tech/advwall, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, @tech/vert, [varia]",
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess, morph, magnet, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, []}",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert, [varia]",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, grapple}",
+							"{$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet}",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet, [varia]",
+							"{$IsStart|art|nav|n, $OpenCharge}",
+							"$IsStart|art|nav|n, $OpenCloak, $OpenCharge, magnet, [varia]",
+							"$IsStart|art|nav|n, $OpenCharge, @tech/advwall, [varia]",
+							"$IsStart|art|nav|n, $OpenCharge, @tech/vert, [varia]",
+							"$IsStart|art|nav|n, $OpenCharge, morph, magnet, [varia]",
+							"$IsStart|art|sav|e, $OpenCloak, $OpenCharge, magnet, [varia]",
+							"$IsStart|art|sav|e, $OpenCharge, @tech/advwall, [varia]",
+							"$IsStart|art|sav|e, $OpenCharge, @tech/vert, [varia]",
+							"$IsStart|art|sav|e, $OpenCharge, morph, magnet, [varia]",
+							"$IsStart|art|sav|n, $OpenCharge, speed, [varia]",
+							"{@area/cattraart, $OpenCharge}",
+							"@area/cattraart, $OpenCharge, @tech/advwall, [varia]",
+							"@area/cattraart, $OpenCharge, @tech/vert, [varia]",
+							"@area/cattraart, $OpenCharge, magnet, [varia]",
+							"@area/daitraart, $OpenCharge, speed, [varia]"
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Invisible Corpius Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Invisible Corpius Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4159,
+						"y": 3836
+					},
+					{
+						"map": "artaria",
+						"x": 1946,
+						"y": 466
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": false,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess",
+							"$IsStart|art|int|c, @tech/vert",
+							"$IsStart|art|int|c, $OpenCloak, []",
+							"$IsStart|art|int|c, $OpenCloak, @tech/advwall",
+							"$IsStart|art|int|c, $OpenCloak, @tech/vert",
+							"$IsStart|art|int|c, $OpenCloak, grapple",
+							"$IsStart|art|int|c, $OpenCloak, magnet",
+							"$IsStart|art|nav|n",
+							"$IsStart|art|sav|e, $OpenCharge, apump",
+							"$IsStart|art|sav|e, $OpenCharge, wave",
+							"$IsStart|art|sav|e, apump, wave",
+							"$IsStart|art|sav|n, speed",
+							"$IsStart|art|map|c, gravity, @tech/advwall",
+							"@area/catredart, $novlock, $OpenAccess, gravity, morph",
+							"@area/catredart, $OpenAccess, @tech/laybomb",
+							"@area/catredart, $OpenAccess, diffusion, gravity, morph, vlock",
+							"@area/cattraart, $OpenCharge, [varia], apump",
+							"@area/cattraart, $OpenCharge, [varia], wave",
+							"@area/cattraart, $OpenCloak, $OpenCharge, apump",
+							"@area/cattraart, $OpenCloak, $OpenCharge, wave",
+							"@area/daitraart, speed"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Melee Tutorial Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Melee Tutorial Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3987,
+						"y": 4085
+					},
+					{
+						"map": "artaria",
+						"x": 1780,
+						"y": 713
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack 1",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c}",
+							"$IsStart|art|int|c, @tech/vert, morph",
+							"$IsStart|art|int|c, speed, morph",
+							"$IsStart|art|int|c, @tech/ibj",
+							"$IsStart|art|int|c, $OpenCharge, @tech/laybomb",
+							"{$IsStart|art|nav|n, $OpenCloak, wave}",
+							"$IsStart|art|nav|n, $OpenCloak, wave, @tech/vert, morph",
+							"$IsStart|art|nav|n, $OpenCloak, wave, speed, morph",
+							"$IsStart|art|nav|n, $OpenCloak, wave, @tech/ibj",
+							"$IsStart|art|nav|n, $OpenAccess, @tech/vert, morph",
+							"$IsStart|art|nav|n, $OpenAccess, speed, morph",
+							"$IsStart|art|nav|n, $OpenAccess, @tech/ibj",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, $OpenCharge, @tech/vert, morph",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, $OpenCharge, speed, morph",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, $OpenCharge, @tech/ibj",
+							"$IsStart|art|nav|n, $OpenCloak, $OpenCharge, @tech/laybomb",
+							"{$IsStart|art|nav|n, apump, $OpenCharge}",
+							"$IsStart|art|nav|n, apump, $OpenCharge, @tech/laybomb",
+							"$IsStart|art|int|c,  $OpenCharge, @tech/laybomb",
+							"{$IsStart|art|sav|n, $OpenAccess, speed, wave}",
+							"$IsStart|art|sav|n, $OpenAccess, morph, speed",
+							"{@area/cattraart, $OpenCharge, [varia], apump}",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb",
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Melee Tutorial Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4114,
+						"y": 4025
+					},
+					{
+						"map": "artaria",
+						"x": 1902,
+						"y": 653
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack 2",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|nav|n, $OpenCloak, morph}",
+							"$IsStart|art|nav|n, $OpenCloak, morph, wave",
+							"$IsStart|art|nav|n, $OpenAccess, morph",
+							"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, $OpenCharge",
+							"$IsStart|art|int|c",
+							"{$IsStart|art|sav|n, $OpenAccess, speed, wave}",
+							"$IsStart|art|sav|n, $OpenAccess, moprh, speed, wave",
+							"$IsStart|art|sav|n, $OpenAccess, morph, speed",
+							"{@area/cattraart, $OpenCharge, [varia], apump, wave}",
+							"@area/cattraart, $OpenCharge, [varia], apump, wave, morph",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Proto EMMI Introduction",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Proto EMMI Introduction",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4222,
+						"y": 4004
+					},
+					{
+						"map": "artaria",
+						"x": 2011,
+						"y": 632
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|nav|n, morph, pbomb}",
+							"$IsStart|art|nav|n, $OpenCloak, @tech/laybomb, spin, wave",
+							"$IsStart|art|nav|n, $OpenCloak, @tech/laybomb, @tech/hori, wave",
+							"$IsStart|art|nav|n, $OpenAccess, @tech/laybomb, spin",
+							"$IsStart|art|nav|n, $OpenAccess, @tech/laybomb, @tech/hori",
+							"{$IsStart|art|int|c, morph, pbomb}",
+							"$IsStart|art|int|c, @tech/laybomb, spin",
+							"$IsStart|art|int|c, @tech/laybomb, @tech/hori",
+							"{@area/cattraart, $OpenCharge, [varia], apump, morph, pbomb}",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb, spin",
+							"@area/cattraart, $OpenCharge, [varia], apump, @tech/laybomb, @tech/hori",
+							"{@area/cattraart, $OpenCharge, $OpenCloak, apump, morph, pbomb}",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/laybomb, spin",
+							"@area/cattraart, $OpenCharge, $OpenCloak, apump, @tech/laybomb, @tech/hori",
+							"{@area/cattraart, $OpenCharge, $OpenCloak, wave, morph, pbomb}",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave, @tech/laybomb, spin",
+							"@area/cattraart, $OpenCharge, $OpenCloak, wave, @tehc/laybomb, @tech/hori"
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Screw Attack Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Screw Attack Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2531,
+						"y": 4065
+					},
+					{
+						"map": "artaria",
+						"x": 323,
+						"y": 702
+					}
+					],
+					"sections": [
+					{
+						"name": "Screw Attack",
+						"chest_unopened_img": "images/screw.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess, $OpenPlasma, wave",
+							"@area/catbluart, $OpenPlasma, grapple",
+							"@area/burtraart, $OpenMissile, screw",
+							"{@area/catredart, $OpenPlasma, wave}",
+							"@area/catredart, $OpenPlasma, morph, wave",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},			{
+				"name": "Screw Attack Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Screw Attack Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2510,
+						"y": 4022
+					},
+					{
+						"map": "artaria",
+						"x": 306,
+						"y": 647
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Top",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, $OpenAccess, $OpenPlasma, wave}",
+							"$IsStart|art|int|c, $OpenAccess, $OpenPlasma, wave, screw",
+							"{@area/catbluart}",
+							"@area/catbluart, $OpenPlasma, grapple, morph, screw",
+							"@area/burtraart, $OpenMissile",
+							"{@area/catredart, $OpenPlasma, wave}",
+							"@area/catredart, $OpenPlasma, morph, screw, wave"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},			{
+				"name": "Screw Attack Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Screw Attack Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2504,
+						"y": 4139
+					},
+					{
+						"map": "artaria",
+						"x": 292,
+						"y": 765
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Underwater",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenCharge, @tech/laybomb, diffusion, [gravity]",
+							"$IsStart|art|int|c, $OpenPlasma, wave, space, screw, [gravity], morph",
+							"@area/catredart, wave, $OpenPlasma, screw, [gravity], morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Shutter Platform Puzzle",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Shutter Platform Puzzle",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2735,
+						"y": 3505
+					},
+					{
+						"map": "artaria",
+						"x": 528,
+						"y": 132
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Tank",
+						"chest_unopened_img": "images/energytank.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"apump, morph, grapple, speed" 
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Speed Hallway",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Speed Hallway",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2875,
+						"y": 4260
+					},
+					{
+						"map": "artaria",
+						"x": 667,
+						"y": 885
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess, [gravity]",
+							"$IsStart|art|int|c, $OpenAccess, @tech/laybomb, pbomb, speed",
+							"$IsStart|art|int|c, @tech/advwall, [gravity]",
+							"$IsStart|art|int|c, spin, @tech/laybomb, pbomb, speed",
+							"$IsStart|art|int|c, $OpenCharge, @tech/laybomb, pbomb, speed",
+							"$IsStart|art|int|c, $OpenCharge, $OpenMissile, wave, [gravity]",
+							"$IsStart|art|sav|n, $OpenAccess, [gravity], speed",
+							"$IsStart|art|map|c, $OpenAccess, [gravity]",
+							"$IsStart|art|map|c, $OpenAccess, $OpenMissile, morph, pbomb, speed",
+							"$IsStart|art|map|c, $OpenAccess, $OpenCharge, morph, pbomb, speed",
+							"@area/cattraart, $OpenCharge, [varia], $OpenAccess, gravity",
+							"@area/cattraart, $OpenCharge, varia, $OpenAccess, [gravity]",
+							"@area/cattraart, $OpenCharge, [varia], $OpenAccess, morph, pbomb",
+							"@area/cattraart, $OpenCloak, apump, [varia] $OpenAccess, gravity",
+							"@area/cattraart, $OpenCloak, apump, [varia], $OpenAccess, morph, pbomb",
+							"@area/cattraart, $OpenCloak, apump, varia, $OpenAccess, [gravity]"
+							],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Speed Hallway",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3029,
+						"y": 4251
+					},
+					{
+						"map": "artaria",
+						"x": 815,
+						"y": 877
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/Missile+pack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, [gravity], speed",
+							"$IsStart|art|int|c, @tech/laybomb, pbomb, speed",
+							"$IsStart|art|sav|n, $OpenAccess, [gravity], speed",
+							"$IsStart|art|map|c, $OpenAccess, [gravity], speed",
+							"$IsStart|art|map|c, $OpenAccess, $OpenMissile, morph, pbomb, speed",
+							"$IsStart|art|map|c, $OpenAccess, $OpenCharge, morph, pbomb, speed",
+							"@area/cattraart, speed, $OpenCharge, [varia], $OpenAccess, gravity",
+							"@area/cattraart, speed, $OpenCharge, varia, $OpenAccess, [gravity]",
+							"@area/cattraart, speed, $OpenCharge, [varia], $OpenAccess, morph, pbomb",
+							"@area/cattraart, speed, $OpenCloak, apump, [varia] $OpenAccess, gravity",
+							"@area/cattraart, speed, $OpenCloak, apump, [varia], $OpenAccess, morph, pbomb",
+							"@area/cattraart, speed, $OpenCloak, apump, varia, $OpenAccess, [gravity]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Cataris",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Cataris Teleport",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3007,
+						"y": 3919
+					},
+					{
+						"map": "artaria",
+						"x": 798,
+						"y": 541
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Underwater",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|art|int|c, $OpenAccess}",
+							"$IsStart|art|int|c, $OpenAccess, morph",
+//							"$IsStart|art|int|c, $OpenCharge, @tech/laybomb, diffusion, [gravity]",
+//							"$IsStart|art|int|c, $OpenPlasma, [gravity], morph, screw, space, wave",
+							"{$IsStart|art|map|c}",
+							"$IsStart|art|map|c, morph",
+							"{$IsStart|art|sav|n, $OpenAccess, speed}",
+							"$IsStart|art|sav|n, $OpenAccess, morph, speed",
+							"{@area/catredart, $novlock}",
+							"@area/catredart, $novlock, morph",
+							"@area/catredart, @tech/laybomb, vlock",
+							"{@area/catredart, diffusion, vlock}",
+							"@area/catredart, diffusion, morph, vlock"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+{
+				"name": "Teleport to Cataris",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Cataris Teleport",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2949,
+						"y": 3738
+					},
+					{
+						"map": "artaria",
+						"x": 743,
+						"y": 362
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Supers-locked",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$OpenSuper, apump}",
+						"{$OpenCharge, apump}",
+						"$OpenSuper, apump, @tech/laybomb" 
+						],
+						
+						"item_count": 1
+					}
+					]
+				},
+				]
+			},
+			{
+				"name": "Thermal Device",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Thermal Device",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4338,
+						"y": 3869
+					},
+					{
+						"map": "artaria",
+						"x": 2123,
+						"y": 498
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": false,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, []",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, grapple",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet",
+							"$IsStart|art|nav|n, $OpenCharge",
+							"$IsStart|art|sav|e",
+							"$IsStart|art|sav|n, $OpenCharge, speed",
+							"@area/cattraart, $OpenCharge, [varia]",
+							"@area/cattraart, $OpenCloak",
+							"@area/daitraart, speed, $OpenCharge"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Lava Pump",
+						"chest_unopened_img": "images/interactive.png",
+						"capture_item": false,
+						"hosted_item": "apump",
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenCharge, $OpenAccess",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, []",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/advwall",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, @tech/vert",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, grapple",
+							"$IsStart|art|int|c, $OpenCharge, $OpenCloak, magnet",
+							"$IsStart|art|nav|n, $OpenCharge",
+							"$IsStart|art|sav|e",
+							"$IsStart|art|sav|n, $OpenCharge, speed",
+							"@area/cattraart, $OpenCharge, [varia]",
+							"@area/cattraart, $OpenCloak",
+							"@area/daitraart, speed, $OpenCharge"
+							],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Transport to Burenia",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Burenia Transport",
+					"chest_unopened_img": "images/Missilepack.png",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2238,
+						"y": 4020
+					},
+					{
+						"map": "artaria",
+						"x": 27,
+						"y": 649
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": false,
+						"access_rules": [ 
+							"{@area/burtraart}",
+							"@area/burtraart, screw",
+							"@area/catredart, $OpenCharge, $OpenPlasma, gravity, morph, screw, wave",
+							"@area/catredart, $OpenCharge, $OpenPlasma, bomb, [gravity], morph, screw, wave"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Varia Suit Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Varia Suit Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3010,
+						"y": 3483
+					},
+					{
+						"map": "artaria",
+						"x": 793,
+						"y": 104
+					}
+					],
+					"sections": [
+					{
+						"name": "Varia Suit",
+						"chest_unopened_img": "images/varia.png",
+						"capture_item": true,
+						"hosted_item": "vlock",
+						"access_rules": [ 
+						"$IsStart|art|int|c, $OpenAccess, $OpenMissile, apump, morph",
+						"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, apump, morph",
+						"@area/catredart, apump, morph, $OpenCharge, $OpenMissile"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Varia Suit Escape",
+						"chest_unopened_img": "images/charge.png",
+						"chest_opened_img": "images/charge.png",
+						"capture_item": false,
+						"access_rules": [ 
+						"$IsStart|art|int|c, $OpenAccess, [varia], $OpenMissile, charge, apump, morph",
+						"$IsStart|art|nav|n, $OpenAccess, [varia], $OpenMissile, charge, apump, morph",
+						"@area/catredart, apump, morph, $OpenCharge, $OpenMissile, charge, [varia]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Varia Suit Tutorial North",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Varia Suit Tutorial North",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3132,
+						"y": 3576
+					},
+					{
+						"map": "artaria",
+						"x": 923,
+						"y": 204
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/Missile+pack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$IsStart|art|int|c, $OpenAccess, $OpenMissile, apump, morph, pbomb}",
+						"$IsStart|art|int|c, $OpenAccess, $OpenMissile, apump, morph, [gravity]",
+						"{$IsStart|art|int|c, $OpenAccess, $OpenMissile, apump, morph, pbomb}",
+						"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, apump, morph, [gravity]",
+						"@area/catredart, apump, morph, $OpenCharge, $OpenMissile, charge, [varia], gravity",
+						"@area/catredart, apump, morph, $OpenCharge, $OpenMissile, charge, varia, [gravity]",
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Varia Suit Escape",
+						"chest_unopened_img": "images/charge.png",
+						"check_opened_img": "images/charge.png",
+						"capture_item": false,
+						"access_rules": [ 
+						"{$IsStart|art|int|c, $OpenAccess, $OpenMissile, charge, apump, morph, pbomb}",
+						"$IsStart|art|int|c, $OpenAccess, $OpenMissile, charge, apump, morph, [gravity]",
+						"{$IsStart|art|int|c, $OpenAccess, $OpenMissile, charge, apump, morph, pbomb}",
+						"$IsStart|art|nav|n, $OpenAccess, $OpenMissile, charge, apump, morph, [gravity]",
+						"@area/catredart, apump, morph, $OpenCharge, $OpenMissile, charge, [varia], gravity",
+						"@area/catredart, apump, morph, $OpenCharge, $OpenMissile, charge, varia, [gravity]",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Waterfall",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Waterfall",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2763,
+						"y": 3875
+					},
+					{
+						"map": "artaria",
+						"x": 558,
+						"y": 502
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [  
+							"{$IsStart|art|int|c, $OpenAccess}",
+							"$IsStart|art|int|c, $OpenAccess, morph",
+							"{$IsStart|art|sav|n, speed, $OpenAccess}",
+							"$IsStart|art|sav|n, speed, $OpenAccess, morph",
+							"{$IsStart|art|map|c}",
+							"$IsStart|art|map|c, morph",
+							"{@area/catredart, $novlock}",
+							"@area/catredart, $novlock, morph",
+							"@area/catredart, @tech/laybomb, vlock",
+							"{@area/catredart, diffusion, vlock}",
+							"@area/catredart, diffusion, morph, vlock"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Waterfall",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Waterfall",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2803,
+						"y": 3949
+					},
+					{
+						"map": "artaria",
+						"x": 595,
+						"y": 578
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/Missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|art|int|c, $OpenAccess",
+							"$IsStart|art|map|c",
+							"$IsStart|art|nav|n, $OpenAccess",
+							"$IsStart|art|nav|n, @tech/advwall",
+							"$IsStart|art|sav|e, apump, $OpenCharge, $OpenAccess",
+							"$IsStart|art|sav|e, apump, $OpenCharge, @tech/advwall",
+							"$IsStart|art|sav|e, speed, $OpenCharge, $OpenAccess",
+							"$IsStart|art|sav|e, speed, $OpenCharge, @tech/advwall",
+							"$IsStart|art|sav|n, $OpenAccess, speed",
+							"$IsStart|art|sav|s, $OpenAccess",
+							"$IsStart|art|sav|s, $OpenAccess, @tech/advwall",							
+							"$IsStart|art|sav|w",
+							"@area/daitraart, speed, $OpenAccess",
+							"@area/daitraart, speed, @tech/advwall",
+							"@area/cattraart, $OpenCharge, spin, morph, $OpenAccess",
+							"@area/cattraart, $OpenCharge, spin, morph, @tech/advwall",
+							"@area/cattraart, $OpenCharge, speed, morph, $OpenAccess",
+							"@area/cattraart, $OpenCharge, speed, morph, @tech/advwall",
+							"@area/cattraart, apump, $OpenAccess",
+							"@area/cattraart, apump, @tech/advwall",
+							"@area/catredart, $novlock",
+							"@area/catredart, @tech/laybomb, vlock",
+							"@area/catredart, diffusion, vlock"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			}
+			]
+		}
+		]
+	}
+]

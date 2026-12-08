@@ -1,0 +1,803 @@
+[
+	// Ghavoran
+	{
+		"name": "Ghavoran",
+		"children": [
+		{
+			"name": "Rooms",
+			"children": [
+			{
+				"name": "Above Pulse Radar",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Above Pulse Radar",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1206,
+						"y": 1857
+					},
+					{
+						"map": "ghavoran",
+						"x": 865,
+						"y": 91
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|gha|sav|e, @tech/vert, @tech/laybomb",
+						"{$IsStart|gha|nav|c, speed, ice, $OpenGrapple}",
+						"$IsStart|gha|nav|c, speed, ice, morph, $OpenGrapple",
+						"{$IsStart|gha|nav|c, spin, ice, $OpenGrapple}",
+						"$IsStart|gha|nav|c, spin, ice, morph, $OpenGrapple",
+						"@area/catoragha, $OpenCharge, morph",
+						"@area/burgregha, screw, grapple, ice, @tech/laybomb, spin",
+						"@area/burgregha, screw, magnet, ice, @tech/laybomb, spin",
+						"@area/burgregha, screw, grapple, ice, @tech/laybomb, gravity",
+						"@area/burgregha, screw, magnet, ice, @tech/laybomb, gravity",
+						"@area/hantragha, @tech/laybomb",
+						"@area/burtragha, grapple, magnet, ice, morph",
+						"@area/burtragha, plasma, @tech/laybomb, ice, grapple, spin",
+						"@area/catoragha, $OpenCharge, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "E.M.M.I.-05IM",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "E.M.M.I.-05IM",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 675,
+						"y": 1958
+					},
+					{
+						"map": "ghavoran",
+						"x": 340,
+						"y": 195
+					}
+					],
+					"sections": [
+					{
+						"name": "Defeat Blue EMMI",
+						"chest_unopened_img": "images/emmi5.png",
+						"capture_item": true,
+						"hosted_item": "emmi5",
+						"access_rules": [ 
+						"$IsStart|gha|nav|c, @tech/vert, ice, spin",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/wbj",
+						"@area/burgregha, morph, pbomb, plasma, space",
+						"@area/burgregha, morph, pbomb, plasma, spin, ice",
+						"@area/burgregha, screw, @tech/laybomb, plasma, space",
+						"@area/burgregha, screw, @tech/laybomb, plasma, ice, spin",
+						"@area/hantragha, morph, ice, space, pbomb, plasma",
+						"@area/hantragha, grapple, screw, @tech/laybomb, plasma, space",
+						"@area/hantragha, grapple, screw, @tech/laybomb, plasma, ice, spin",
+						"@area/burtragha, grapple, magnet, plasma, @tech/ibj, [gravity]",
+						"@area/burtragha, grapple, magnet, plasma, gravity",
+						"@area/burtragha, grapple, magnet, ice, spin, @tech/ibj, [gravity]",
+						"@area/burtragha, grapple, magnet, ice, spin, gravity",
+						"@area/burtragha, plasma, space, @tech/laybomb",
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Cross Bomb Tutorial",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Cross Bomb Tutorial",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1566,
+						"y": 1924
+					},
+					{
+						"map": "ghavoran",
+						"x": 1240,
+						"y": 160
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/burgregha, screw, spin, grapple, speed, thex, golzuna", 
+						"@area/burgregha, screw, spin, grapple, speed, thex, golzuna dna",
+						"@area/burtragha, screw, spin, magnet, speed, thex, golzuna",
+						"@area/burtragha, screw, spin, magnet, speed, thex, golzuna dna",
+						"@area/burtragha, screw, space, grapple, thex, golzuna",
+						"@area/burtragha, screw, space, grapple, thex, golzuna dna",
+						"@area/hantragha, @tech/laybomb",
+						"@area/burtragha, grapple, magnet, ice, spin, screw, speed, thex, golzuna",
+						"@area/burtragha, grapple, magnet, ice, spin, screw, speed, thex, golzuna dna",
+						"@area/burtragra, grapple, magnet, plasma, spin, morph, pbomb, screw, speed, thex, golzuna",
+						"@area/burtragra, grapple, magnet, plasma, spin, morph, pbomb, screw, speed, thex, golzuna dna"
+						],
+						"item_count": 1
+					},				{
+						"name": "Cross Bomb Escape",
+						"chest_unopened_img": "images/cross.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/burgregha, cross, screw, spin, grapple, speed, thex, golzuna", 
+						"@area/burgregha, cross, screw, spin, grapple, speed, thex, golzuna dna",
+						"@area/burtragha, cross, screw, spin, magnet, speed, thex, golzuna",
+						"@area/burtragha, cross, screw, spin, magnet, speed, thex, golzuna dna",
+						"@area/burtragha, cross, screw, space, grapple, thex, golzuna",
+						"@area/burtragha, cross, screw, space, grapple, thex, golzuna dna",
+						"@area/hantragha, @tech/laybomb, cross",
+						"@area/burtragha, cross, grapple, magnet, ice, spin, screw, speed, thex, golzuna",
+						"@area/burtragha, cross, grapple, magnet, ice, spin, screw, speed, thex, golzuna dna",
+						"@area/burtragra, cross, grapple, magnet, plasma, spin, morph, pbomb, screw, speed, thex, golzuna",
+						"@area/burtragra, cross, grapple, magnet, plasma, spin, morph, pbomb, screw, speed, thex, golzuna dna"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Diaron Transport Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Diaron Transport Access",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1069,
+						"y": 2398
+					},
+					{
+						"map": "ghavoran",
+						"x": 725,
+						"y": 635
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/daitragha, grapple",
+						"{$IsStart|gha|nav|c, morph, magnet}",
+						"$IsStart|gha|nav|c, morph, magnet, grapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Elun Transport Missile",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Elun Transport Missile",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 990,
+						"y": 2262
+					},
+					{
+						"map": "ghavoran",
+						"x": 650,
+						"y": 500
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/elutragha, speed",
+						"$IsStart|gha|nav|c, magnet, @tech/laybomb, $OpenPlasma, $OpenGrapple, grapple, $OpenSuper, speed"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Golzuna Arena",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Golzuna Arena",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1423,
+						"y": 1921
+					},
+					{
+						"map": "ghavoran",
+						"x": 1070,
+						"y": 155
+					}
+					],
+					"sections": [
+					{
+						"name": "Reward",
+						"chest_unopened_img": "images/dna.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|gha|sav|e, @tech/vert, morph, thex",
+						"@area/hantragha, morph, thex",
+						"@area/burgregha, spin, screw, grapple, speed, thex",
+						"@area/burgregha, gravity, screw, grapple, speed, thex",
+						"@tech/laybomb, ice, screw, grapple, space, thex",
+						"@tech/laybomb, ice, screw, grapple, speed, thex",
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Defeat Golzuna",
+						"chest_unopened_img": "images/golzuna.png",
+						"capture_item": false,
+						"hosted_item": "golzuna",
+						"access_rules": [ 
+						"$IsStart|gha|sav|e, @tech/vert, morph, thex, cross",
+						"@area/hantragha, morph, thex",
+						"@area/burgregha, spin, screw, grapple, speed, thex",
+						"@area/burgregha, gravity, screw, grapple, speed, thex",
+						"@tech/laybomb, ice, screw, grapple, space, thex",
+						"@tech/laybomb, ice, screw, grapple, speed, thex",
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Golzuna Tower",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Golzuna Tower Top",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1269,
+						"y": 1812
+					},
+					{
+						"map": "ghavoran",
+						"x": 930,
+						"y": 49
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|gha|sav|e, speed}",
+							"$IsStart|gha|nav|c, spin, ice, @tech/laybomb, screw, $OpenGrapple, @tech/ibj",
+							"$IsStart|gha|nav|c, spin, ice, @tech/laybomb, screw, $OpenGrapple, space",
+							"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, screw, $OpenGrapple, @tech/ibj",
+							"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, screw, $OpenGrapple, space",
+							"$IsStart|gha|sav|e, speed, @tech/ibj",
+							"$IsStart|gha|sav|e, speed, space",
+							"@area/hantragha, speed, morph, space",
+							"@area/hantragha, speed, morph, @tech/ibj" 
+							],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Golzuna Tower Bottom",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1258,
+						"y": 1959
+					},
+					{
+						"map": "ghavoran",
+						"x": 920,
+						"y": 197
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|gha|sav|e, @tech/vert, morph",
+							"{$IsStart|gha|nav|c, ice, @tech/vert, @tech/laybomb}",
+							"$IsStart|gha|nav|c, ice, @tech/vert, @tech/laybomb, screw, $OpenGrapple",
+							"{@area/hantragha}",
+							"@area/hantragha, morph",
+							"@area/catoragha, @lock/$OpenCharge, @tech/laybomb, cross",
+							"@area/catoragha, @lock/$OpenCharge, @tech/laybomb, ice, screw, grapple, @tech/vert",
+							"@area/burgregha, screw, magnet, $OpenGrapple, @tech/vert, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Burenia Entrance Left",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Burenia Entrance Left",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 533,
+						"y": 2375
+					},
+					{
+						"map": "ghavoran",
+						"x": 200,
+						"y": 610
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$IsStart|gha|nav|c, @tech/laybomb, @tech/advwall}",
+						"{$IsStart|gha|nav|c, @tech/laybomb, magnet",
+						"$IsStart|gha|nav|c, @tech/laybomb, @tech/advwall, space",
+						"$IsStart|gha|nav|c, @tech/laybomb, @tech/advwall, grapple",
+						"$IsStart|gha|nav|c, @tech/laybomb, @tech/advwall, spin, flash",
+						"$IsStart|gha|nav|c, @tech/laybomb, magnet, space",
+						"$IsStart|gha|nav|c, @tech/laybomb, magnet, grapple",
+						"$IsStart|gha|nav|c, @tech/laybomb, magnet, spin, flash",
+						"$IsStart|gha|nav|c, @tech/laybomb, magnet, speed",
+						"$IsStart|gha|nav|c, @tech/laybomb, @tech/advwall, speed",
+						"@area/daitragha, plasma, grapple",
+						"@area/daitragha, grapple, magnet, @tech/laybomb",
+						"{@area/hantragha, $OpenGrapple, @tech/laybomb, ice}",
+						"@area/hantragha, $OpenGrapple, @tech/laybomb, ice, space",
+						"@area/hantragha, $OpenGrapple, @tech/laybomb, ice, grapple",
+						"@area/hantragha, $OpenGrapple, @tech/laybomb, ice, spin, flash"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Map Station Access Secret",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Map Station Access Secret",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 968,
+						"y": 2183
+					},
+					{
+						"map": "ghavoran",
+						"x": 640,
+						"y": 415
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"grapple, magnet, plasma, gravity",
+						"{$IsStart|gha|nav|c, @tech/laybomb, $OpenPlasma}",
+						"{$IsStart|gha|nav|c, @tech/laybomb, emmi5}",
+						"$IsStart|gha|nav|c, @tech/laybomb, $OpenPlasma, spin, gravity, cross",
+						"$IsStart|gha|nav|c, @tech/laybomb, emmi5, spin, gravity, cross"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Pulse Radar Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Pulse Radar Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1164,
+						"y": 1910
+					},
+					{
+						"map": "ghavoran",
+						"x": 829,
+						"y": 152
+					}
+					],
+					"sections": [
+					{
+						"name": "Pulse Radar",
+						"chest_unopened_img": "images/pulse.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|gha|sav|e, @tech/vert, @tech/laybomb",
+							"$IsStart|gha|nav|c, @tech/vert, ice, $OpenGrapple",
+							"grapple, magnet, plasma, @tech/ibj, [gravity], ice",
+							"@area/catoragha, $OpenCharge, morph",
+							"@area/hantragha, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Burenia Entrance Right",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Burenia Entrance Right",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 687,
+						"y": 2429
+					},
+					{
+						"map": "ghavoran",
+						"x": 350,
+						"y": 670
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/burtragha, grapple, speed",
+						"@area/burtragha, grapple, gravity",
+						"$IsStart|gha|nav|c, morph, @tech/advwall, @tech/laybomb, $OpenPlasma, $OpenGrapple, speed",
+						"$IsStart|gha|nav|c, morph, @tech/advwall, @tech/laybomb, $OpenPlasma, $OpenGrapple, gravity",
+						"$IsStart|gha|nav|c, morph, magnet, @tech/laybomb, $OpenPlasma, $OpenGrapple, speed",
+						"$IsStart|gha|nav|c, morph, magnet, @tech/laybomb, $OpenPlasma, $OpenGrapple, gravity"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Spin Boost Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Spin Boost Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1150,
+						"y": 2120
+					},
+					{
+						"map": "ghavoran",
+						"x": 806,
+						"y": 349
+					}
+					],
+					"sections": [
+					{
+						"name": "Spin Boost",
+						"chest_unopened_img": "images/Progressive Jump 90x90.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|gha|sav|e, @tech/vert, @tech/chute, ice",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/chute",
+						"@area/catoragah, @tech/chute",
+						"@area/hantragha, @tech/chute, ice",
+						"@area/hantragha, @tech/chute, $OpenGrapple, screw"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Spin Boost Tower Lower",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Spin Boost Tower Lower",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1001,
+						"y": 2112
+					},
+					{
+						"map": "ghavoran",
+						"x": 665,
+						"y": 350
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$IsStart|gha|nav|c, ice, grapple}",
+						"$IsStart|gha|nav|c, ice, grapple, morph",
+						"@area/burtragha, ice, grapple, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Spin Boost Tower Middle",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Spin Boost Tower Middle",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1106,
+						"y": 1940
+					},
+					{
+						"map": "ghavoran",
+						"x": 775,
+						"y": 175
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Tank",
+						"chest_unopened_img": "images/energytank.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|gha|sav|e, @tech/vert, @tech/laybomb, $OpenGrapple",
+						"$IsStart|gha|nav|c, ice, spin",
+						"$IsStart|gha|nav|c, ice, @tech/vert",
+						"@area/hantragha, $OpenGrapple, @tech/laybomb",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Spin Boost Tower Top",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Spin Boost Tower Top",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1060,
+						"y": 1820
+					},
+					{
+						"map": "ghavoran",
+						"x": 745,
+						"y": 50
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|gha|sav|e, @tech/vert, @tech/laybomb, @tech/advwall, $OpenGrapple",
+						"$IsStart|gha|nav|c, ice, spin, @tech/advwall",
+						"{$IsStart|gha|nav|c, ice, @tech/vert}",
+						"$IsStart|gha|nav|c, ice, @tech/vert, @tech/advwall",
+						"{@area/hantragha, $OpenGrapple, @tech/laybomb}",
+						"@area/hantragha, $OpenGrapple, @tech/advwall, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Super Missile Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Super Missile Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 836,
+						"y": 2413
+					},
+					{
+						"map": "ghavoran",
+						"x": 493,
+						"y": 651
+					}
+					],
+					"sections": [
+					{
+						"name": "Super Missile",
+						"chest_unopened_img": "images/supers.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@area/daitragha, grapple, magnet, @tech/chute",
+						"$IsStart|gha|nav|c, morph, magnet, @tech/laybomb, $OpenMissile"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Super Missile Room Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Super Missile Room Access",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 914,
+						"y": 2333
+					},
+					{
+						"map": "ghavoran",
+						"x": 573,
+						"y": 571
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/missile+.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/daitragha, $OpenSuper, morph",
+							"{$IsStart|gha|nav|c, morph, magnet}",
+							"$IsStart|gha|nav|c, morph, magnet, $OpenSuper",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Burenia Missile",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Teleport to Burenia Missile",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1317,
+						"y": 2037
+					},
+					{
+						"map": "ghavoran",
+						"x": 990,
+						"y": 272
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$IsStart|gha|sav|e}",
+						"$IsStart|gha|sav|e, space, morph, ice, cross",
+						"$IsStart|gha|sav|e, @tech/vert, gravity, morph, ice, cross",
+						"{$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb}",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, speed, [gravity], cross",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, gravity, cross",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, space, cross",
+						"{@area/hantragha}",
+						"@area/hantragha, $OpenGrapple, cross, morph, screw",
+						"@area/hantragha, cross, ice, morph, screw",
+						"@area/hantragha, cross, ice, morph, space",
+						"@area/hantragha, cross, ice, morph, speed",
+						"@area/hantragha, cross, gravity, ice, morph",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Total Recharge Station North",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Total Recharge Station North",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 1341,
+						"y": 2059
+					},
+					{
+						"map": "ghavoran",
+						"x": 1010,
+						"y": 282
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"spin, storm, morph",
+						"{$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, speed, pbomb}",
+						"{$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, gravity, pbomb}",
+						"{$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, $OpenMissile}",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, speed, pbomb, storm",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, gravity, pbomb, storm",
+						"$IsStart|gha|nav|c, @tech/vert, ice, @tech/laybomb, $OpenMissile, storm"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			}
+			]
+		}
+		]
+	}
+]

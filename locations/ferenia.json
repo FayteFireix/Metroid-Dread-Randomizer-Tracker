@@ -1,0 +1,957 @@
+[
+	// Ferenia
+	{
+		"name": "Ferenia",
+		"chest_opened_img": "images/item_sphere.png",
+		"children": [
+		{
+			"name": "Rooms",
+			"children": [
+			{
+				"name": "Cold Room (Storm Missile Gate)",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Cold Room (Storm Missile Gate)",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3713,
+						"y": 2066
+					},
+					{
+						"map": "ferenia",
+						"x": 1438,
+						"y": 303
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, $OpenPlasma, $OpenGrapple, @tech/laybomb, storm, gravity, speed",
+							"$IsStart|fer|map|c, $OpenPlasma, $OpenGrapple, @tech/laybomb, gravity, speed",
+							"$IsStart|fer|nav|c, $OpenPlasma, $OpenGrapple, @tech/laybomb, gravity, speed",
+							"$IsStart|fer|sav|n, $OpenPlasma, $OpenGrapple, screw, @tech/laybomb, gravity, speed",
+							"$IsStart|fer|sav|s, $OpenPlasma, $OpenGrapple, @tech/laybomb, storm, gravity, speed",
+							"@area/daieasfer, $OpenPlasma, $OpenGrapple, @tech/advwall, @tech/shutter, speed, gravity, @tech/laybomb",
+							"@area/daiwesfer, $OpenPlasma, $OpenGrapple, speed, gravity, @tech/laybomb",
+							"@area/ghatrafer, $OpenPlasma, $OpenGrapple, @tech/laybomb, gravity, speed",
+							"@area/hantrafer, $OpenPlasma, $OpenGrapple, screw, @tech/laybomb, gravity, speed",
+							"@area/burcyafer, $OpenPlasma, $OpenGrapple, @tech/laybomb, pbomb, gravity, speed"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "E.M.M.I.-06WB",
+				"access_rules": [ 
+							"$IsStart|fer|map|c, $OpenPlasma, $OpenGrapple, @tech/laybomb, storm, gravity, screw, space",
+							"$IsStart|fer|nav|c, $OpenPlasma, $OpenGrapple, storm, gravity, screw, space",
+							"$IsStart|fer|sav|n, $OpenWave, speed",
+							"$IsStart|fer|sav|n, $OpenWave, gravity, space",
+							"$IsStart|fer|sav|s, $OpenPlasma, $OpenGrapple, screw, storm, gravity",
+							"@area/daieasfer, $OpenPlasma, $OpenGrapple, @tech/advwall, @tech/shutter,gravity, screw, storm, space",
+							"@area/daiwesfer, $OpenPlasma, $OpenGrapple, gravity, screw, space, storm",
+							"@area/ghatrafer, $OpenPlasma, $OpenGrapple, gravity, screw, space, storm",
+							"@area/hantrafer, wave, $OpenWave, gravity, space",
+							"@area/hantrafer, wave, $OpenWave, gravity, space, [speed]",
+							"@area/burcyafer, morph, pbomb, gravity, @tech/laybomb, $OpenPlasma, $OpenGrapple, screw, storm, space"
+				],
+				"children": [
+				{
+					"name": "Purple EMMI",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4240,
+						"y": 1980
+					},
+					{
+						"map": "ferenia",
+						"x": 1964,
+						"y": 217
+					}
+					],
+					"sections": [
+					{
+						"name": "Reward",
+						"chest_unopened_img": "images/item_sphere.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"@tech/chute, @tech/wideblock" 
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Defeat Purple EMMI",
+						"chest_unopened_img": "images/emmi6.png",
+						"capture_item": true,
+						"hosted_item": "emmi6",
+						"access_rules": [ 
+						"@tech/chute, @tech/wideblock, $OpenWave" 
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Energy Recharge Station Secret",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Energy Recharge Station Secret",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3625,
+						"y": 2116
+					},
+					{
+						"map": "ferenia",
+						"x": 1352,
+						"y": 353
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, @tech/laybomb, screw, @tech/advwall, grapple",
+							"$IsStart|fer|map|c, @tech/laybomb, screw, spin, grapple",
+							"$IsStart|fer|nav|c, grapple, screw, @tech/advwall, @tech/laybomb",
+							"$IsStart|fer|nav|c, grapple, screw, spin, @tech/laybomb",
+							"$IsStart|fer|sav|n, gravity, screw, @tech/laybomb, @tech/advwall, grapple",
+							"$IsStart|fer|sav|n, gravity, screw, @tech/laybomb, spin, grapple",
+							"$IsStart|fer|sav|s, @tech/laybomb, screw, @tech/advwall, grapple",
+							"$IsStart|fer|sav|s, @tech/laybomb, screw, spin, grapple",
+							"@area/daieasfer, $OpenPlasma, @tech/advwall, @tech/shutter, [gravity], grapple, screw, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, [gravity], screw, @tech/laybomb, @tech/advwall, grapple",
+							"@area/daiwesfer, $OpenPlasma, [gravity], screw, @tech/laybomb, spin, grapple",
+							"@area/ghatrafer, grapple, @tech/laybomb, screw, @tech/advwall, grapple",
+							"@area/ghatrafer, grapple, @tech/laybomb, screw, spin, grapple",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, @tech/advwall",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, spin",
+							"@area/burcyafer, pbomb, grapple, @tech/laybomb, screw, @tech/advwall",
+							"@area/burcyafer, pbomb, grapple, @tech/laybomb, screw, spin"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Escue Arena",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Escue Arena",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4054,
+						"y": 2363
+					},
+					{
+						"map": "ferenia",
+						"x": 1776,
+						"y": 599
+					}
+					],
+					"sections": [
+					{
+						"name": "Reward",
+						"chest_unopened_img": "images/dna.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, storm, @tech/laybomb, speed",
+							"$IsStart|fer|map|c, storm, @tech/laybomb, magnet",
+							"$IsStart|fer|map|c, storm, @tech/laybomb, space",
+							"$IsStart|fer|nav|c, storm, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, storm, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|nav|c, storm, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|n, storm, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, storm, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|sav|n, storm, [gravity], screw, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|s, storm, morph, speed",
+							"$IsStart|fer|sav|s, storm, morph, magnet",
+							"$IsStart|fer|sav|s, storm, morph, space",
+							"$IsStart|fer|sav|s, storm, morph, $OpenCharge",
+							"@area/daieasfer, storm, $OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, storm, $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, storm, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, storm, $OpenPlasma, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/daiwesfer, storm, $OpenPlasma, [gravity], grapple, @tech/laybomb, space",
+							"@area/daiwesfer, storm, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, storm, $OpenPlasma, gravity, @tech/laybomb, magnet",
+							"@area/daiwesfer, storm, $OpenPlasma, gravity, @tech/laybomb, space",
+							"@area/ghatrafer, storm, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, storm, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/ghatrafer, storm, [gravity], grapple, @tech/laybomb, space",
+							"@area/ghatrafer, storm, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, storm, gravity, @tech/laybomb, magnet",
+							"@area/ghatrafer, storm, gravity, @tech/laybomb, space",
+							"@area/hantrafer, storm, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, storm, wave, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"@area/hantrafer, storm, wave, [gravity], screw, grapple, @tech/laybomb, space",
+							"@area/burcyafer, storm, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, storm, grapple, @tech/laybomb, pbomb, magnet",
+							"@area/burcyafer, storm, grapple, @tech/laybomb, pbomb, space"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape Escue",
+						"chest_unopened_img": "images/escue.png",
+						"caputre_item": false,
+						"hosted_item": "escue",
+						"access_rules": [ 
+							"$IsStart|fer|map|c, @tech/laybomb, speed",
+							"$IsStart|fer|map|c, @tech/laybomb, magnet",
+							"$IsStart|fer|map|c, @tech/laybomb, space",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|s, morph, speed",
+							"$IsStart|fer|sav|s, morph, magnet",
+							"$IsStart|fer|sav|s, morph, space",
+							"$IsStart|fer|sav|s, morph, $OpenCharge",
+							"@area/daieasfer, $OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, space",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, magnet",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, space",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, space",
+							"@area/ghatrafer, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, gravity, @tech/laybomb, magnet",
+							"@area/ghatrafer, gravity, @tech/laybomb, space",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, space",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, magnet",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, space"
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Escue Eyedoor Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Escue Eyedoor Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4164,
+						"y": 2268
+					},
+					{
+						"map": "ferenia",
+						"x": 1890,
+						"y": 503
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, @tech/laybomb, speed",
+							"$IsStart|fer|map|c, @tech/laybomb, magnet",
+							"$IsStart|fer|map|c, @tech/laybomb, space",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|s, morph, speed",
+							"$IsStart|fer|sav|s, morph, magnet",
+							"$IsStart|fer|sav|s, morph, space",
+							"$IsStart|fer|sav|s, $OpenCharge, morph",
+							"@area/daieasfer,$OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer,$OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, space",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, magnet",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, space",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, space",
+							"@area/ghatrafer, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, gravity, @tech/laybomb, magnet",
+							"@area/ghatrafer, gravity, @tech/laybomb, space",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, space",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, magnet",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, space"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape with Storm",
+						"chest_unopened_img": "storm.png",
+						"capture_item": false,
+						"hosted_item": "escdaction1",
+						"access_rules": [ 
+						"storm",
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Fan Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Fan Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3112,
+						"y": 2434
+					},
+					{
+						"map": "ferenia",
+						"x": 837,
+						"y": 672
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/missile+.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|s, morph, speed",
+							"@area/daieasfer,$OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer,$OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, gravity, @tech/laybomb, speed",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, speed",
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Dangerous Action",
+						"chest_unopened_img": "wide.png",
+						"capture_item": false,
+						"hosted_item": "quidaction3",
+						"access_rules": [ 
+							"$IsStart|fer|map|c, @tech/wideblock, tech/laybomb, speed",
+							"$IsStart|fer|map|c, [gravity], $OpenPlasma, $OpenCharge, tech/laybomb, speed",
+							"$IsStart|fer|map|c, [Gravity], $OpenPlasma, screw, wave, tech/laybomb, speed",
+							"$IsStart|fer|nav|c, @tech/wideblock, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, [gravity], $OpenPlasma, $OpenCharge, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, [gravity], $OpenPlasma, screw, wave, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, @tech/wideblock, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, $OpenPlasma, $OpenCharge, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, $OpenPlasma, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|s, @tech/wideblock, morph, speed",
+							"$IsStart|fer|sav|s, [gravity], $OpenPlasma, $OpenCharge, morph, speed",
+							"$IsStart|fer|sav|s, [gravity], $OpenPlasma, screw, wave, morph, speed",
+							"@area/daieasfer, @tech/wideblock, $OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, @tech/wideblock, $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daieasfer, $OpenPlasma, $OpenCharge, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, $OpenPlasma, $OpenCharge, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daieasfer, wave, $OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, wave, $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, @tech/wideblock, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, @tech/wideblock, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenCharge, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenCharge, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, screw, wave, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, screw, wave, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, @tech/wideblock, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, @tech/wideblock, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, $OpenPlasma, $OpenCharge, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, $OpenPlasma, $OpenCharge, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, $OpenPlasma, screw, wave, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, $OpenPlasma, screw, wave, gravity, @tech/laybomb, speed",
+							"@area/hantrafer, @tech/wideblock, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, [gravity], $OpenCharge, $OpenPlasma, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, $OpenPlasma, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/burcyafer, @tech/wideblock, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, [gravity], $OpenPlasma, $OpenCharge, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, [gravity], $OpenPlasma, screw, wave, grapple, @tech/laybomb, pbomb, speed",
+							],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Path to Escue",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Path to Escue",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 4042,
+						"y": 2321
+					},
+					{
+						"map": "ferenia",
+						"x": 1775,
+						"y": 552
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, @tech/laybomb, speed",
+							"$IsStart|fer|map|c, @tech/laybomb, magnet",
+							"$IsStart|fer|map|c, @tech/laybomb, space",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|nav|c, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|sav|n, [gravity], screw, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|s, morph, speed",
+							"$IsStart|fer|sav|s, morph, magnet",
+							"$IsStart|fer|sav|s, morph, space",
+							"$IsStart|fer|sav|s, $OpenCharge",
+							"@area/daieasfer, $OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/daiwesfer, $OpenPlasma, [gravity], grapple, @tech/laybomb, space",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, magnet",
+							"@area/daiwesfer, $OpenPlasma, gravity, @tech/laybomb, space",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/ghatrafer, [gravity], grapple, @tech/laybomb, space",
+							"@area/ghatrafer, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, gravity, @tech/laybomb, magnet",
+							"@area/ghatrafer, gravity, @tech/laybomb, space",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"@area/hantrafer, wave, [gravity], screw, grapple, @tech/laybomb, space",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, magnet",
+							"@area/burcyafer, grapple, @tech/laybomb, pbomb, space"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape with Storm",
+						"chest_unopened_img": "images/charge.png",
+						"chest_opened_img": "images/charge.png",
+						"capture_item": false,
+						"hosted_item": "daction",
+						"access_rules": [ 
+							"$IsStart|fer|map|c, storm, @tech/laybomb, speed",
+							"$IsStart|fer|map|c, storm, @tech/laybomb, magnet",
+							"$IsStart|fer|map|c, storm, @tech/laybomb, space",
+							"$IsStart|fer|nav|c, storm, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|nav|c, storm, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|nav|c, storm, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|n, storm, [gravity], screw, grapple, @tech/laybomb, speed",
+							"$IsStart|fer|sav|n, storm, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"$IsStart|fer|sav|n, storm, [gravity], screw, grapple, @tech/laybomb, space",
+							"$IsStart|fer|sav|s, storm, morph, speed",
+							"$IsStart|fer|sav|s, storm, morph, magnet",
+							"$IsStart|fer|sav|s, storm, morph, space",
+							"$IsStart|fer|sav|s, storm, $OpenCharge",
+							"@area/daieasfer, storm, $OpenPlasma, @tech/advwall, @tech/shutter, speed, [gravity], screw, @tech/laybomb, grapple",
+							"@area/daieasfer, storm, $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb",
+							"@area/daiwesfer, storm, $OpenPlasma, [gravity], grapple, @tech/laybomb, speed",
+							"@area/daiwesfer, storm, $OpenPlasma, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/daiwesfer, storm, $OpenPlasma, [gravity], grapple, @tech/laybomb, space",
+							"@area/daiwesfer, storm, $OpenPlasma, gravity, @tech/laybomb, speed",
+							"@area/daiwesfer, storm, $OpenPlasma, gravity, @tech/laybomb, magnet",
+							"@area/daiwesfer, storm, $OpenPlasma, gravity, @tech/laybomb, space",
+							"@area/ghatrafer, storm, [gravity], grapple, @tech/laybomb, speed",
+							"@area/ghatrafer, storm, [gravity], grapple, @tech/laybomb, magnet",
+							"@area/ghatrafer, storm, [gravity], grapple, @tech/laybomb, space",
+							"@area/ghatrafer, storm, gravity, @tech/laybomb, speed",
+							"@area/ghatrafer, storm, gravity, @tech/laybomb, magnet",
+							"@area/ghatrafer, storm, gravity, @tech/laybomb, space",
+							"@area/hantrafer, storm, wave, [gravity], screw, grapple, @tech/laybomb, speed",
+							"@area/hantrafer, storm, wave, [gravity], screw, grapple, @tech/laybomb, magnet",
+							"@area/hantrafer, storm, wave, [gravity], screw, grapple, @tech/laybomb, space",
+							"@area/burcyafer, storm, grapple, @tech/laybomb, pbomb, speed",
+							"@area/burcyafer, storm, grapple, @tech/laybomb, pbomb, magnet",
+							"@area/burcyafer, storm, grapple, @tech/laybomb, pbomb, space"					
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Pitfall Puzzle Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Pitfall Puzzle Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2883,
+						"y": 2095
+					},
+					{
+						"map": "ferenia",
+						"x": 607,
+						"y": 329
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|fer|map|c, diffusion, [wave], @tech/laybomb, storm, $OpenCharge, gravity, spin, magnet",
+							"$IsStart|fer|map|c, diffusion, [wave], @tech/laybomb, storm, $OpenCharge, gravity, flash, magnet",
+							"$IsStart|fer|map|c, diffusion, [wave], @tech/laybomb, storm, $OpenCharge, gravity, spin, grapple",
+							"$IsStart|fer|map|c, diffusion, [wave], @tech/laybomb, Storm, $OpenCharge, grapple, flash, grapple",
+							"$IsStart|fer|nav|c, diffusion, [wave], @tech/laybomb, $OpenCharge, gravity, spin, magnet",
+							"$IsStart|fer|nav|c, diffusion, [wave], @tech/laybomb, $OpenCharge, gravity, flash, magnet",
+							"$IsStart|fer|nav|c, diffusion, [wave], @tech/laybomb, $OpenCharge, gravity, spin, grapple",
+							"$IsStart|fer|nav|c, diffusion, [wave], @tech/laybomb, $OpenCharge, grapple, flash, grapple",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, gravity, screw, @tech/laybomb, spin, magnet",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, gravity, screw, @tech/laybomb, flash, magnet",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, gravity, screw, @tech/laybomb, spin, grapple",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, gravity, screw, @tech/laybomb, flash, grapple",
+							"$IsStart|fer|sav|s, diffusion, [wave], @tech/laybomb, storm, $OpenCharge, gravity, spin, magnet",
+							"$IsStart|fer|sav|s, diffusion, [wave], @tech/laybomb, storm, $OpenCharge, gravity, flash, magnet",
+							"$IsStart|fer|sav|s, diffusion, [wave], @tech/laybomb, storm, $OpenCharge, gravity, spin, grapple",
+							"$IsStart|fer|sav|s, diffusion, [wave], @tech/laybomb, Storm, $OpenCharge, grapple, flash, grapple",
+							"@area/daieasfer, diffusion, [wave], $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb, spin, magnet",
+							"@area/daieasfer, diffusion, [wave], $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb, flash, magnet",
+							"@area/daieasfer, diffusion, [wave], $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb, spin, grapple",
+							"@area/daieasfer, diffusion, [wave], $OpenPlasma, @tech/advwall, @tech/shutter, speed, gravity, screw, @tech/laybomb, flash, grapple",
+							"@area/daiwesfer, diffusion, [wave], $OpenPlasma, screw, gravity, @tech/laybomb, flash, magnet",
+							"@area/daiwesfer, diffusion, [wave], $OpenPlasma, screw, gravity, @tech/laybomb, spin, magnet",
+							"@area/daiwesfer, diffusion, [wave], $OpenPlasma, screw, gravity, @tech/laybomb, flash, grapple",
+							"@area/daiwesfer, diffusion, [wave], $OpenPlasma, screw, gravity, @tech/laybomb, spin, grapple",
+							"@area/ghatrafer, [diffusion], wave, @tech/laybomb, gravity, spin, magnet",
+							"@area/ghatrafer, [diffusion], wave, @tech/laybomb, gravity, spin, grapple",
+							"@area/ghatrafer, [diffusion], wave, @tech/laybomb, gravity, flash, magnet",
+							"@area/ghatrafer, [diffusion], wave, @tech/laybomb, gravity, flash, grapple",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, wave, gravity, screw, @tech/laybomb, spin, magnet",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, wave, gravity, screw, @tech/laybomb, flash, magnet",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, wave, gravity, screw, @tech/laybomb, spin, grapple",
+							"$IsStart|fer|sav|n, diffusion, [wave], $OpenPlasma, $OpenCharge, wave, gravity, screw, @tech/laybomb, flash, grapple",
+							"@area/burcyafer, diffusion, [wave], $OpenPlasma, $OpenCharge, pbomb, gravity, screw, @tech/laybomb, spin, magnet",
+							"@area/burcyafer, diffusion, [wave], $OpenPlasma, $OpenCharge, pbomb, gravity, screw, @tech/laybomb, flash, magnet",
+							"@area/burcyafer, diffusion, [wave], $OpenPlasma, $OpenCharge, pbomb, gravity, screw, @tech/laybomb, spin, grapple",
+							"@area/burcyafer, diffusion, [wave], $OpenPlasma, $OpenCharge, pbomb, gravity, screw, @tech/laybomb, flash, grapple"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Purple EMMI Introduction",
+				"access_rules": [ 
+						"{$IsStart|fer|map|c}",
+						"$IsStart|fer|map|c, emmi6, gravity, morph, pbomb, @tech/vert",
+						"$IsStart|fer|map|c, emmi6, gravity, @tech/ibj, pbomb",
+						"{$IsStart|fer|nav|c}",
+						"$IsStart|fer|nav|c, emmi6, gravity, morph, pbomb, @tech/vert",
+						"$IsStart|fer|nav|c, emmi6, gravity, @tech/ibj, pbomb",
+						"{$IsStart|fer|sav|n, wave, [gravity], screw}",
+						"$IsStart|fer|sav|n, wave, gravity, screw, morph, pbomb, @tech/vert",
+						"$IsStart|fer|sav|n, wave, gravity, screw, @tech/ibj, pbomb",
+						"{$IsStart|fer|sav|s, @tech/laybomb}",
+						"$IsStart|fer|sav|s, emmi6, @tech/laybomb, gravity, pbomb, @tech/vert",
+						"$IsStart|fer|sav|s, emmi6, @tech/ibj, gravity, pbomb",
+						"{@area/daieasfer, @tech/ibj, @tech/shutter}",
+						"{@area/daieasfer, @tech/vert}",
+						"@area/daieasfer, @tech/ibj, @tech/shutter, pbomb",
+						"@area/daieasfer, @tech/vert, morph, pbomb",
+						"{@area/daiwesfer, [gravity], screw, $OpenPlasma}",
+						"{@area/daiwesfer, emmi6, morph, @tech/vert}",
+						"{@area/daiwesfer, emmi6, @tech/ibj}",
+						"@area/daiwesfer, emmi6, [gravity], screw, $OpenPlasma, @tech/vert, pbomb",
+						"@area/daiwesfer, emmi6, [gravity], screw, $OpenPlasma, @tech/ibj, pbomb",
+						"@area/daiwesfer, emmi6, morph, @tech/vert, pbomb",
+						"@area/daiwesfer, emmi6, @tech/ibj, pbomb",
+						"{@area/ghatrafer}",
+						"@area/ghatrafer, emmi6, gravity, morph, pbomb, @tech/vert",
+						"@area/ghatrafer, emmi6, gravity, @tech/ibj, pbomb",
+						"{@area/hantrafer, wave, [gravity], screw}",
+						"@area/hantrafer, wave, gravity, screw, morph, pbomb, @tech/vert",
+						"@area/hantrafer, wave, gravity, screw, @tech/ibj, pbomb",
+						"{@area/burcyafer, @tech/laybomb, pbomb}",
+						"@area/burcyafer, @tech/laybomb, pbomb, emmi6, gravity, @tech/vert",
+						"@area/burcyafer, @tech/laybomb, pbomb, emmi6, gravity, @tech/ibj"
+					],
+				"children": [
+				{
+					"name": "Purple EMMI Introduction",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3348,
+						"y": 2401
+					},
+					{
+						"map": "ferenia",
+						"x": 1071,
+						"y": 635
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@tech/wideblock"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Dangerous Action",
+						"chest_unopened_img": "images/wide.png",
+						"capture_item": false,
+						"hosted_item": "quidaction2",
+						"access_rules": [ 
+							"@tech/wideblock"
+							],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Separate Tunnels Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Separate Tunnels Left",
+					"chest_unopened_img": "images/.png",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2986,
+						"y": 2203
+					},
+					{
+						"map": "ferenia",
+						"x": 713,
+						"y": 438
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/ghatrafer, morph, flash",
+							"@area/ghatrafer, morph, cross",
+							"{@area/daieasfer, morph, @tech/shutter, @tech/advwall, speed, gravity, $OpenPlasma, pbomb, screw}",
+							"@area/daieasfer, @tech/laybomb, @tech/shutter, @tech/advwall, speed, gravity, screw, $OpenPlasma, $OpenCharge, diffusion, ice, cross",
+							"@area/daieasfer, @tech/laybomb, @tech/shutter, @tech/advwall, speed, gravity, screw, $OpenPlasma, $OpenCharge, diffusion, gravity, spin, cross",
+							"{@area/daiwesfer, morph, gravity, screw, $OpenPlasma, pbomb}",
+							"@area/daiwesfer, @tech/laybomb, gravity, screw, $OpenPlasma, $OpenCharge, diffusion, ice, cross",
+							"@area/daiwefer, @tech/laybomb, gravity, screw, $OpenPlasma, $OpenCharge, diffusion, gravity, spin, cross"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Separate Tunnels Right",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3046,
+						"y": 2213
+					},
+					{
+						"map": "ferenia",
+						"x": 771,
+						"y": 450
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/ghatrafer, morph, pbomb",
+							"@area/burcyafer, morph",
+							"@area/daieasfer, morph, @tech/shutter, @tech/advwall, speed, gravity, $OpenPlasma, pbomb, screw",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, pbomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Space Jump Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Space Jump Top",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2995,
+						"y": 1969
+					},
+					{
+						"map": "ferenia",
+						"x": 720,
+						"y": 204
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/missile+.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/ghatrafer, morph, cross}",
+							"@area/ghatrafer, speed, @tech/chute",
+							"@area/daieasfer, morph, @tech/shutter, @tech/advwall, speed, gravity, screw, $OpenPlasma, $OpenCharge, cross",
+							"{@area/daiwesfer, morph, gravity, screw, $OpenPlasma, $OpenCharge, cross}",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, $OpenCharge, cross, speed"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Space Jump",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3057,
+						"y": 2066
+					},
+					{
+						"map": "ferenia",
+						"x": 780,
+						"y": 302
+					}
+					],
+					"sections": [
+					{
+						"name": "Space Jump",
+						"chest_unopened_img": "images/space.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"storm" 
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Space Jump Bottom",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3095,
+						"y": 2098
+					},
+					{
+						"map": "ferenia",
+						"x": 820,
+						"y": 330
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|fer|nav|c, @tech/laybomb}",
+							"{@area/daieasfer, morph, @tech/shutter, speed, screw, [gravity], @lock/$OpenPlasma}",
+							"@area/daieasfer, morph, @tech/shutter, speed, screw, [gravity], @lock/$OpenPlasma, @tech/laybomb",
+							"{@area/ghatrafer, @tech/laybomb}",
+							"@area/ghatrafer, @tech/laybomb, space",
+							"@area/daieasfer, morph, @tech/shutter, @tech/advwall, speed, gravity, screw, $OpenPlasma, cross",
+							"@area/daieasfer, morph, @tech/shutter, @tech/advwall, speed, gravity, screw, $OpenPlasma, pbomb",
+							"{@area/daiwesfer, @tech/laybomb, gravity, screw, $OpenPlasma}",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, cross, speed",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, pbomb, speed",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, cross, space",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, pbomb, space"
+							
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Speedboost Slopes Maze",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Speedboost Slopes Maze",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2877,
+						"y": 2278
+					},
+					{
+						"map": "ferenia",
+						"x": 602,
+						"y": 512
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/ghatrafer, diffusion, $OpenCharge, magnet, space, @tech/laybomb, speed",
+							"{@area/daiwesfer, gravity, screw, $OpenWave}",
+							"@area/daiwesfer, gravity, screw, $OpenWave, speed",
+							"@area/daieasfer, morph, @tech/advwall, @tech/shutter, gravity, screw, $OpenWave, speed",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Total Recharge Station",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Total Recharge Station",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3599,
+						"y": 2466
+					},
+					{
+						"map": "ferenia",
+						"x": 1324,
+						"y": 701
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/daieasfer, grapple, morph}",
+							"{@area/daieasfer,  @tech/advwall, morph}",
+							"@area/daieasfer, @tech/laybomb, @tech/ibj",
+							"@area/daieasfer, @tech/laybomb, @tech/advwall"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Dangerous Action",
+						"chest_unopened_img": "images/wide.png",
+						"capture_item": false,
+						"hosted_item": "quidaction1",
+						"access_rules": [ 
+						"@tech/wideblock, @tech/laybomb",
+							],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Twin Robot Arena",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Twin Robot Arean",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3348,
+						"y": 2084
+					},
+					{
+						"map": "ferenia",
+						"x": 1074,
+						"y": 317
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/ghatrafer, morph, pbomb",
+							"@area/daieasfer, morph, @tech/shutter, @tech/advwall, speed, gravity, $OpenPlasma, pbomb, screw",
+							"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, pbomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			}
+			]
+		}
+		]
+	}
+]

@@ -1,0 +1,173 @@
+[
+	// Hanubia
+	{
+		"name": "Hanubia",
+		"chest_opened_img": "images/item_sphere.png",
+		"children": [
+		{
+			"name": "Rooms",
+			"children": [
+			{
+				"name": "Ferenia Shortcut",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Ferenia Shortcut",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3535,
+						"y": 1545
+					},
+					{
+						"map": "hanubia",
+						"x": 860,
+						"y": 425
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"caputre_item": true,
+						"access_rules": [
+							"$IsStart|han|sav|c",
+							"@area/fertrahan",
+							"@area/ghatrahan",
+							"@area/itotrahan"
+					],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Orange EMMI Introduction",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Orange EMMI Introduction",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3940,
+						"y": 1545
+					},
+					{
+						"map": "hanubia",
+						"x": 1250,
+						"y": 425
+					}
+					],
+					"sections":[
+					{
+						"name": "Defeat Orange EMMI",
+						"chest_unopened_img": "images/emmi7.png",
+						"capture_item": true,
+						"hosted_item": "emmi7",
+						"access_rules": [ 
+							"$IsStart|han|sav|c, @tech/laybomb, $OpenWave",
+							"@area/fertrahan, morph, space, screw, $OpenWave",
+							"@area/ghatrahan, @tech/laybomb, $OpenWave",
+							"@area/itotrahan, $OpenWave, morph, screw, pbomb",
+							"@area/itotrahan, $OpenWave, morph, speed, pbomb"
+						],
+						"item_count": 0
+					},					
+					{
+						"name": "Escape Orange EMMI",
+						"chest_unopened_img": "images/pbomb.png",
+						"capture_item": false,
+						"access_rules": [
+							"$IsStart|han|sav|c, @tech/laybomb, $OpenWave, morph, pbomb",
+							"@area/fertrahan, morph, space, screw, $OpenWave, pomb",
+							"@area/ghatrahan, @tech/laybomb, $OpenWave, morph, pbomb",
+							"@area/itotrahan, $OpenWave, morph, screw, pbomb",
+							"@area/itotrahan, $OpenWave, morph, speed, pbomb"
+							],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Speedboost Puzzle Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Speedboost Puzzle Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3645,
+						"y": 1465
+					},
+					{
+						"map": "hanubia",
+						"x": 1000,
+						"y": 345
+					}
+					],
+					"sections": [
+					{
+						"name": "Powerbomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"caputre_item": true,
+						"access_rules": [ 
+							"$IsStart|han|sav|c",
+							"@area/fertrahan",
+							"@area/ghatrahan",
+							"@area/itotrahan"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Total Recharge Station North",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Total Recharge Station North",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3665,
+						"y": 1355
+					},
+					{
+						"map": "hanubia",
+						"x": 970,
+						"y": 240
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"caputre_item": true,
+						"access_rules": [
+							"$IsStart|han|sav|c, morph, pbomb, speed",
+							"$IsStart|han|sav|c, morph, pbomb, @tech/vert, screw",
+							"@area/fertrahan, morph, space, screw, @tech/laybomb, pbomb, speed",
+							"@area/fertrahan, morph, space, screw, @tech/laybomb, pbomb, @tech/vert, screw",
+							"@area/ghatrahan, morph, pbomb, speed",
+							"@area/ghatrahan, morph, pbomb, @tech/vert, screw",
+							"{@area/itotrahan, $OpenWave}",
+							"@area/itotrahan, $OpenWave, morph"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			}
+			]
+		}
+		]
+	}
+]

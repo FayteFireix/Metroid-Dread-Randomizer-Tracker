@@ -1,0 +1,988 @@
+[
+	// Dairon
+	{
+		"name": "Dairon",
+		"chest_opened_img": "images/item_sphere.png",
+		"children": [
+		{
+			"name": "Rooms",
+			"children": [
+			{
+				"name": "Big Hub",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Big Hub Missile Pack",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3432,
+						"y": 2852
+					},
+					{
+						"map": "dairon",
+						"x": 1920,
+						"y": 300
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$IsStart|dai|sav|e, speed}",
+						"$IsStart|dai|sav|e, speed, morph",
+						"$IsStart|dai|sav|e, speed, morph",
+						"@area/cattradai, @tech/ibj",
+						"@area/cattradai, morph, grapple",
+						"@area/cattradai, morph, spin, flash",
+						"@area/cattradai, morph, space",
+						"@area/catpurdai, diffusion, @tech/ibj",
+						"@area/catpurdai, diffusion, morph, grapple",
+						"@area/catpurdai, diffusion, morph, spin, flash",
+						"@area/catpurdai, diffusion, morph, space"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Bomb Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Bomb",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2726,
+						"y": 2718
+					},
+					{
+						"map": "dairon",
+						"x": 1220,
+						"y": 175
+					}
+					],
+					"sections": [
+					{
+						"name": "Bomb",
+						"chest_unopened_img": "/images/bomb.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|dai|map|c, dfpower",
+							"$IsStart|dai|sav|w, @tech/chute, dfpower",
+							"@area/arttradai, @tech/advwall, dfpower, speed, morph",
+							"@area/catpurdai, diffusion, @tech/wideblock, dfpower, speed, morph",
+							"@area/catpurdai, diffusion, @tech/vert, dfpower, speed, morph"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Bomb Room Exit",
+						"chest_unopened_img": "images/bomb.png",
+						"chest_opened_img": "images/bomb.png",
+						"capture_item": false,
+						"hosted_item": "daction",
+						"access_rules": [ 
+							"$IsStart|dai|map|c, @tech/chute, dfpower",
+							"$IsStart|dai|sav|w, @tech/chute, dfpower",
+							"@area/arttradai, @tech/advwall, @tech/chute, dfpower, speed",
+							"@area/catpurdai, @tech/chute, @tech/wideblock, dfpower, diffusion, speed",
+							"@area/catpurdai, @tech/chute, diffusion, @tech/vert, dfpower, speed"					
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Bomb Missile",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2742,
+						"y": 2751
+					},
+					{
+						"map": "dairon",
+						"x": 1227,
+						"y": 204
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|dai|map|c, dfpower, morph, pbomb}",
+							"$IsStart|dai|map|c, @tech/chute, dfpower",
+							"$IsStart|dai|sav|w, @tech/chute, dfpower",
+							"{@area/arttradai, @tech/vert, dfpower, speed, morph, pbomb}",
+							"@area/arttradai, @tech/vert, @tech/speed, @tech/chute, dfpower",
+							"{@area/catpurdai, diffusion, @tech/wideblock, dfpower, speed, morph, pbomb}",
+							"{@area/catpurdai, diffusion, @tech/vert, dfpower, speed, morph, pbomb}",
+							"@area/catpurdai, diffusion, @tech/wideblock, dfpower, speed, @tech/chute",
+							"@area/catpurdai, diffusion, @tech/vert, dfpower, speed, @tech/chute"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Central Unit Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Central Unit Access Energy Part",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2324,
+						"y": 3296
+					},
+					{
+						"map": "dairon",
+						"x": 810,
+						"y": 748
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "/images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/burlowdai, gravity, $OpenCharge}",
+							"{@area/burlowdai, grapple, $OpenCharge}",
+							"@area/burlowdai, gravity, $OpenCharge, speed, morph",
+							"@area/burlowdai, gravity, $OpenCharge, speed, morph",
+							"@area/catpurdai, @tech/advwall, speed, @tech/laybomb",
+							"@area/catpurdai, @tech/ibj, speed, @tech/laybomb",
+							"@area/catpurdai, @tech/vert, speed, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Cross Bomb Puzzle Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Cross Bomb Puzzle Item",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2778,
+						"y": 2844
+					},
+					{
+						"map": "dairon",
+						"x": 1264,
+						"y": 295
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Tank",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|dai|map|c}",
+							"$IsStart|dai|map|c, @tech/chute, speed, grapple",
+							"$IsStart|dai|map|c, cross, morph",
+							"{$IsStart|dai|nav|n, morph, pbomb}",
+							"$IsStart|dai|nav|n, @tech/chute",
+							"{$IsStart|dai|sav|e, speed}",
+							"$IsStart|dai|sav|e, speed, @tech/chute, grapple",
+							"$IsStart|dai|sav|e, speed, morph, cross",
+							"{$IsStart|dai|sav|w, @tech/chute}",
+							"$IsStart|dai|sav|w, @tech/chute, speed, grapple",
+							"$IsStart|dai|sav|w, morph, cross",
+							"{@area/cattradai, @tech/advwall, speed}",
+							"@area/cattradai, @tech/advwall, speed, @tech/chute, grapple",
+							"@area/cattradai, @tech/advwall, speed, morph, cross",
+							"{@area/catpurdai, diffusion, @tech/vert, speed}",
+							"{@area/catpurdai, diffusion, @tech/wideblock, speed}",
+							"@area/catpurdai, diffusion, @tech/vert, speed, @tech/ibj",
+							"@area/catpurdai, diffusion, speed, @tech/vert, @tech/ibj",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, @tech/ibj",
+							"@area/catpurdai, diffusion, speed, @tech/wideblock, @tech/ibj"
+							
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "E.M.M.I.-04SB",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Yellow EMMI",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2402,
+						"y": 3259
+					},
+					{
+						"map": "dairon",
+						"x": 889,
+						"y": 713
+					}
+					],
+					"sections": [
+					{
+						"name": "Defeat Yellow EMMI",
+						"chest_unopened_img": "images/emmi4.png",
+						"capture_item": true,
+						"hosted_item": "emmi4",
+						"access_rules": [ 
+							"@area/burlowdai, grapple, $OpenCharge, morph",
+							"@area/burlowdai, gravity, $OpenCharge, morph",
+							"@area/catpurdai, @tech/advwall, speed, @tech/laybomb",
+							"@area/catpurdai, @tech/ibj, speed, @tech/laybomb",
+							"@area/catpurdai, @tech/vert, speed, @tech/laybomb"
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Early Grapple Access",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Early Grapple Access",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3152,
+						"y": 3078
+					},
+					{
+						"map": "dairon",
+						"x": 1637,
+						"y": 525
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "/images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|dai|sav|e, speed, $OpenCharge, morph, varia",
+						"@area/catpurdai, morph, $OpenCharge, speed, varia",
+						"@area/catpurdai, morph, wide, varia",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Early Grapple Room Missile",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Early Grapple Missile",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3336,
+						"y": 3064
+					},
+					{
+						"map": "dairon",
+						"x": 1822,
+						"y": 514
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|dai|sav|e, $OpenCharge, grapple, morph, varia",
+						"$IsStart|dai|sav|e, speed, $OpenCharge, morph, varia, grapple",
+						"@area/catpurdai, morph, $OpenCharge, speed, varia, grapple",
+						"@area/catpurdai, morph, wide, varia, grapple"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Early Grapple Speedboost",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3469,
+						"y": 3138
+					},
+					{
+						"map": "dairon",
+						"x": 1945,
+						"y": 587
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/dnavs, varia, morph, speed, [gravity]",
+							"@area/catpurdai, diffusion, @lock/widedoor, $OpenCharge, varia, morph, speed, [gravity]",
+							"@area/catpurdai, diffusion, @tech/wideblock, varia, morph, speed, [gravity]",
+							"@area/catpurdai, diffusion, @tech/vert, varia, morph, speed, [gravity]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Exit North",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Exit North",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2892,
+						"y": 2804
+					},
+					{
+						"map": "dairon",
+						"x": 1377,
+						"y": 254
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "/images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|dai|map|c, @tech/chute, @tech/advwall}",
+							"$IsStart|dai|map|c, @tech/chute, @tech/advwall, pbomb",
+							"{$IsStart|dai|map|c, @tech/ibj}",
+							"$IsStart|dai|map|c, @tech/ibj, pbomb",
+							"{$IsStart|dai|map|c, morph, grapple}",
+							"$IsStart|dai|map|c, morph, grapple, pbomb",
+							"{$IsStart|dai|sav|e, speed}",
+							"$IsStart|dai|sav|e, speed, morph, pbomb",
+							"{$IsStart|dai|sav|w, @tech/ibj}",
+							"$IsStart|dai|sav|w, @tech/ibj, pbomb",
+							"{@area/cattradai, @tech/advwall, speed}",
+							"@area/cattradai, @tech/advwall, speed, morph, pbomb",
+							"{@area/catpurdai, diffusion, @tech/vert, speed}",
+							"{@area/catpurdai, diffusion, @tech/wideblock, speed}",
+							"@area/catpurdai, diffusion, @tech/vert, speed, morph, pbomb",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, morph, pbomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "EMMI Zone Exit Northwest",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "EMMI Zone Exit Northwest",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2502,
+						"y": 3033
+					},
+					{
+						"map": "dairon",
+						"x": 992,
+						"y": 480
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Tank",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"{$IsStart|dai|map|c, @tech/chute}",
+						"$IsStart|dai|map|c, @tech/chute, speed",
+						"{$IsStart|dai|sav|e, speed}",
+						"$IsStart|dai|sav|e, speed, morph",
+						"{$IsStart|dai|sav|w, @tech/chute}",
+						"$IsStart|dai|sav|w, @tech/chute, speed",
+						"{$IsStart|dai|nav|s, morph, @tech/advwall}",
+						"$IsStart|dai|nav|s, morph, @tech/advwall, speed",
+						"@area/catpurdai, diffusion, speed, morph" 
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Energy Recharge Station West",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Energy Recharge Station West",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2286,
+						"y": 2722
+					},
+					{
+						"map": "dairon",
+						"x": 770,
+						"y": 174
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "/images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{@area/ghatradai}",
+							"@area/catpurdai, dfpwer, diffusion, @tech/wideblock, speed, morph, [gravity]",
+							"@area/catpurdai, dfpower, diffusion, @tech/vert, speed, morph, [gravity]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Freezer",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Freezer Upper",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2339,
+						"y": 2808
+					},
+					{
+						"map": "dairon",
+						"x": 825,
+						"y": 256
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/catpurdai, dfpower, diffusion, @tech/vert, speed, morph, [gravity]",
+							"@area/catpurdai, dfpower, diffusion, @tech/wideblock, speed, morph, [gravity]",
+							"@area/catpurdai, $nodfpower, diffusion, @tech/vert, speed, morph",
+							"@area/catpurdai, $nodfpower, diffusion, @tech/wideblock, speed, morph",
+							"@area/ghatradai, morph, dfpower"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Freezer Lower",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2339,
+						"y": 2900
+					},
+					{
+						"map": "dairon",
+						"x": 835,
+						"y": 380
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"@area/arttradai, dfpower, @tech/wideblock, speed, morph, screw, [gravity]",
+							"@area/arttradai, dfpower, spin, speed, morph, screw, [gravity]",
+							"@area/ghatradai, dfpower, morph, speed, screw, [gravity]",
+							"@area/arttradai, $nodfpower, @tech/wideblock, speed, morph, screw",
+							"@area/arttradai, $nodfpower, spin, speed, morph, screw",
+							"@area/ghatradai, $nodfpower, morph, speed, screw"
+						],
+						"item_count": 1
+					}
+					]
+				},
+				{
+					"name": "Freezer Power",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2533,
+						"y": 2806
+					},
+					{
+						"map": "dairon",
+						"x": 1018,
+						"y": 249
+					}
+					],
+					"sections": [
+					{
+						"name": "Interactive Device",
+						"chest_unopened_img": "/images/interactive.png",
+						"hosted_item": "dfpower",
+						"access_rules": [ 
+							"$IsStart|dai|map|c, grapple",
+							"$IsStart|dai|map|c, magnet",
+							"$IsStart|dai|map|c, @tech/advwall",
+							"$IsStart|dai|map|c, wave",
+							"$IsStart|dai|sav|e, speed, morph",
+							"@area/catpurdai, diffusion, @tech/vert, speed, morph",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, morph"
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Hidden Grapple Shortcut Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Hidden Grapple Shortcut Missile",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2306,
+						"y": 3069
+					},
+					{
+						"map": "dairon",
+						"x": 801,
+						"y": 521
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "/images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|dai|map|c, @tech/chute",
+							"$IsStart|dai|sav|e, speed, @tech/chute",
+							"$IsStart|dai|sav|e, speed, morph, grapple",
+							"$IsStart|dai|sav|w, @tech/chute",
+							"{$IsStart|dai|nav|s, morph, @tech/advwall}",
+							"$IsStart|dai|nav|s, morph, @tech/advwall, grapple",
+							"$IsStart|dai|nav|s, @tech/chute, @tech/advwall",
+							"@area/cattradai, @tech/advwall, speed, grapple, morph",
+							"@area/cattradai, @tech/advwall, speed, @tech/chute",
+							"@area/catpurdai, @tech/advwall, speed, grapple, morph",
+							"@area/catpurdai, @tech/advwall, speed, @tech/chute",
+							"@area/catpurdai, @tech/vert, speed, grapple, morph",
+							"@area/catpurdai, @tech/vert, speed, @tech/chute",
+							"@area/catpurdai, @tech/ibj, speed"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Save Station West Tunnels",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Save Station West Missile",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2239,
+						"y": 3064
+					},
+					{
+						"map": "dairon",
+						"x": 723,
+						"y": 514
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|dai|map|c, @tech/laybomb",
+							"$IsStart|dai|sav|e, speed, @tech/chute",
+							"$IsStart|dai|sav|w, @tech/laybomb",
+							"$IsStart|dai|nav|s, @tech/chute, @tech/advwall",
+							"@area/cattradai, @tech/chute",
+							"@area/catpurdai, @tech/ibj, speed",
+							"@area/catpurdai, @tech/advwall, speed, @tech/chute",
+							"@area/catpurdai, @tech/vert, speed, @tech/chute"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Shinespark Tutorial",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Shinespark Tutorial",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2744,
+						"y": 2944
+					},
+					{
+						"map": "dairon",
+						"x": 1232,
+						"y": 393
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Tank",
+						"chest_unopened_img": "images/energytank.png",						
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|dai|map|c, @tech/chute}",
+							"$IsStart|dai|map|c, @tech/chute, speed",
+							"$IsStart|dai|sav|e, speed",
+							"{$IsStart|dai|sav|w, @tech/chute}",
+							"{$IsStart|dai|nav|s, morph, @tech/advwall}",
+							"$IsStart|dai|nav|s, morph, @tech/advwall, speed",
+							"$IsStart|dai|sav|w, @tech/chute, speed",
+							"{@area/catpurdai, diffusion, @tech/wideblock, speed}",
+							"{@area/catpurdai, diffusion, @tech/vert, speed}",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed",
+							"@area/catpurdai, diffusion, @tech/vert, speed"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Teleport to Artaria",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Teleport to Artaria",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3714,
+						"y": 2700
+					},
+					{
+						"map": "dairon",
+						"x": 2200,
+						"y": 149
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile Pack",
+						"chest_unopened_img": "images/missilepack.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"$IsStart|dai|sav|e, speed",
+						"{$IsStart|dai|sav|e, @tech/advwall}",
+						"{@area/cattradai}",
+						"@area/cattradai, speed",
+						"@area/artyeldai"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Wide Beam Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Wide Beam Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3176,
+						"y": 2908
+					},
+					{
+						"map": "dairon",
+						"x": 1666,
+						"y": 358
+					}
+					],
+					"sections": [
+					{
+						"name": "Wide Beam",
+						"chest_unopened_img": "images/wide.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|dai|sav|e, dmpower",
+							"$IsStart|dai|sav|e, $OpenWide",
+							"@area/cattradai, dmpower, magnet",
+							"@area/cattradai, $nodmpower, $OpenWide",
+							"@area/catpurdai, dmpower, diffusion",
+							"@area/catpurdai, diffusion, $OpenWide"
+						],
+						"item_count": 1
+					},
+					{
+						"name": "Escape Wide Beam",
+						"chest_unopened_img": "images/wide.png",
+						"chest_opened_img": "images/wide.png",
+						"capture_item": false,
+						"hosted_time": "daction",
+						"access_rules": [
+							"$IsStart|dai|sav|e, $OpenWide",
+							"$IsStart|dai|sav|e, dmpower, morph",
+							"@area/cattradai, dmpower, magnet, $OpenWide",
+							"@area/cattradai, dmpower, magnet, morph",
+							"@area/cattradai, $OpenWide",
+							"@area/catpurdai, dmpower, diffusion, $OpenWide",
+							"@area/catpurdai, dmpower, diffusion, morph",
+							"@area/catpurdai, $nodmpower, diffusion, $OpenWide",
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Power Switch 1",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Dairon Main Power",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2894,
+						"y": 2971
+					},
+					{
+						"map": "dairon",
+						"x": 1379,
+						"y": 422
+					}
+					],
+					"sections": [
+					{
+						"name": "Dairon Main Power",
+						"chest_unopened_img": "images/interactive.png",
+						"hosted_item": "dmpower",
+						"access_rules": [ 
+							"@area/catpurdai, diffusion",
+							"$IsStart|dai|sav|e",
+							"@area/cattradai"
+						],
+						"item_count": 0
+					}
+					]
+				}
+				]
+			},			
+			{
+				"name": "Lake Puzzle Room",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Lake Puzzle Room",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2743,
+						"y": 3185
+					},
+					{
+						"map": "dairon",
+						"x": 1235,
+						"y": 635
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+						"storm, cross, grapple" 
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},			
+			{
+				"name": "Storm Missile Gate",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Storm Missile Gate",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 2527,
+						"y": 3176
+					},
+					{
+						"map": "dairon",
+						"x": 1010,
+						"y": 623
+					}
+					],
+					"sections": [
+					{
+						"name": "Missile+ Pack",
+						"chest_unopened_img": "images/missile+.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|dai|sav|e, speed}",
+							"$IsStart|dai|sav|e, speed, @tech/laybomb",
+							"{@area/catpurdai, diffusion, @tech/wideblock, speed}",
+							"{@area/catpurdai, diffusion, @tech/vert, speed}",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, @tech/laybomb",
+							"@area/catpurdai, diffusion, @tech/vert, speed, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},			
+			{
+				"name": "Transport to Artaria",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Transport to Artaria",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3555,
+						"y": 3050
+					},
+					{
+						"map": "dairon",
+						"x": 1990,
+						"y": 520
+					}
+					],
+					"sections": [
+					{
+						"name": "Power Bomb Tank",
+						"chest_unopened_img": "images/pbombtank.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"{$IsStart|dai|sav|e, speed, $OpenCharge, varia, morph}",
+							"$IsStart|dai|sav|e, speed, $OpenCharge, morph, varia, grapple",
+							"{$IsStart|dai|sav|e, wide, $OpenCharge, varia, morph}",
+							"$IsStart|dai|sav|e, wide, $OpenCharge, varia, morph, grapple",
+							"{@area/arttradai}",
+							"@area/arttradai, @tech/vert, morph, [varia]",
+							"@area/arttradai, spin, morph, [varia]",
+							"@area/arttardai, grapple, morph, [varia]",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, $OpenCharge, grapple, morph, [varia]",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, $OpenCharge, spin, morph, [varia]",
+							"@area/catpurdai, diffusion, @tech/vert, speed, $OpenCharge, spin, morph, [varia]",
+							"@area/catpurdai, diffusion, @tech/vert, speed, $OpenCharge, grapple, morph",
+							"@area/catpurdai, diffusion, $OpenCharge, wide, grapple, morph",
+							"@area/catpurdai, dffusion, $OpenCharge, wide, @tech/vert, morph, [varia]",
+							"@area/catpurdai, diffusion, $OpenCharge, wide, spin, morph, [varia]",
+							"@area/catpurdai, diffusion, cahrge, wide, @tech/vert, morph, [varia]"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			},
+			{
+				"name": "Yellow EMMI Introduction",
+				"access_rules": [ "" ],
+				"children": [
+				{
+					"name": "Yellow EMMI Introduction",
+					"map_locations": [
+					{
+						"map": "fullmap",
+						"x": 3028,
+						"y": 2804
+					},
+					{
+						"map": "dairon",
+						"x": 1513,
+						"y": 252
+					}
+					],
+					"sections": [
+					{
+						"name": "Energy Part",
+						"chest_unopened_img": "images/energypart.png",
+						"capture_item": true,
+						"access_rules": [ 
+							"$IsStart|dai|sav|e, speed, @tech/laybomb",
+							"@area/cattradai, @tech/advwall, morph, pbomb",
+							"@area/catpurdai, diffusion, @tech/wideblock, speed, @tech/laybomb",
+							"@area/catpurdai, diffusion, speed, @tech/laybomb"
+						],
+						"item_count": 1
+					}
+					]
+				}
+				]
+			}
+			]
+		}
+		]
+	}
+]

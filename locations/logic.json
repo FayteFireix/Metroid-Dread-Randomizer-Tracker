@@ -1,0 +1,2255 @@
+[
+	// Techniques
+	{
+		"name": "tech",
+		"sections": [
+		{
+			"name": "laybomb",
+			"access_rules": [
+				"morph, bomb",
+				"morph, cross",
+				"morph, pbomb" ],
+			"item_count": 1
+		},
+		{
+			"name": "ibj",
+			"access_rules": [
+				"morph, bomb, [cross]",
+				"morph, cross" ],
+			"item_count": 1
+		},
+		{
+			"name": "wbj",
+			"access_rules": [
+				"morph, bomb, [gravity]",
+				"gravity"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "chute",
+			"access_rules": [
+				"morph, bomb",
+				"morph, cross" ],
+			"item_count": 1
+		},
+		{
+			"name": "wideblock",
+			"access_rules": [
+				" charge,  wide",
+				" charge,  wave, [wide]",
+				" charge,  plasma, [wide]" ],
+			"item_count": 1
+		},
+		{
+			"name": "shutter",
+			"access_rules": [
+				"flash",
+				"speed",
+				"morph, bomb, [cross]",
+				"morph, cross"
+				],
+			"item_count": 1			
+		},
+		{
+			"name": "advwall",
+			"access_rules": [
+				"spin",
+				"flash" ],
+			"item_count": 1
+		},
+		{
+			"name": "hori",
+			"access_rules": [
+				"flash",
+				"speed" ],
+			"item_count": 1
+		},
+		{
+			"name": "vert",
+			"access_rules": [
+				"space",
+				"morph, cross",
+				"morph, bomb, [cross]",
+				"speed" ],
+			"item_count": 1
+		}
+		]
+	},
+
+	// Area Access
+	{
+		"name": "area",
+		"sections": [
+		// Artaria - Transport to Burenia
+		{
+			"name": "arttrabur",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|burlower",
+				"@area/burtraart_exit, $LeadsTo|burlower",
+				"@area/arttracat_exit, $LeadsTo|burlower",
+				"@area/cattraart_exit, $LeadsTo|burlower",
+				"@area/arttradai_exit, $LeadsTo|burlower",
+				"@area/daitraart_exit, $LeadsTo|burlower",
+				"@area/burlowdai_exit, $LeadsTo|burlower",
+				"@area/dailowbur_exit, $LeadsTo|burlower",
+				"@area/burtragha_exit, $LeadsTo|burlower",
+				"@area/ghatrabur_exit, $LeadsTo|burlower",
+				"@area/buruppdai_exit, $LeadsTo|burlower",
+				"@area/daiuppbur_exit, $LeadsTo|burlower",
+				"@area/cattradai_exit, $LeadsTo|burlower",
+				"@area/daitracat_exit, $LeadsTo|burlower",
+				"@area/daieasfer_exit, $LeadsTo|burlower",
+				"@area/fereasdai_exit, $LeadsTo|burlower",
+				"@area/daitragha_exit, $LeadsTo|burlower",
+				"@area/ghatradai_exit, $LeadsTo|burlower",
+				"@area/daiwesfer_exit, $LeadsTo|burlower",
+				"@area/ferwesdai_exit, $LeadsTo|burlower",
+				"@area/elutragha_exit, $LeadsTo|burlower",
+				"@area/ghatraelu_exit, $LeadsTo|burlower",
+				"@area/fertragha_exit, $LeadsTo|burlower",
+				"@area/ghatrafer_exit, $LeadsTo|burlower",
+				"@area/fertrahan_exit, $LeadsTo|burlower",
+				"@area/hantrafer_exit, $LeadsTo|burlower",
+				"@area/ghatrahan_exit, $LeadsTo|burlower",
+				"@area/hantragha_exit, $LeadsTo|burlower",
+				"@area/hantraito_exit, $LeadsTo|burlower",
+				"@area/itotrahan_exit, $LeadsTo|burlower"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "arttrabur_entry",
+			"access_rules": [ 
+				"plasma, $IsStart|art|int|c",
+				"plasma, $IsStart|art|map|c",
+				"plasma, $IsStart|art|nav|n",
+				"plasma, $IsStart|art|nav|s",
+				"plasma, $IsStart|art|sav|e",
+				"plasma, $IsStart|art|sav|n",
+				"plasma, $IsStart|art|sav|s",
+				"plasma, $IsStart|art|sav|w",
+				"plasma, @area/burtraart",
+				"plasma, @area/cattraart",
+				"plasma, @area/daitraart",
+				"plasma, @area/catredart",
+				"plasma, @area/daiyelart",
+				"plasma, @area/catbluart"
+				],
+			"item_count": 1
+		},		
+		{
+			"name": "arttrabur_exit",
+			"access_rules": [ 
+				"@area/arttrabur_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burtraart",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|artscrewat",
+				"@area/burtraart_exit, $LeadsTo|artscrewat",
+				"@area/arttracat_exit, $LeadsTo|artscrewat",
+				"@area/cattraart_exit, $LeadsTo|artscrewat",
+				"@area/arttradai_exit, $LeadsTo|artscrewat",
+				"@area/daitraart_exit, $LeadsTo|artscrewat",
+				"@area/burlowdai_exit, $LeadsTo|artscrewat",
+				"@area/dailowbur_exit, $LeadsTo|artscrewat",
+				"@area/burtragha_exit, $LeadsTo|artscrewat",
+				"@area/ghatrabur_exit, $LeadsTo|artscrewat",
+				"@area/buruppdai_exit, $LeadsTo|artscrewat",
+				"@area/daiuppbur_exit, $LeadsTo|artscrewat",
+				"@area/cattradai_exit, $LeadsTo|artscrewat",
+				"@area/daitracat_exit, $LeadsTo|artscrewat",
+				"@area/daieasfer_exit, $LeadsTo|artscrewat",
+				"@area/fereasdai_exit, $LeadsTo|artscrewat",
+				"@area/daitragha_exit, $LeadsTo|artscrewat",
+				"@area/ghatradai_exit, $LeadsTo|artscrewat",
+				"@area/daiwesfer_exit, $LeadsTo|artscrewat",
+				"@area/ferwesdai_exit, $LeadsTo|artscrewat",
+				"@area/elutragha_exit, $LeadsTo|artscrewat",
+				"@area/ghatraelu_exit, $LeadsTo|artscrewat",
+				"@area/fertragha_exit, $LeadsTo|artscrewat",
+				"@area/ghatrafer_exit, $LeadsTo|artscrewat",
+				"@area/fertrahan_exit, $LeadsTo|artscrewat",
+				"@area/hantrafer_exit, $LeadsTo|artscrewat",
+				"@area/ghatrahan_exit, $LeadsTo|artscrewat",
+				"@area/hantragha_exit, $LeadsTo|artscrewat",
+				"@area/hantraito_exit, $LeadsTo|artscrewat",
+				"@area/itotrahan_exit, $LeadsTo|artscrewat"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burtraart_entry",
+			"access_rules": [ 
+				"$IsStart|bur|map|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|sav|c",
+				"$IsStart|bur|sav|n",
+				"$IsStart|bur|sav|s",
+				"@area/arttrabur",
+				"@area/dailowbur",
+				"@area/ghatrabur",
+				"@area/daiuppbur",
+				"@area/ghagrebur",
+				"@area/fercyabur"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burtraart_exit",
+			"access_rules": [ 
+				"@area/burtraart_entry"
+				],
+			"item_count": 1
+		},		
+		// Artaria - Transport to Cataris
+		{
+			"name": "arttracat",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|catexperim",
+				"@area/burtraart_exit, $LeadsTo|catexperim",
+				"@area/arttracat_exit, $LeadsTo|catexperim",
+				"@area/cattraart_exit, $LeadsTo|catexperim",
+				"@area/arttradai_exit, $LeadsTo|catexperim",
+				"@area/daitraart_exit, $LeadsTo|catexperim",
+				"@area/burlowdai_exit, $LeadsTo|catexperim",
+				"@area/dailowbur_exit, $LeadsTo|catexperim",
+				"@area/burtragha_exit, $LeadsTo|catexperim",
+				"@area/ghatrabur_exit, $LeadsTo|catexperim",
+				"@area/buruppdai_exit, $LeadsTo|catexperim",
+				"@area/daiuppbur_exit, $LeadsTo|catexperim",
+				"@area/cattradai_exit, $LeadsTo|catexperim",
+				"@area/daitracat_exit, $LeadsTo|catexperim",
+				"@area/daieasfer_exit, $LeadsTo|catexperim",
+				"@area/fereasdai_exit, $LeadsTo|catexperim",
+				"@area/daitragha_exit, $LeadsTo|catexperim",
+				"@area/ghatradai_exit, $LeadsTo|catexperim",
+				"@area/daiwesfer_exit, $LeadsTo|catexperim",
+				"@area/ferwesdai_exit, $LeadsTo|catexperim",
+				"@area/elutragha_exit, $LeadsTo|catexperim",
+				"@area/ghatraelu_exit, $LeadsTo|catexperim",
+				"@area/fertragha_exit, $LeadsTo|catexperim",
+				"@area/ghatrafer_exit, $LeadsTo|catexperim",
+				"@area/fertrahan_exit, $LeadsTo|catexperim",
+				"@area/hantrafer_exit, $LeadsTo|catexperim",
+				"@area/ghatrahan_exit, $LeadsTo|catexperim",
+				"@area/hantragha_exit, $LeadsTo|catexperim",
+				"@area/hantraito_exit, $LeadsTo|catexperim",
+				"@area/itotrahan_exit, $LeadsTo|catexperim"
+				],
+			"item_count": 1
+		},
+			{
+			"name": "arttracat_entry",
+			"access_rules": [ 
+				"$IsStart|art|int|c",
+				"$IsStart|art|map|c",
+				"$IsStart|art|nav|n",
+				"$IsStart|art|nav|s",
+				"$IsStart|art|sav|e",
+				"$IsStart|art|sav|n",
+				"$IsStart|art|sav|s",
+				"$IsStart|art|sav|w",
+				"@area/burtraart",
+				"@area/cattraart",
+				"@area/daitraart",
+				"@area/catredart",
+				"@area/daiyelart",
+				"@area/catbluart"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "arttracat_exit",
+			"access_rules": [ 
+				"@area/arttracat_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "cattraart",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|artthermal",
+				"@area/burtraart_exit, $LeadsTo|artthermal",
+				"@area/arttracat_exit, $LeadsTo|artthermal",
+				"@area/cattraart_exit, $LeadsTo|artthermal",
+				"@area/arttradai_exit, $LeadsTo|artthermal",
+				"@area/daitraart_exit, $LeadsTo|artthermal",
+				"@area/burlowdai_exit, $LeadsTo|artthermal",
+				"@area/dailowbur_exit, $LeadsTo|artthermal",
+				"@area/burtragha_exit, $LeadsTo|artthermal",
+				"@area/ghatrabur_exit, $LeadsTo|artthermal",
+				"@area/buruppdai_exit, $LeadsTo|artthermal",
+				"@area/daiuppbur_exit, $LeadsTo|artthermal",
+				"@area/cattradai_exit, $LeadsTo|artthermal",
+				"@area/daitracat_exit, $LeadsTo|artthermal",
+				"@area/daieasfer_exit, $LeadsTo|artthermal",
+				"@area/fereasdai_exit, $LeadsTo|artthermal",
+				"@area/daitragha_exit, $LeadsTo|artthermal",
+				"@area/ghatradai_exit, $LeadsTo|artthermal",
+				"@area/daiwesfer_exit, $LeadsTo|artthermal",
+				"@area/ferwesdai_exit, $LeadsTo|artthermal",
+				"@area/elutragha_exit, $LeadsTo|artthermal",
+				"@area/ghatraelu_exit, $LeadsTo|artthermal",
+				"@area/fertragha_exit, $LeadsTo|artthermal",
+				"@area/ghatrafer_exit, $LeadsTo|artthermal",
+				"@area/fertrahan_exit, $LeadsTo|artthermal",
+				"@area/hantrafer_exit, $LeadsTo|artthermal",
+				"@area/ghatrahan_exit, $LeadsTo|artthermal",
+				"@area/hantragha_exit, $LeadsTo|artthermal",
+				"@area/hantraito_exit, $LeadsTo|artthermal",
+				"@area/itotrahan_exit, $LeadsTo|artthermal"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "cattraart_entry",
+			"access_rules": [ 
+				"$IsStart|cat|map|c",
+				"$IsStart|cat|nav|n",
+				"$IsStart|cat|nav|s",
+				"$IsStart|cat|sav|e",
+				"$IsStart|cat|sav|w",
+				"@area/arttracat",
+				"@area/daitracat",
+				"@area/artredcat",
+				"@area/artblucat",
+				"@area/daipurcat"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "cattraart_exit",
+			"access_rules": [ 
+				"@area/cattraart_entry"
+				],
+			"item_count": 1
+		},
+		// Artaria - Transport to Dairon
+		{
+			"name": "arttradai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daigrapple",
+				"@area/burtraart_exit, $LeadsTo|daigrapple",
+				"@area/arttracat_exit, $LeadsTo|daigrapple",
+				"@area/cattraart_exit, $LeadsTo|daigrapple",
+				"@area/arttradai_exit, $LeadsTo|daigrapple",
+				"@area/daitraart_exit, $LeadsTo|daigrapple",
+				"@area/burlowdai_exit, $LeadsTo|daigrapple",
+				"@area/dailowbur_exit, $LeadsTo|daigrapple",
+				"@area/burtragha_exit, $LeadsTo|daigrapple",
+				"@area/ghatrabur_exit, $LeadsTo|daigrapple",
+				"@area/buruppdai_exit, $LeadsTo|daigrapple",
+				"@area/daiuppbur_exit, $LeadsTo|daigrapple",
+				"@area/cattradai_exit, $LeadsTo|daigrapple",
+				"@area/daitracat_exit, $LeadsTo|daigrapple",
+				"@area/daieasfer_exit, $LeadsTo|daigrapple",
+				"@area/fereasdai_exit, $LeadsTo|daigrapple",
+				"@area/daitragha_exit, $LeadsTo|daigrapple",
+				"@area/ghatradai_exit, $LeadsTo|daigrapple",
+				"@area/daiwesfer_exit, $LeadsTo|daigrapple",
+				"@area/ferwesdai_exit, $LeadsTo|daigrapple",
+				"@area/elutragha_exit, $LeadsTo|daigrapple",
+				"@area/ghatraelu_exit, $LeadsTo|daigrapple",
+				"@area/fertragha_exit, $LeadsTo|daigrapple",
+				"@area/ghatrafer_exit, $LeadsTo|daigrapple",
+				"@area/fertrahan_exit, $LeadsTo|daigrapple",
+				"@area/hantrafer_exit, $LeadsTo|daigrapple",
+				"@area/ghatrahan_exit, $LeadsTo|daigrapple",
+				"@area/hantragha_exit, $LeadsTo|daigrapple",
+				"@area/hantraito_exit, $LeadsTo|daigrapple",
+				"@area/itotrahan_exit, $LeadsTo|daigrapple"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "arttradai_entry",
+			"access_rules": [ 
+				"$IsStart|art|int|c",
+				"$IsStart|art|map|c",
+				"$IsStart|art|nav|n",
+				"$IsStart|art|nav|s",
+				"$IsStart|art|sav|e",
+				"$IsStart|art|sav|n",
+				"$IsStart|art|sav|s",
+				"$IsStart|art|sav|w",
+				"@area/burtraart",
+				"@area/cattraart",
+				"@area/daitraart",
+				"@area/catredart",
+				"@area/daiyelart",
+				"@area/catbluart"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "arttradai_exit",
+			"access_rules": [ 
+				"@area/arttradai_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitraart",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|artgrapple",
+				"@area/burtraart_exit, $LeadsTo|artgrapple",
+				"@area/arttracat_exit, $LeadsTo|artgrapple",
+				"@area/cattraart_exit, $LeadsTo|artgrapple",
+				"@area/arttradai_exit, $LeadsTo|artgrapple",
+				"@area/daitraart_exit, $LeadsTo|artgrapple",
+				"@area/burlowdai_exit, $LeadsTo|artgrapple",
+				"@area/dailowbur_exit, $LeadsTo|artgrapple",
+				"@area/burtragha_exit, $LeadsTo|artgrapple",
+				"@area/ghatrabur_exit, $LeadsTo|artgrapple",
+				"@area/buruppdai_exit, $LeadsTo|artgrapple",
+				"@area/daiuppbur_exit, $LeadsTo|artgrapple",
+				"@area/cattradai_exit, $LeadsTo|artgrapple",
+				"@area/daitracat_exit, $LeadsTo|artgrapple",
+				"@area/daieasfer_exit, $LeadsTo|artgrapple",
+				"@area/fereasdai_exit, $LeadsTo|artgrapple",
+				"@area/daitragha_exit, $LeadsTo|artgrapple",
+				"@area/ghatradai_exit, $LeadsTo|artgrapple",
+				"@area/daiwesfer_exit, $LeadsTo|artgrapple",
+				"@area/ferwesdai_exit, $LeadsTo|artgrapple",
+				"@area/elutragha_exit, $LeadsTo|artgrapple",
+				"@area/ghatraelu_exit, $LeadsTo|artgrapple",
+				"@area/fertragha_exit, $LeadsTo|artgrapple",
+				"@area/ghatrafer_exit, $LeadsTo|artgrapple",
+				"@area/fertrahan_exit, $LeadsTo|artgrapple",
+				"@area/hantrafer_exit, $LeadsTo|artgrapple",
+				"@area/ghatrahan_exit, $LeadsTo|artgrapple",
+				"@area/hantragha_exit, $LeadsTo|artgrapple",
+				"@area/hantraito_exit, $LeadsTo|artgrapple",
+				"@area/itotrahan_exit, $LeadsTo|artgrapple"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitraart_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitraart_exit",
+			"access_rules": [ 
+				"@area/daitraart_entry"
+				],
+			"item_count": 1
+		},
+		// Burenia - Lower Transport to Dairon
+		{
+			"name": "burlowdai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daisubmari",
+				"@area/burtraart_exit, $LeadsTo|daisubmari",
+				"@area/arttracat_exit, $LeadsTo|daisubmari",
+				"@area/cattraart_exit, $LeadsTo|daisubmari",
+				"@area/arttradai_exit, $LeadsTo|daisubmari",
+				"@area/daitraart_exit, $LeadsTo|daisubmari",
+				"@area/burlowdai_exit, $LeadsTo|daisubmari",
+				"@area/dailowbur_exit, $LeadsTo|daisubmari",
+				"@area/burtragha_exit, $LeadsTo|daisubmari",
+				"@area/ghatrabur_exit, $LeadsTo|daisubmari",
+				"@area/buruppdai_exit, $LeadsTo|daisubmari",
+				"@area/daiuppbur_exit, $LeadsTo|daisubmari",
+				"@area/cattradai_exit, $LeadsTo|daisubmari",
+				"@area/daitracat_exit, $LeadsTo|daisubmari",
+				"@area/daieasfer_exit, $LeadsTo|daisubmari",
+				"@area/fereasdai_exit, $LeadsTo|daisubmari",
+				"@area/daitragha_exit, $LeadsTo|daisubmari",
+				"@area/ghatradai_exit, $LeadsTo|daisubmari",
+				"@area/daiwesfer_exit, $LeadsTo|daisubmari",
+				"@area/ferwesdai_exit, $LeadsTo|daisubmari",
+				"@area/elutragha_exit, $LeadsTo|daisubmari",
+				"@area/ghatraelu_exit, $LeadsTo|daisubmari",
+				"@area/fertragha_exit, $LeadsTo|daisubmari",
+				"@area/ghatrafer_exit, $LeadsTo|daisubmari",
+				"@area/fertrahan_exit, $LeadsTo|daisubmari",
+				"@area/hantrafer_exit, $LeadsTo|daisubmari",
+				"@area/ghatrahan_exit, $LeadsTo|daisubmari",
+				"@area/hantragha_exit, $LeadsTo|daisubmari",
+				"@area/hantraito_exit, $LeadsTo|daisubmari",
+				"@area/itotrahan_exit, $LeadsTo|daisubmari"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burlowdai_entry",
+			"access_rules": [ 
+				"$IsStart|bur|map|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|sav|n",
+				"$IsStart|bur|sav|s",
+				"@area/arttrabur",
+				"@area/dailowbur",
+				"@area/ghatrabur",
+				"@area/daiuppbur",
+				"@area/ghagrebur",
+				"@area/fercyabur"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burlowdai_exit",
+			"access_rules": [ 
+				"@area/burlowdai_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "dailowbur",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|bursubmari",
+				"@area/burtraart_exit, $LeadsTo|bursubmari",
+				"@area/arttracat_exit, $LeadsTo|bursubmari",
+				"@area/cattraart_exit, $LeadsTo|bursubmari",
+				"@area/arttradai_exit, $LeadsTo|bursubmari",
+				"@area/daitraart_exit, $LeadsTo|bursubmari",
+				"@area/burlowdai_exit, $LeadsTo|bursubmari",
+				"@area/dailowbur_exit, $LeadsTo|bursubmari",
+				"@area/burtragha_exit, $LeadsTo|bursubmari",
+				"@area/ghatrabur_exit, $LeadsTo|bursubmari",
+				"@area/buruppdai_exit, $LeadsTo|bursubmari",
+				"@area/daiuppbur_exit, $LeadsTo|bursubmari",
+				"@area/cattradai_exit, $LeadsTo|bursubmari",
+				"@area/daitracat_exit, $LeadsTo|bursubmari",
+				"@area/daieasfer_exit, $LeadsTo|bursubmari",
+				"@area/fereasdai_exit, $LeadsTo|bursubmari",
+				"@area/daitragha_exit, $LeadsTo|bursubmari",
+				"@area/ghatradai_exit, $LeadsTo|bursubmari",
+				"@area/daiwesfer_exit, $LeadsTo|bursubmari",
+				"@area/ferwesdai_exit, $LeadsTo|bursubmari",
+				"@area/elutragha_exit, $LeadsTo|bursubmari",
+				"@area/ghatraelu_exit, $LeadsTo|bursubmari",
+				"@area/fertragha_exit, $LeadsTo|bursubmari",
+				"@area/ghatrafer_exit, $LeadsTo|bursubmari",
+				"@area/fertrahan_exit, $LeadsTo|bursubmari",
+				"@area/hantrafer_exit, $LeadsTo|bursubmari",
+				"@area/ghatrahan_exit, $LeadsTo|bursubmari",
+				"@area/hantragha_exit, $LeadsTo|bursubmari",
+				"@area/hantraito_exit, $LeadsTo|bursubmari",
+				"@area/itotrahan_exit, $LeadsTo|bursubmari"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "dailowbur_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "dailowbur_exit",
+			"access_rules": [ 
+				"@area/dailowbur_entry"
+				],
+			"item_count": 1
+		},
+		// Burenia - Transport to Ghavoran
+		{
+			"name": "burtragha",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|gharobot",
+				"@area/burtraart_exit, $LeadsTo|gharobot",
+				"@area/arttracat_exit, $LeadsTo|gharobot",
+				"@area/cattraart_exit, $LeadsTo|gharobot",
+				"@area/arttradai_exit, $LeadsTo|gharobot",
+				"@area/daitraart_exit, $LeadsTo|gharobot",
+				"@area/burlowdai_exit, $LeadsTo|gharobot",
+				"@area/dailowbur_exit, $LeadsTo|gharobot",
+				"@area/burtragha_exit, $LeadsTo|gharobot",
+				"@area/ghatrabur_exit, $LeadsTo|gharobot",
+				"@area/buruppdai_exit, $LeadsTo|gharobot",
+				"@area/daiuppbur_exit, $LeadsTo|gharobot",
+				"@area/cattradai_exit, $LeadsTo|gharobot",
+				"@area/daitracat_exit, $LeadsTo|gharobot",
+				"@area/daieasfer_exit, $LeadsTo|gharobot",
+				"@area/fereasdai_exit, $LeadsTo|gharobot",
+				"@area/daitragha_exit, $LeadsTo|gharobot",
+				"@area/ghatradai_exit, $LeadsTo|gharobot",
+				"@area/daiwesfer_exit, $LeadsTo|gharobot",
+				"@area/ferwesdai_exit, $LeadsTo|gharobot",
+				"@area/elutragha_exit, $LeadsTo|gharobot",
+				"@area/ghatraelu_exit, $LeadsTo|gharobot",
+				"@area/fertragha_exit, $LeadsTo|gharobot",
+				"@area/ghatrafer_exit, $LeadsTo|gharobot",
+				"@area/fertrahan_exit, $LeadsTo|gharobot",
+				"@area/hantrafer_exit, $LeadsTo|gharobot",
+				"@area/ghatrahan_exit, $LeadsTo|gharobot",
+				"@area/hantragha_exit, $LeadsTo|gharobot",
+				"@area/hantraito_exit, $LeadsTo|gharobot",
+				"@area/itotrahan_exit, $LeadsTo|gharobot"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burtragha_entry",
+			"access_rules": [ 
+				"$IsStart|bur|map|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|sav|c",
+				"$IsStart|bur|sav|n",
+				"$IsStart|bur|sav|s",
+				"@area/arttrabur",
+				"@area/dailowbur",
+				"@area/ghatrabur",
+				"@area/daiuppbur",
+				"@area/ghagrebur",
+				"@area/fercyabur"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "burtragha_exit",
+			"access_rules": [ 
+				"@area/burtragha_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatrabur",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|burupper",
+				"@area/burtraart_exit, $LeadsTo|burupper",
+				"@area/arttracat_exit, $LeadsTo|burupper",
+				"@area/cattraart_exit, $LeadsTo|burupper",
+				"@area/arttradai_exit, $LeadsTo|burupper",
+				"@area/daitraart_exit, $LeadsTo|burupper",
+				"@area/burlowdai_exit, $LeadsTo|burupper",
+				"@area/dailowbur_exit, $LeadsTo|burupper",
+				"@area/burtragha_exit, $LeadsTo|burupper",
+				"@area/ghatrabur_exit, $LeadsTo|burupper",
+				"@area/buruppdai_exit, $LeadsTo|burupper",
+				"@area/daiuppbur_exit, $LeadsTo|burupper",
+				"@area/cattradai_exit, $LeadsTo|burupper",
+				"@area/daitracat_exit, $LeadsTo|burupper",
+				"@area/daieasfer_exit, $LeadsTo|burupper",
+				"@area/fereasdai_exit, $LeadsTo|burupper",
+				"@area/daitragha_exit, $LeadsTo|burupper",
+				"@area/ghatradai_exit, $LeadsTo|burupper",
+				"@area/daiwesfer_exit, $LeadsTo|burupper",
+				"@area/ferwesdai_exit, $LeadsTo|burupper",
+				"@area/elutragha_exit, $LeadsTo|burupper",
+				"@area/ghatraelu_exit, $LeadsTo|burupper",
+				"@area/fertragha_exit, $LeadsTo|burupper",
+				"@area/ghatrafer_exit, $LeadsTo|burupper",
+				"@area/fertrahan_exit, $LeadsTo|burupper",
+				"@area/hantrafer_exit, $LeadsTo|burupper",
+				"@area/ghatrahan_exit, $LeadsTo|burupper",
+				"@area/hantragha_exit, $LeadsTo|burupper",
+				"@area/hantraito_exit, $LeadsTo|burupper",
+				"@area/itotrahan_exit, $LeadsTo|burupper"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatrabur_entry",
+			"access_rules": [ 
+				"$IsStart|gha|map|c",
+				"$IsStart|gha|nav|c",
+				"$IsStart|gha|sav|c",
+				"$IsStart|gha|sav|e",
+				"@area/burtragha",
+				"@area/daitragha",
+				"@area/elutragha",
+				"@area/fertragha",
+				"@area/hantragha",
+				"@area/catoragha",
+				"@area/burgregha"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatrabur_exit",
+			"access_rules": [ 
+				"@area/ghatrabur_entry"
+				],
+			"item_count": 1
+		},
+		// Burenia - Upper Transport to Dairon
+		{
+			"name": "buruppdai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daiseabrid",
+				"@area/burtraart_exit, $LeadsTo|daiseabrid",
+				"@area/arttracat_exit, $LeadsTo|daiseabrid",
+				"@area/cattraart_exit, $LeadsTo|daiseabrid",
+				"@area/arttradai_exit, $LeadsTo|daiseabrid",
+				"@area/daitraart_exit, $LeadsTo|daiseabrid",
+				"@area/burlowdai_exit, $LeadsTo|daiseabrid",
+				"@area/dailowbur_exit, $LeadsTo|daiseabrid",
+				"@area/burtragha_exit, $LeadsTo|daiseabrid",
+				"@area/ghatrabur_exit, $LeadsTo|daiseabrid",
+				"@area/buruppdai_exit, $LeadsTo|daiseabrid",
+				"@area/daiuppbur_exit, $LeadsTo|daiseabrid",
+				"@area/cattradai_exit, $LeadsTo|daiseabrid",
+				"@area/daitracat_exit, $LeadsTo|daiseabrid",
+				"@area/daieasfer_exit, $LeadsTo|daiseabrid",
+				"@area/fereasdai_exit, $LeadsTo|daiseabrid",
+				"@area/daitragha_exit, $LeadsTo|daiseabrid",
+				"@area/ghatradai_exit, $LeadsTo|daiseabrid",
+				"@area/daiwesfer_exit, $LeadsTo|daiseabrid",
+				"@area/ferwesdai_exit, $LeadsTo|daiseabrid",
+				"@area/elutragha_exit, $LeadsTo|daiseabrid",
+				"@area/ghatraelu_exit, $LeadsTo|daiseabrid",
+				"@area/fertragha_exit, $LeadsTo|daiseabrid",
+				"@area/ghatrafer_exit, $LeadsTo|daiseabrid",
+				"@area/fertrahan_exit, $LeadsTo|daiseabrid",
+				"@area/hantrafer_exit, $LeadsTo|daiseabrid",
+				"@area/ghatrahan_exit, $LeadsTo|daiseabrid",
+				"@area/hantragha_exit, $LeadsTo|daiseabrid",
+				"@area/hantraito_exit, $LeadsTo|daiseabrid",
+				"@area/itotrahan_exit, $LeadsTo|daiseabrid"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "buruppdai_entry",
+			"access_rules": [ 
+				"$IsStart|bur|map|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|sav|c",
+				"$IsStart|bur|sav|n",
+				"$IsStart|bur|sav|s",
+				"@area/arttrabur",
+				"@area/dailowbur",
+				"@area/ghatrabur",
+				"@area/daiuppbur",
+				"@area/ghagrebur",
+				"@area/fercyabur"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "buruppdai_exit",
+			"access_rules": [ 
+				"@area/buruppdai_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daiuppbur",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|burseabrid",
+				"@area/burtraart_exit, $LeadsTo|burseabrid",
+				"@area/arttracat_exit, $LeadsTo|burseabrid",
+				"@area/cattraart_exit, $LeadsTo|burseabrid",
+				"@area/arttradai_exit, $LeadsTo|burseabrid",
+				"@area/daitraart_exit, $LeadsTo|burseabrid",
+				"@area/burlowdai_exit, $LeadsTo|burseabrid",
+				"@area/dailowbur_exit, $LeadsTo|burseabrid",
+				"@area/burtragha_exit, $LeadsTo|burseabrid",
+				"@area/ghatrabur_exit, $LeadsTo|burseabrid",
+				"@area/buruppdai_exit, $LeadsTo|burseabrid",
+				"@area/daiuppbur_exit, $LeadsTo|burseabrid",
+				"@area/cattradai_exit, $LeadsTo|burseabrid",
+				"@area/daitracat_exit, $LeadsTo|burseabrid",
+				"@area/daieasfer_exit, $LeadsTo|burseabrid",
+				"@area/fereasdai_exit, $LeadsTo|burseabrid",
+				"@area/daitragha_exit, $LeadsTo|burseabrid",
+				"@area/ghatradai_exit, $LeadsTo|burseabrid",
+				"@area/daiwesfer_exit, $LeadsTo|burseabrid",
+				"@area/ferwesdai_exit, $LeadsTo|burseabrid",
+				"@area/elutragha_exit, $LeadsTo|burseabrid",
+				"@area/ghatraelu_exit, $LeadsTo|burseabrid",
+				"@area/fertragha_exit, $LeadsTo|burseabrid",
+				"@area/ghatrafer_exit, $LeadsTo|burseabrid",
+				"@area/fertrahan_exit, $LeadsTo|burseabrid",
+				"@area/hantrafer_exit, $LeadsTo|burseabrid",
+				"@area/ghatrahan_exit, $LeadsTo|burseabrid",
+				"@area/hantragha_exit, $LeadsTo|burseabrid",
+				"@area/hantraito_exit, $LeadsTo|burseabrid",
+				"@area/itotrahan_exit, $LeadsTo|burseabrid"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daiuppbur_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daiuppbur_exit",
+			"access_rules": [ 
+				"@area/daiuppbur_entry"
+				],
+			"item_count": 1
+		},
+		// Cataris - Transport to Dairon
+		{
+			"name": "cattradai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daientranc",
+				"@area/burtraart_exit, $LeadsTo|daientranc",
+				"@area/arttracat_exit, $LeadsTo|daientranc",
+				"@area/cattraart_exit, $LeadsTo|daientranc",
+				"@area/arttradai_exit, $LeadsTo|daientranc",
+				"@area/daitraart_exit, $LeadsTo|daientranc",
+				"@area/burlowdai_exit, $LeadsTo|daientranc",
+				"@area/dailowbur_exit, $LeadsTo|daientranc",
+				"@area/burtragha_exit, $LeadsTo|daientranc",
+				"@area/ghatrabur_exit, $LeadsTo|daientranc",
+				"@area/buruppdai_exit, $LeadsTo|daientranc",
+				"@area/daiuppbur_exit, $LeadsTo|daientranc",
+				"@area/cattradai_exit, $LeadsTo|daientranc",
+				"@area/daitracat_exit, $LeadsTo|daientranc",
+				"@area/daieasfer_exit, $LeadsTo|daientranc",
+				"@area/fereasdai_exit, $LeadsTo|daientranc",
+				"@area/daitragha_exit, $LeadsTo|daientranc",
+				"@area/ghatradai_exit, $LeadsTo|daientranc",
+				"@area/daiwesfer_exit, $LeadsTo|daientranc",
+				"@area/ferwesdai_exit, $LeadsTo|daientranc",
+				"@area/elutragha_exit, $LeadsTo|daientranc",
+				"@area/ghatraelu_exit, $LeadsTo|daientranc",
+				"@area/fertragha_exit, $LeadsTo|daientranc",
+				"@area/ghatrafer_exit, $LeadsTo|daientranc",
+				"@area/fertrahan_exit, $LeadsTo|daientranc",
+				"@area/hantrafer_exit, $LeadsTo|daientranc",
+				"@area/ghatrahan_exit, $LeadsTo|daientranc",
+				"@area/hantragha_exit, $LeadsTo|daientranc",
+				"@area/hantraito_exit, $LeadsTo|daientranc",
+				"@area/itotrahan_exit, $LeadsTo|daientranc"				
+				],
+			"item_count": 1
+		},
+		{
+			"name": "cattradai_entry",
+			"access_rules": [ 
+				"$IsStart|cat|map|c",
+				"$IsStart|cat|nav|n",
+				"$IsStart|cat|nav|s",
+				"$IsStart|cat|sav|e",
+				"$IsStart|cat|sav|w",
+				"@area/arttracat",
+				"@area/daitracat",
+				"@area/artredcat",
+				"@area/artblucat",
+				"@area/daipurcat"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "cattradai_exit",
+			"access_rules": [ 
+				"@area/cattradai_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitracat",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|catcentral",
+				"@area/burtraart_exit, $LeadsTo|catcentral",
+				"@area/arttracat_exit, $LeadsTo|catcentral",
+				"@area/cattraart_exit, $LeadsTo|catcentral",
+				"@area/arttradai_exit, $LeadsTo|catcentral",
+				"@area/daitraart_exit, $LeadsTo|catcentral",
+				"@area/burlowdai_exit, $LeadsTo|catcentral",
+				"@area/dailowbur_exit, $LeadsTo|catcentral",
+				"@area/burtragha_exit, $LeadsTo|catcentral",
+				"@area/ghatrabur_exit, $LeadsTo|catcentral",
+				"@area/buruppdai_exit, $LeadsTo|catcentral",
+				"@area/daiuppbur_exit, $LeadsTo|catcentral",
+				"@area/cattradai_exit, $LeadsTo|catcentral",
+				"@area/daitracat_exit, $LeadsTo|catcentral",
+				"@area/daieasfer_exit, $LeadsTo|catcentral",
+				"@area/fereasdai_exit, $LeadsTo|catcentral",
+				"@area/daitragha_exit, $LeadsTo|catcentral",
+				"@area/ghatradai_exit, $LeadsTo|catcentral",
+				"@area/daiwesfer_exit, $LeadsTo|catcentral",
+				"@area/ferwesdai_exit, $LeadsTo|catcentral",
+				"@area/elutragha_exit, $LeadsTo|catcentral",
+				"@area/ghatraelu_exit, $LeadsTo|catcentral",
+				"@area/fertragha_exit, $LeadsTo|catcentral",
+				"@area/ghatrafer_exit, $LeadsTo|catcentral",
+				"@area/fertrahan_exit, $LeadsTo|catcentral",
+				"@area/hantrafer_exit, $LeadsTo|catcentral",
+				"@area/ghatrahan_exit, $LeadsTo|catcentral",
+				"@area/hantragha_exit, $LeadsTo|catcentral",
+				"@area/hantraito_exit, $LeadsTo|catcentral",
+				"@area/itotrahan_exit, $LeadsTo|catcentral"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitracat_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitracat_exit",
+			"access_rules": [ 
+				"@area/daitracat_entry"
+				],
+			"item_count": 1
+		},
+		// Dairon - East Transport to Ferenia
+		{
+			"name": "daieasfer",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|ferqrenter",
+				"@area/burtraart_exit, $LeadsTo|ferqrenter",
+				"@area/arttracat_exit, $LeadsTo|ferqrenter",
+				"@area/cattraart_exit, $LeadsTo|ferqrenter",
+				"@area/arttradai_exit, $LeadsTo|ferqrenter",
+				"@area/daitraart_exit, $LeadsTo|ferqrenter",
+				"@area/burlowdai_exit, $LeadsTo|ferqrenter",
+				"@area/dailowbur_exit, $LeadsTo|ferqrenter",
+				"@area/burtragha_exit, $LeadsTo|ferqrenter",
+				"@area/ghatrabur_exit, $LeadsTo|ferqrenter",
+				"@area/buruppdai_exit, $LeadsTo|ferqrenter",
+				"@area/daiuppbur_exit, $LeadsTo|ferqrenter",
+				"@area/cattradai_exit, $LeadsTo|ferqrenter",
+				"@area/daitracat_exit, $LeadsTo|ferqrenter",
+				"@area/daieasfer_exit, $LeadsTo|ferqrenter",
+				"@area/fereasdai_exit, $LeadsTo|ferqrenter",
+				"@area/daitragha_exit, $LeadsTo|ferqrenter",
+				"@area/ghatradai_exit, $LeadsTo|ferqrenter",
+				"@area/daiwesfer_exit, $LeadsTo|ferqrenter",
+				"@area/ferwesdai_exit, $LeadsTo|ferqrenter",
+				"@area/elutragha_exit, $LeadsTo|ferqrenter",
+				"@area/ghatraelu_exit, $LeadsTo|ferqrenter",
+				"@area/fertragha_exit, $LeadsTo|ferqrenter",
+				"@area/ghatrafer_exit, $LeadsTo|ferqrenter",
+				"@area/fertrahan_exit, $LeadsTo|ferqrenter",
+				"@area/hantrafer_exit, $LeadsTo|ferqrenter",
+				"@area/ghatrahan_exit, $LeadsTo|ferqrenter",
+				"@area/hantragha_exit, $LeadsTo|ferqrenter",
+				"@area/hantraito_exit, $LeadsTo|ferqrenter",
+				"@area/itotrahan_exit, $LeadsTo|ferqrenter"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daieasfer_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daieasfer_exit",
+			"access_rules": [ 
+				"@area/daieasfer_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fereasdai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daisuperhe",
+				"@area/burtraart_exit, $LeadsTo|daisuperhe",
+				"@area/arttracat_exit, $LeadsTo|daisuperhe",
+				"@area/cattraart_exit, $LeadsTo|daisuperhe",
+				"@area/arttradai_exit, $LeadsTo|daisuperhe",
+				"@area/daitraart_exit, $LeadsTo|daisuperhe",
+				"@area/burlowdai_exit, $LeadsTo|daisuperhe",
+				"@area/dailowbur_exit, $LeadsTo|daisuperhe",
+				"@area/burtragha_exit, $LeadsTo|daisuperhe",
+				"@area/ghatrabur_exit, $LeadsTo|daisuperhe",
+				"@area/buruppdai_exit, $LeadsTo|daisuperhe",
+				"@area/daiuppbur_exit, $LeadsTo|daisuperhe",
+				"@area/cattradai_exit, $LeadsTo|daisuperhe",
+				"@area/daitracat_exit, $LeadsTo|daisuperhe",
+				"@area/daieasfer_exit, $LeadsTo|daisuperhe",
+				"@area/fereasdai_exit, $LeadsTo|daisuperhe",
+				"@area/daitragha_exit, $LeadsTo|daisuperhe",
+				"@area/ghatradai_exit, $LeadsTo|daisuperhe",
+				"@area/daiwesfer_exit, $LeadsTo|daisuperhe",
+				"@area/ferwesdai_exit, $LeadsTo|daisuperhe",
+				"@area/elutragha_exit, $LeadsTo|daisuperhe",
+				"@area/ghatraelu_exit, $LeadsTo|daisuperhe",
+				"@area/fertragha_exit, $LeadsTo|daisuperhe",
+				"@area/ghatrafer_exit, $LeadsTo|daisuperhe",
+				"@area/fertrahan_exit, $LeadsTo|daisuperhe",
+				"@area/hantrafer_exit, $LeadsTo|daisuperhe",
+				"@area/ghatrahan_exit, $LeadsTo|daisuperhe",
+				"@area/hantragha_exit, $LeadsTo|daisuperhe",
+				"@area/hantraito_exit, $LeadsTo|daisuperhe",
+				"@area/itotrahan_exit, $LeadsTo|daisuperhe"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fereasdai_entry",
+			"access_rules": [ 
+				"$IsStart|fer|map|c",
+				"$IsStart|fer|nav|c",
+				"$IsStart|fer|sav|c",
+				"$IsStart|fer|sav|e",
+				"@area/daieasfer",
+				"@area/daiwesfer",
+				"@area/ghatrafer",
+				"@area/hantrafer",
+				"@area/burcyafer"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fereasdai_exit",
+			"access_rules": [ 
+				"@area/fereasdai_entry"
+				],
+			"item_count": 1
+		},
+		// Dairon - Transport to Ghavoran
+		{
+			"name": "daitragha",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|ghaearlysu",
+				"@area/burtraart_exit, $LeadsTo|ghaearlysu",
+				"@area/arttracat_exit, $LeadsTo|ghaearlysu",
+				"@area/cattraart_exit, $LeadsTo|ghaearlysu",
+				"@area/arttradai_exit, $LeadsTo|ghaearlysu",
+				"@area/daitraart_exit, $LeadsTo|ghaearlysu",
+				"@area/burlowdai_exit, $LeadsTo|ghaearlysu",
+				"@area/dailowbur_exit, $LeadsTo|ghaearlysu",
+				"@area/burtragha_exit, $LeadsTo|ghaearlysu",
+				"@area/ghatrabur_exit, $LeadsTo|ghaearlysu",
+				"@area/buruppdai_exit, $LeadsTo|ghaearlysu",
+				"@area/daiuppbur_exit, $LeadsTo|ghaearlysu",
+				"@area/cattradai_exit, $LeadsTo|ghaearlysu",
+				"@area/daitracat_exit, $LeadsTo|ghaearlysu",
+				"@area/daieasfer_exit, $LeadsTo|ghaearlysu",
+				"@area/fereasdai_exit, $LeadsTo|ghaearlysu",
+				"@area/daitragha_exit, $LeadsTo|ghaearlysu",
+				"@area/ghatradai_exit, $LeadsTo|ghaearlysu",
+				"@area/daiwesfer_exit, $LeadsTo|ghaearlysu",
+				"@area/ferwesdai_exit, $LeadsTo|ghaearlysu",
+				"@area/elutragha_exit, $LeadsTo|ghaearlysu",
+				"@area/ghatraelu_exit, $LeadsTo|ghaearlysu",
+				"@area/fertragha_exit, $LeadsTo|ghaearlysu",
+				"@area/ghatrafer_exit, $LeadsTo|ghaearlysu",
+				"@area/fertrahan_exit, $LeadsTo|ghaearlysu",
+				"@area/hantrafer_exit, $LeadsTo|ghaearlysu",
+				"@area/ghatrahan_exit, $LeadsTo|ghaearlysu",
+				"@area/hantragha_exit, $LeadsTo|ghaearlysu",
+				"@area/hantraito_exit, $LeadsTo|ghaearlysu",
+				"@area/itotrahan_exit, $LeadsTo|ghaearlysu"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitragha_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daitragha_exit",
+			"access_rules": [ 
+				"@area/daitragha_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatradai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daifreezer",
+				"@area/burtraart_exit, $LeadsTo|daifreezer",
+				"@area/arttracat_exit, $LeadsTo|daifreezer",
+				"@area/cattraart_exit, $LeadsTo|daifreezer",
+				"@area/arttradai_exit, $LeadsTo|daifreezer",
+				"@area/daitraart_exit, $LeadsTo|daifreezer",
+				"@area/burlowdai_exit, $LeadsTo|daifreezer",
+				"@area/dailowbur_exit, $LeadsTo|daifreezer",
+				"@area/burtragha_exit, $LeadsTo|daifreezer",
+				"@area/ghatrabur_exit, $LeadsTo|daifreezer",
+				"@area/buruppdai_exit, $LeadsTo|daifreezer",
+				"@area/daiuppbur_exit, $LeadsTo|daifreezer",
+				"@area/cattradai_exit, $LeadsTo|daifreezer",
+				"@area/daitracat_exit, $LeadsTo|daifreezer",
+				"@area/daieasfer_exit, $LeadsTo|daifreezer",
+				"@area/fereasdai_exit, $LeadsTo|daifreezer",
+				"@area/daitragha_exit, $LeadsTo|daifreezer",
+				"@area/ghatradai_exit, $LeadsTo|daifreezer",
+				"@area/daiwesfer_exit, $LeadsTo|daifreezer",
+				"@area/ferwesdai_exit, $LeadsTo|daifreezer",
+				"@area/elutragha_exit, $LeadsTo|daifreezer",
+				"@area/ghatraelu_exit, $LeadsTo|daifreezer",
+				"@area/fertragha_exit, $LeadsTo|daifreezer",
+				"@area/ghatrafer_exit, $LeadsTo|daifreezer",
+				"@area/fertrahan_exit, $LeadsTo|daifreezer",
+				"@area/hantrafer_exit, $LeadsTo|daifreezer",
+				"@area/ghatrahan_exit, $LeadsTo|daifreezer",
+				"@area/hantragha_exit, $LeadsTo|daifreezer",
+				"@area/hantraito_exit, $LeadsTo|daifreezer",
+				"@area/itotrahan_exit, $LeadsTo|daifreezer"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatradai_entry",
+			"access_rules": [ 
+				"$IsStart|gha|map|c",
+				"$IsStart|gha|nav|c",
+				"$IsStart|gha|sav|c",
+				"$IsStart|gha|sav|e",
+				"@area/burtragha",
+				"@area/daitragha",
+				"@area/elutragha",
+				"@area/fertragha",
+				"@area/hantragha",
+				"@area/catoragha",
+				"@area/burgregha"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatradai_exit",
+			"access_rules": [ 
+				"@area/ghatradai_entry"
+				],
+			"item_count": 1
+		},
+		// Dairon - West Transport to Ferenia
+		{
+			"name": "daiwesfer",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|ferqrexit",
+				"@area/burtraart_exit, $LeadsTo|ferqrexit",
+				"@area/arttracat_exit, $LeadsTo|ferqrexit",
+				"@area/cattraart_exit, $LeadsTo|ferqrexit",
+				"@area/arttradai_exit, $LeadsTo|ferqrexit",
+				"@area/daitraart_exit, $LeadsTo|ferqrexit",
+				"@area/burlowdai_exit, $LeadsTo|ferqrexit",
+				"@area/dailowbur_exit, $LeadsTo|ferqrexit",
+				"@area/burtragha_exit, $LeadsTo|ferqrexit",
+				"@area/ghatrabur_exit, $LeadsTo|ferqrexit",
+				"@area/buruppdai_exit, $LeadsTo|ferqrexit",
+				"@area/daiuppbur_exit, $LeadsTo|ferqrexit",
+				"@area/cattradai_exit, $LeadsTo|ferqrexit",
+				"@area/daitracat_exit, $LeadsTo|ferqrexit",
+				"@area/daieasfer_exit, $LeadsTo|ferqrexit",
+				"@area/fereasdai_exit, $LeadsTo|ferqrexit",
+				"@area/daitragha_exit, $LeadsTo|ferqrexit",
+				"@area/ghatradai_exit, $LeadsTo|ferqrexit",
+				"@area/daiwesfer_exit, $LeadsTo|ferqrexit",
+				"@area/ferwesdai_exit, $LeadsTo|ferqrexit",
+				"@area/elutragha_exit, $LeadsTo|ferqrexit",
+				"@area/ghatraelu_exit, $LeadsTo|ferqrexit",
+				"@area/fertragha_exit, $LeadsTo|ferqrexit",
+				"@area/ghatrafer_exit, $LeadsTo|ferqrexit",
+				"@area/fertrahan_exit, $LeadsTo|ferqrexit",
+				"@area/hantrafer_exit, $LeadsTo|ferqrexit",
+				"@area/ghatrahan_exit, $LeadsTo|ferqrexit",
+				"@area/hantragha_exit, $LeadsTo|ferqrexit",
+				"@area/hantraito_exit, $LeadsTo|ferqrexit",
+				"@area/itotrahan_exit, $LeadsTo|ferqrexit"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daiwesfer_entry",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "daiwesfer_exit",
+			"access_rules": [ 
+				"@area/daiwesfer_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ferwesdai",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|daidnastat",
+				"@area/burtraart_exit, $LeadsTo|daidnastat",
+				"@area/arttracat_exit, $LeadsTo|daidnastat",
+				"@area/cattraart_exit, $LeadsTo|daidnastat",
+				"@area/arttradai_exit, $LeadsTo|daidnastat",
+				"@area/daitraart_exit, $LeadsTo|daidnastat",
+				"@area/burlowdai_exit, $LeadsTo|daidnastat",
+				"@area/dailowbur_exit, $LeadsTo|daidnastat",
+				"@area/burtragha_exit, $LeadsTo|daidnastat",
+				"@area/ghatrabur_exit, $LeadsTo|daidnastat",
+				"@area/buruppdai_exit, $LeadsTo|daidnastat",
+				"@area/daiuppbur_exit, $LeadsTo|daidnastat",
+				"@area/cattradai_exit, $LeadsTo|daidnastat",
+				"@area/daitracat_exit, $LeadsTo|daidnastat",
+				"@area/daieasfer_exit, $LeadsTo|daidnastat",
+				"@area/fereasdai_exit, $LeadsTo|daidnastat",
+				"@area/daitragha_exit, $LeadsTo|daidnastat",
+				"@area/ghatradai_exit, $LeadsTo|daidnastat",
+				"@area/daiwesfer_exit, $LeadsTo|daidnastat",
+				"@area/ferwesdai_exit, $LeadsTo|daidnastat",
+				"@area/elutragha_exit, $LeadsTo|daidnastat",
+				"@area/ghatraelu_exit, $LeadsTo|daidnastat",
+				"@area/fertragha_exit, $LeadsTo|daidnastat",
+				"@area/ghatrafer_exit, $LeadsTo|daidnastat",
+				"@area/fertrahan_exit, $LeadsTo|daidnastat",
+				"@area/hantrafer_exit, $LeadsTo|daidnastat",
+				"@area/ghatrahan_exit, $LeadsTo|daidnastat",
+				"@area/hantragha_exit, $LeadsTo|daidnastat",
+				"@area/hantraito_exit, $LeadsTo|daidnastat",
+				"@area/itotrahan_exit, $LeadsTo|daidnastat"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ferwesdai_entry",
+			"access_rules": [ 
+				"$IsStart|fer|map|c",
+				"$IsStart|fer|nav|c",
+				"$IsStart|fer|sav|c",
+				"$IsStart|fer|sav|e",
+				"@area/daieasfer",
+				"@area/daiwesfer",
+				"@area/ghatrafer",
+				"@area/hantrafer",
+				"@area/burcyafer"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ferwesdai_exit",
+			"access_rules": [ 
+				"@area/ferwesdai_entry"
+				],
+			"item_count": 1
+		},
+		// Elun - Transport to Ghavoran
+		{
+			"name": "elutragha",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|ghaflipper",
+				"@area/burtraart_exit, $LeadsTo|ghaflipper",
+				"@area/arttracat_exit, $LeadsTo|ghaflipper",
+				"@area/cattraart_exit, $LeadsTo|ghaflipper",
+				"@area/arttradai_exit, $LeadsTo|ghaflipper",
+				"@area/daitraart_exit, $LeadsTo|ghaflipper",
+				"@area/burlowdai_exit, $LeadsTo|ghaflipper",
+				"@area/dailowbur_exit, $LeadsTo|ghaflipper",
+				"@area/burtragha_exit, $LeadsTo|ghaflipper",
+				"@area/ghatrabur_exit, $LeadsTo|ghaflipper",
+				"@area/buruppdai_exit, $LeadsTo|ghaflipper",
+				"@area/daiuppbur_exit, $LeadsTo|ghaflipper",
+				"@area/cattradai_exit, $LeadsTo|ghaflipper",
+				"@area/daitracat_exit, $LeadsTo|ghaflipper",
+				"@area/daieasfer_exit, $LeadsTo|ghaflipper",
+				"@area/fereasdai_exit, $LeadsTo|ghaflipper",
+				"@area/daitragha_exit, $LeadsTo|ghaflipper",
+				"@area/ghatradai_exit, $LeadsTo|ghaflipper",
+				"@area/daiwesfer_exit, $LeadsTo|ghaflipper",
+				"@area/ferwesdai_exit, $LeadsTo|ghaflipper",
+				"@area/elutragha_exit, $LeadsTo|ghaflipper",
+				"@area/ghatraelu_exit, $LeadsTo|ghaflipper",
+				"@area/fertragha_exit, $LeadsTo|ghaflipper",
+				"@area/ghatrafer_exit, $LeadsTo|ghaflipper",
+				"@area/fertrahan_exit, $LeadsTo|ghaflipper",
+				"@area/hantrafer_exit, $LeadsTo|ghaflipper",
+				"@area/ghatrahan_exit, $LeadsTo|ghaflipper",
+				"@area/hantragha_exit, $LeadsTo|ghaflipper",
+				"@area/hantraito_exit, $LeadsTo|ghaflipper",
+				"@area/itotrahan_exit, $LeadsTo|ghaflipper"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "elutragha_entry",
+			"access_rules": [ 
+				"$IsStart|elu|sav|c",
+				"@area/ghatraelu"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "elutragha_exit",
+			"access_rules": [ 
+				"@area/elutragha_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatraelu",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|eelun",
+				"@area/burtraart_exit, $LeadsTo|eelun",
+				"@area/arttracat_exit, $LeadsTo|eelun",
+				"@area/cattraart_exit, $LeadsTo|eelun",
+				"@area/arttradai_exit, $LeadsTo|eelun",
+				"@area/daitraart_exit, $LeadsTo|eelun",
+				"@area/burlowdai_exit, $LeadsTo|eelun",
+				"@area/dailowbur_exit, $LeadsTo|eelun",
+				"@area/burtragha_exit, $LeadsTo|eelun",
+				"@area/ghatrabur_exit, $LeadsTo|eelun",
+				"@area/buruppdai_exit, $LeadsTo|eelun",
+				"@area/daiuppbur_exit, $LeadsTo|eelun",
+				"@area/cattradai_exit, $LeadsTo|eelun",
+				"@area/daitracat_exit, $LeadsTo|eelun",
+				"@area/daieasfer_exit, $LeadsTo|eelun",
+				"@area/fereasdai_exit, $LeadsTo|eelun",
+				"@area/daitragha_exit, $LeadsTo|eelun",
+				"@area/ghatradai_exit, $LeadsTo|eelun",
+				"@area/daiwesfer_exit, $LeadsTo|eelun",
+				"@area/ferwesdai_exit, $LeadsTo|eelun",
+				"@area/elutragha_exit, $LeadsTo|eelun",
+				"@area/ghatraelu_exit, $LeadsTo|eelun",
+				"@area/fertragha_exit, $LeadsTo|eelun",
+				"@area/ghatrafer_exit, $LeadsTo|eelun",
+				"@area/fertrahan_exit, $LeadsTo|eelun",
+				"@area/hantrafer_exit, $LeadsTo|eelun",
+				"@area/ghatrahan_exit, $LeadsTo|eelun",
+				"@area/hantragha_exit, $LeadsTo|eelun",
+				"@area/hantraito_exit, $LeadsTo|eelun",
+				"@area/itotrahan_exit, $LeadsTo|eelun"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatraelu_entry",
+			"access_rules": [ 
+				"$IsStart|gha|map|c",
+				"$IsStart|gha|nav|c",
+				"$IsStart|gha|sav|c",
+				"$IsStart|gha|sav|e",
+				"@area/burtragha",
+				"@area/daitragha",
+				"@area/elutragha",
+				"@area/fertragha",
+				"@area/hantragha",
+				"@area/catoragha",
+				"@area/burgregha"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatraelu_exit",
+			"access_rules": [ 
+				"@area/ghatraelu_entry"
+				],
+			"item_count": 1
+		},
+		// Ferenia - Transport to Ghavoran
+		{
+			"name": "fertragha",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|ghastormga",
+				"@area/burtraart_exit, $LeadsTo|ghastormga",
+				"@area/arttracat_exit, $LeadsTo|ghastormga",
+				"@area/cattraart_exit, $LeadsTo|ghastormga",
+				"@area/arttradai_exit, $LeadsTo|ghastormga",
+				"@area/daitraart_exit, $LeadsTo|ghastormga",
+				"@area/burlowdai_exit, $LeadsTo|ghastormga",
+				"@area/dailowbur_exit, $LeadsTo|ghastormga",
+				"@area/burtragha_exit, $LeadsTo|ghastormga",
+				"@area/ghatrabur_exit, $LeadsTo|ghastormga",
+				"@area/buruppdai_exit, $LeadsTo|ghastormga",
+				"@area/daiuppbur_exit, $LeadsTo|ghastormga",
+				"@area/cattradai_exit, $LeadsTo|ghastormga",
+				"@area/daitracat_exit, $LeadsTo|ghastormga",
+				"@area/daieasfer_exit, $LeadsTo|ghastormga",
+				"@area/fereasdai_exit, $LeadsTo|ghastormga",
+				"@area/daitragha_exit, $LeadsTo|ghastormga",
+				"@area/ghatradai_exit, $LeadsTo|ghastormga",
+				"@area/daiwesfer_exit, $LeadsTo|ghastormga",
+				"@area/ferwesdai_exit, $LeadsTo|ghastormga",
+				"@area/elutragha_exit, $LeadsTo|ghastormga",
+				"@area/ghatraelu_exit, $LeadsTo|ghastormga",
+				"@area/fertragha_exit, $LeadsTo|ghastormga",
+				"@area/ghatrafer_exit, $LeadsTo|ghastormga",
+				"@area/fertrahan_exit, $LeadsTo|ghastormga",
+				"@area/hantrafer_exit, $LeadsTo|ghastormga",
+				"@area/ghatrahan_exit, $LeadsTo|ghastormga",
+				"@area/hantragha_exit, $LeadsTo|ghastormga",
+				"@area/hantraito_exit, $LeadsTo|ghastormga",
+				"@area/itotrahan_exit, $LeadsTo|ghastormga"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fertragha_entry",
+			"access_rules": [ 
+				"$IsStart|fer|map|c",
+				"$IsStart|fer|nav|c",
+				"$IsStart|fer|sav|c",
+				"$IsStart|fer|sav|e",
+				"@area/daieasfer",
+				"@area/daiwesfer",
+				"@area/ghatrafer",
+				"@area/hantrafer",
+				"@area/burcyafer"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fertragha_exit",
+			"access_rules": [ 
+				"@area/fertragha_entry"
+				],
+			"item_count": 1
+		},			
+		{
+			"name": "ghatrafer",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|fermaingat",
+				"@area/burtraart_exit, $LeadsTo|fermaingat",
+				"@area/arttracat_exit, $LeadsTo|fermaingat",
+				"@area/cattraart_exit, $LeadsTo|fermaingat",
+				"@area/arttradai_exit, $LeadsTo|fermaingat",
+				"@area/daitraart_exit, $LeadsTo|fermaingat",
+				"@area/burlowdai_exit, $LeadsTo|fermaingat",
+				"@area/dailowbur_exit, $LeadsTo|fermaingat",
+				"@area/burtragha_exit, $LeadsTo|fermaingat",
+				"@area/ghatrabur_exit, $LeadsTo|fermaingat",
+				"@area/buruppdai_exit, $LeadsTo|fermaingat",
+				"@area/daiuppbur_exit, $LeadsTo|fermaingat",
+				"@area/cattradai_exit, $LeadsTo|fermaingat",
+				"@area/daitracat_exit, $LeadsTo|fermaingat",
+				"@area/daieasfer_exit, $LeadsTo|fermaingat",
+				"@area/fereasdai_exit, $LeadsTo|fermaingat",
+				"@area/daitragha_exit, $LeadsTo|fermaingat",
+				"@area/ghatradai_exit, $LeadsTo|fermaingat",
+				"@area/daiwesfer_exit, $LeadsTo|fermaingat",
+				"@area/ferwesdai_exit, $LeadsTo|fermaingat",
+				"@area/elutragha_exit, $LeadsTo|fermaingat",
+				"@area/ghatraelu_exit, $LeadsTo|fermaingat",
+				"@area/fertragha_exit, $LeadsTo|fermaingat",
+				"@area/ghatrafer_exit, $LeadsTo|fermaingat",
+				"@area/fertrahan_exit, $LeadsTo|fermaingat",
+				"@area/hantrafer_exit, $LeadsTo|fermaingat",
+				"@area/ghatrahan_exit, $LeadsTo|fermaingat",
+				"@area/hantragha_exit, $LeadsTo|fermaingat",
+				"@area/hantraito_exit, $LeadsTo|fermaingat",
+				"@area/itotrahan_exit, $LeadsTo|fermaingat"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatrafer_entry",
+			"access_rules": [ 
+				"$IsStart|gha|map|c",
+				"$IsStart|gha|nav|c",
+				"$IsStart|gha|sav|c",
+				"$IsStart|gha|sav|e",
+				"@area/burtragha",
+				"@area/daitragha",
+				"@area/elutragha",
+				"@area/fertragha",
+				"@area/hantragha",
+				"@area/catoragha",
+				"@area/burgregha"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatrafer_exit",
+			"access_rules": [ 
+				"@area/ghatrafer_entry"
+				],
+			"item_count": 1
+		},
+		// Ferenia - Transport to Hanubia
+		{
+			"name": "fertrahan",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|hanemmi",
+				"@area/burtraart_exit, $LeadsTo|hanemmi",
+				"@area/arttracat_exit, $LeadsTo|hanemmi",
+				"@area/cattraart_exit, $LeadsTo|hanemmi",
+				"@area/arttradai_exit, $LeadsTo|hanemmi",
+				"@area/daitraart_exit, $LeadsTo|hanemmi",
+				"@area/burlowdai_exit, $LeadsTo|hanemmi",
+				"@area/dailowbur_exit, $LeadsTo|hanemmi",
+				"@area/burtragha_exit, $LeadsTo|hanemmi",
+				"@area/ghatrabur_exit, $LeadsTo|hanemmi",
+				"@area/buruppdai_exit, $LeadsTo|hanemmi",
+				"@area/daiuppbur_exit, $LeadsTo|hanemmi",
+				"@area/cattradai_exit, $LeadsTo|hanemmi",
+				"@area/daitracat_exit, $LeadsTo|hanemmi",
+				"@area/daieasfer_exit, $LeadsTo|hanemmi",
+				"@area/fereasdai_exit, $LeadsTo|hanemmi",
+				"@area/daitragha_exit, $LeadsTo|hanemmi",
+				"@area/ghatradai_exit, $LeadsTo|hanemmi",
+				"@area/daiwesfer_exit, $LeadsTo|hanemmi",
+				"@area/ferwesdai_exit, $LeadsTo|hanemmi",
+				"@area/elutragha_exit, $LeadsTo|hanemmi",
+				"@area/ghatraelu_exit, $LeadsTo|hanemmi",
+				"@area/fertragha_exit, $LeadsTo|hanemmi",
+				"@area/ghatrafer_exit, $LeadsTo|hanemmi",
+				"@area/fertrahan_exit, $LeadsTo|hanemmi",
+				"@area/hantrafer_exit, $LeadsTo|hanemmi",
+				"@area/ghatrahan_exit, $LeadsTo|hanemmi",
+				"@area/hantragha_exit, $LeadsTo|hanemmi",
+				"@area/hantraito_exit, $LeadsTo|hanemmi",
+				"@area/itotrahan_exit, $LeadsTo|hanemmi"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fertrahan_entry",
+			"access_rules": [ 
+				"$IsStart|fer|map|c, gravity, screw, wave",
+				"$IsStart|fer|nav|c, gravity, screw, wave",
+				"$IsStart|fer|sav|c, $OpenWave, wave",
+				"$IsStart|fer|sav|e, morph, storm, gravity, screw, wave",
+				"@area/daieasfer, spin, morph, @tech/shutter, magnet, speed, gravity, screw, $OpenPlasma, wave", 
+				"@area/daieasfer, spin, morph, @tech/shutter, grapple, speed, gravity, screw, $OpenPlasma, wave", 
+				"@area/daiwesfer, morph, gravity, screw, $OpenPlasma, wave",
+				"@area/ghatrafer, gravity, screw, wave",
+				"@area/hantrafer",
+				"@area/burcyafer, morph, pbomb, gravity, screw, wave"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "fertrahan_exit",
+			"access_rules": [ 
+				"@area/fertrahan_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantrafer",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|fercentral",
+				"@area/burtraart_exit, $LeadsTo|fercentral",
+				"@area/arttracat_exit, $LeadsTo|fercentral",
+				"@area/cattraart_exit, $LeadsTo|fercentral",
+				"@area/arttradai_exit, $LeadsTo|fercentral",
+				"@area/daitraart_exit, $LeadsTo|fercentral",
+				"@area/burlowdai_exit, $LeadsTo|fercentral",
+				"@area/dailowbur_exit, $LeadsTo|fercentral",
+				"@area/burtragha_exit, $LeadsTo|fercentral",
+				"@area/ghatrabur_exit, $LeadsTo|fercentral",
+				"@area/buruppdai_exit, $LeadsTo|fercentral",
+				"@area/daiuppbur_exit, $LeadsTo|fercentral",
+				"@area/cattradai_exit, $LeadsTo|fercentral",
+				"@area/daitracat_exit, $LeadsTo|fercentral",
+				"@area/daieasfer_exit, $LeadsTo|fercentral",
+				"@area/fereasdai_exit, $LeadsTo|fercentral",
+				"@area/daitragha_exit, $LeadsTo|fercentral",
+				"@area/ghatradai_exit, $LeadsTo|fercentral",
+				"@area/daiwesfer_exit, $LeadsTo|fercentral",
+				"@area/ferwesdai_exit, $LeadsTo|fercentral",
+				"@area/elutragha_exit, $LeadsTo|fercentral",
+				"@area/ghatraelu_exit, $LeadsTo|fercentral",
+				"@area/fertragha_exit, $LeadsTo|fercentral",
+				"@area/ghatrafer_exit, $LeadsTo|fercentral",
+				"@area/fertrahan_exit, $LeadsTo|fercentral",
+				"@area/hantrafer_exit, $LeadsTo|fercentral",
+				"@area/ghatrahan_exit, $LeadsTo|fercentral",
+				"@area/hantragha_exit, $LeadsTo|fercentral",
+				"@area/hantraito_exit, $LeadsTo|fercentral",
+				"@area/itotrahan_exit, $LeadsTo|fercentral"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantrafer_entry",
+			"access_rules": [ 
+				"$IsStart|han|sav|c, @tech/laybomb, grapple, screw",
+				"@area/fertrahan",
+				"@area/ghatrahan, @tech/laybomb, grapple, screw",
+				"@area/itotrahan, $OpenWave, @tech/laybomb, pbomb, speed, grapple, screw",
+				"@area/itotrahan, $OpenWave, @tech/laybomb, pbomb, screw, grapple, screw",
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantrafer_exit",
+			"access_rules": [ 
+				"@area/hantrafer_entry"
+				],
+			"item_count": 1
+		},
+		// Ghavoran - Transport to Hanubia
+		{
+			"name": "ghatrahan",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|hanbridge",
+				"@area/burtraart_exit, $LeadsTo|hanbridge",
+				"@area/arttracat_exit, $LeadsTo|hanbridge",
+				"@area/cattraart_exit, $LeadsTo|hanbridge",
+				"@area/arttradai_exit, $LeadsTo|hanbridge",
+				"@area/daitraart_exit, $LeadsTo|hanbridge",
+				"@area/burlowdai_exit, $LeadsTo|hanbridge",
+				"@area/dailowbur_exit, $LeadsTo|hanbridge",
+				"@area/burtragha_exit, $LeadsTo|hanbridge",
+				"@area/ghatrabur_exit, $LeadsTo|hanbridge",
+				"@area/buruppdai_exit, $LeadsTo|hanbridge",
+				"@area/daiuppbur_exit, $LeadsTo|hanbridge",
+				"@area/cattradai_exit, $LeadsTo|hanbridge",
+				"@area/daitracat_exit, $LeadsTo|hanbridge",
+				"@area/daieasfer_exit, $LeadsTo|hanbridge",
+				"@area/fereasdai_exit, $LeadsTo|hanbridge",
+				"@area/daitragha_exit, $LeadsTo|hanbridge",
+				"@area/ghatradai_exit, $LeadsTo|hanbridge",
+				"@area/daiwesfer_exit, $LeadsTo|hanbridge",
+				"@area/ferwesdai_exit, $LeadsTo|hanbridge",
+				"@area/elutragha_exit, $LeadsTo|hanbridge",
+				"@area/ghatraelu_exit, $LeadsTo|hanbridge",
+				"@area/fertragha_exit, $LeadsTo|hanbridge",
+				"@area/ghatrafer_exit, $LeadsTo|hanbridge",
+				"@area/fertrahan_exit, $LeadsTo|hanbridge",
+				"@area/hantrafer_exit, $LeadsTo|hanbridge",
+				"@area/ghatrahan_exit, $LeadsTo|hanbridge",
+				"@area/hantragha_exit, $LeadsTo|hanbridge",
+				"@area/hantraito_exit, $LeadsTo|hanbridge",
+				"@area/itotrahan_exit, $LeadsTo|hanbridge"
+				],
+
+			"item_count": 1
+		},
+		{
+			"name": "ghatrahan_entry",
+			"access_rules": [ 
+				"$IsStart|gha|map|c, @tech/laybomb, @tech/advwall, spin, emmi5, ice, $OpenGrapple, screw, @tech/vert",
+				"$IsStart|gha|map|c, @tech/laybomb, @tech/advwall, spin, emmi5, ice, $OpenGrapple, speed",
+				"$IsStart|gha|map|c, @tech/laybomb, magnet, @tech/wbj, emmi5, ice, $OpenGrapple, screw, @tech/vert",
+				"$IsStart|gha|map|c, @tech/laybomb, magnet, @tech/wbj, emmi5, ice, $OpenGrapple, speed",
+				"$IsStart|gha|map|c, @tech/laybomb, grapple, @tech/wbj, emmi5, ice, $OpenGrapple, screw, @tech/vert",
+				"$IsStart|gha|map|c, @tech/laybomb, grapple, @tech/wbj, emmi5, ice, $OpenGrapple, speed",
+				"$IsStart|gha|map|c, @tech/laybomb,	@tech/advwall, gravity, emmi5, ice, $OpenGrapple, screw, @tech/vert",
+				"$IsStart|gha|map|c, @tech/laybomb,	@tech/advwall, gravity, emmi5, ice, $OpenGrapple, speed",
+				"$IsStart|gha|map|c, @tech/laybomb, magnet, gravity, emmi5, ice, $OpenGrapple, screw, @tech/vert",
+				"$IsStart|gha|map|c, @tech/laybomb, magnet, gravity, emmi5, ice, $OpenGrapple, speed",
+				"$IsStart|gha|map|c, @tech/laybomb, grapple, gravity, emmi5, ice, $OpenGrapple, screw, @tech/vert",
+				"$IsStart|gha|map|c, @tech/laybomb, grapple, gravity, emmi5, ice, $OpenGrapple, speed",
+				"$IsStart|gha|map|c, @tech/laybomb, $OpenPlasma, ice, @tech/vert, $OpenGrapple, screw",
+				"$IsStart|gha|map|c, @tech/laybomb, $OpenPlasma, ice, spin, $OpenGrapple, screw",
+				"$IsStart|gha|map|c, @tech/laybomb, $OpenPlasma, ice, spin, $OpenMissile, Screw",
+				"$IsStart|gha|map|c, @tech/laybomb, $OpenPlasma, ice, speed, $OpenMissile",
+				"$IsStart|gha|nav|c",
+//				
+//				
+//				
+//				
+				"$IsStart|gha|sav|c, spin, morph, pbomb, screw, magnet, $OpenGrapple, @tech/vert",
+				"$IsStart|gha|sav|c, spin, morph, pbomb, screw, grapple, $OpenGrapple, @tech/vert",
+				"$IsStart|gha|sav|c, spin, morph, pbomb, screw, magnet, ice, speed",
+				"$IsStart|gha|sav|c, spin, morph, pbomb, screw, grapple, ice, speed",
+				"$IsStart|gha|sav|c, spin, morph, pbomb, gravity, screw, $OpenGrapple, @tech/vert",
+				"$IsStart|gha|sav|c, spin, morph, pbomb, gravity, screw, ice, speed",
+				"$IsStart|gha|sav|c, spin, @tech/laybomb, $OpenMissile, screw, $OpenGrapple, @tech/vert",
+				"$IsStart|gha|sav|c, spin, @tech/laybomb, $OpenMissile, screw, ice, speed",
+				"$IsStart|gha|sav|e, @tech/vert",
+				"@area/burtragha, $OpenGrapple, magnet, grapple, ice, @tech/vert, @tech/laybomb, screw",
+				"@area/burtragha, $OpenGrapple, space, grapple, ice, @tech/laybomb, screw",
+				"@area/burtragha, $OpenPlasma, spin, magnet, @tech/laybomb, ice, @tech/vert, screw, pbomb, $OpenGrapple",
+				"@area/burtragha, $OpenPlasma, spin, magnet, @tech/laybomb, ice, @tech/vert, screw, $OpenMissile, $OpenGrapple",
+				"@area/burtragha, $OpenPlasma, grapple, @tech/laybomb, ice, @tech/vert, screw, $OpenMissile, $OpenGrapple",
+				"@area/daitragha, $OpenSuper, grapple, @tech/chute, screw, $OpenGrapple, ice, @tech/vert, magnet",
+				"@area/daitragha, $OpenSuper, grapple, @tech/chute, screw, $OpenGrapple, ice, @tech/vert",
+				"@area/daitragha, $OpenSuper, grapple, @tech/chute, screw, $OpenGrapple, ice, @tech/vert, spin",
+				"@area/elutragha, $OpenGrapple, $OpenSuper, magnet, @tech/chute, ice, @tech/vert, screw, pbomb, $OpenGrapple",
+				"@area/fertragha, ice, $OpenMissile, grapple, @tech/laybomb, screw, $OpenGrapple, @tech/vert",
+				"@area/fertragha, ice, $OpenMissile, grapple, @tech/laybomb, speed",
+				"@area/hantragha",
+				"@area/catoragha, $OpenCharge, @tech/laybomb, ice, screw, $OpenGrapple, @tech/vert",
+				"@area/catoragha, $OpenCharge, @tech/laybomb, ice, speed",
+				"@area/burgregha, screw, morph, spin, magnet, $OpenGrapple, @tech/vert",
+				"@area/burgregha, screw, morph, spin, grapple, $OpenGrapple, @tech/vert",
+				"@area/burgregha, screw, morph, spin, @tech/wbj, $OpenGrapple, @tech/vert",
+				"@area/burgregha, screw, morph, gravity, $OpenGrapple, @tech/vert",
+				"@area/burgregha, morph, pbomb, spin, $OpenMissile, @tech/laybomb, screw, @tech/vert"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "ghatrahan_exit",
+			"access_rules": [ 
+				"@area/ghatrahan_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantragha",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|ghagolzuna",
+				"@area/burtraart_exit, $LeadsTo|ghagolzuna",
+				"@area/arttracat_exit, $LeadsTo|ghagolzuna",
+				"@area/cattraart_exit, $LeadsTo|ghagolzuna",
+				"@area/arttradai_exit, $LeadsTo|ghagolzuna",
+				"@area/daitraart_exit, $LeadsTo|ghagolzuna",
+				"@area/burlowdai_exit, $LeadsTo|ghagolzuna",
+				"@area/dailowbur_exit, $LeadsTo|ghagolzuna",
+				"@area/burtragha_exit, $LeadsTo|ghagolzuna",
+				"@area/ghatrabur_exit, $LeadsTo|ghagolzuna",
+				"@area/buruppdai_exit, $LeadsTo|ghagolzuna",
+				"@area/daiuppbur_exit, $LeadsTo|ghagolzuna",
+				"@area/cattradai_exit, $LeadsTo|ghagolzuna",
+				"@area/daitracat_exit, $LeadsTo|ghagolzuna",
+				"@area/daieasfer_exit, $LeadsTo|ghagolzuna",
+				"@area/fereasdai_exit, $LeadsTo|ghagolzuna",
+				"@area/daitragha_exit, $LeadsTo|ghagolzuna",
+				"@area/ghatradai_exit, $LeadsTo|ghagolzuna",
+				"@area/daiwesfer_exit, $LeadsTo|ghagolzuna",
+				"@area/ferwesdai_exit, $LeadsTo|ghagolzuna",
+				"@area/elutragha_exit, $LeadsTo|ghagolzuna",
+				"@area/ghatraelu_exit, $LeadsTo|ghagolzuna",
+				"@area/fertragha_exit, $LeadsTo|ghagolzuna",
+				"@area/ghatrafer_exit, $LeadsTo|ghagolzuna",
+				"@area/fertrahan_exit, $LeadsTo|ghagolzuna",
+				"@area/hantrafer_exit, $LeadsTo|ghagolzuna",
+				"@area/ghatrahan_exit, $LeadsTo|ghagolzuna",
+				"@area/hantragha_exit, $LeadsTo|ghagolzuna",
+				"@area/hantraito_exit, $LeadsTo|ghagolzuna",
+				"@area/itotrahan_exit, $LeadsTo|ghagolzuna"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantragha_entry",
+			"access_rules": [ 
+				"$IsStart|han|sav|c",
+				"@area/fertrahan, @tech/laybomb, space, screw",
+				"@area/ghatrahan",
+				"@area/itotrahan, $OpenWave, morph, screw, pbomb",
+				"@area/itotrahan, $OpenWave, morph, speed, pbomb"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantragha_exit",
+			"access_rules": [ 
+				"@area/hantragha_entry"
+				],
+			"item_count": 1
+		},
+		// Hanubia - Transport to Itorash
+		{
+			"name": "hantraito",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|intotranspo",
+				"@area/burtraart_exit, $LeadsTo|intotranspo",
+				"@area/arttracat_exit, $LeadsTo|intotranspo",
+				"@area/cattraart_exit, $LeadsTo|intotranspo",
+				"@area/arttradai_exit, $LeadsTo|intotranspo",
+				"@area/daitraart_exit, $LeadsTo|intotranspo",
+				"@area/burlowdai_exit, $LeadsTo|intotranspo",
+				"@area/dailowbur_exit, $LeadsTo|intotranspo",
+				"@area/burtragha_exit, $LeadsTo|intotranspo",
+				"@area/ghatrabur_exit, $LeadsTo|intotranspo",
+				"@area/buruppdai_exit, $LeadsTo|intotranspo",
+				"@area/daiuppbur_exit, $LeadsTo|intotranspo",
+				"@area/cattradai_exit, $LeadsTo|intotranspo",
+				"@area/daitracat_exit, $LeadsTo|intotranspo",
+				"@area/daieasfer_exit, $LeadsTo|intotranspo",
+				"@area/fereasdai_exit, $LeadsTo|intotranspo",
+				"@area/daitragha_exit, $LeadsTo|intotranspo",
+				"@area/ghatradai_exit, $LeadsTo|intotranspo",
+				"@area/daiwesfer_exit, $LeadsTo|intotranspo",
+				"@area/ferwesdai_exit, $LeadsTo|intotranspo",
+				"@area/elutragha_exit, $LeadsTo|intotranspo",
+				"@area/ghatraelu_exit, $LeadsTo|intotranspo",
+				"@area/fertragha_exit, $LeadsTo|intotranspo",
+				"@area/ghatrafer_exit, $LeadsTo|intotranspo",
+				"@area/fertrahan_exit, $LeadsTo|intotranspo",
+				"@area/hantrafer_exit, $LeadsTo|intotranspo",
+				"@area/ghatrahan_exit, $LeadsTo|intotranspo",
+				"@area/hantragha_exit, $LeadsTo|intotranspo",
+				"@area/hantraito_exit, $LeadsTo|intotranspo",
+				"@area/itotrahan_exit, $LeadsTo|intotranspo"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantraito_entry",
+			"access_rules": [ 
+				"$IsStart|han|sav|c, morph, pbomb, speed",
+				"$IsStart|han|sav|c, morph, pbomb, @tech/vert, screw",
+				"@area/fertrahan, morph, space, screw, @tech/laybomb, pbomb, speed",
+				"@area/fertrahan, morph, space, screw, @tech/laybomb, pbomb, @tech/vert, screw",
+				"@area/ghatrahan, morph, pbomb, speed",
+				"@area/ghatrahan, morph, pbomb, @tech/vert, screw",
+				"@area/itotrahan"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "hantraito_exit",
+			"access_rules": [ 
+				"@area/hantraito_entry"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "itotrahan",
+			"access_rules": [ 
+				"@area/arttrabur_exit, $LeadsTo|hanelitech",
+				"@area/burtraart_exit, $LeadsTo|hanelitech",
+				"@area/arttracat_exit, $LeadsTo|hanelitech",
+				"@area/cattraart_exit, $LeadsTo|hanelitech",
+				"@area/arttradai_exit, $LeadsTo|hanelitech",
+				"@area/daitraart_exit, $LeadsTo|hanelitech",
+				"@area/burlowdai_exit, $LeadsTo|hanelitech",
+				"@area/dailowbur_exit, $LeadsTo|hanelitech",
+				"@area/burtragha_exit, $LeadsTo|hanelitech",
+				"@area/ghatrabur_exit, $LeadsTo|hanelitech",
+				"@area/buruppdai_exit, $LeadsTo|hanelitech",
+				"@area/daiuppbur_exit, $LeadsTo|hanelitech",
+				"@area/cattradai_exit, $LeadsTo|hanelitech",
+				"@area/daitracat_exit, $LeadsTo|hanelitech",
+				"@area/daieasfer_exit, $LeadsTo|hanelitech",
+				"@area/fereasdai_exit, $LeadsTo|hanelitech",
+				"@area/daitragha_exit, $LeadsTo|hanelitech",
+				"@area/ghatradai_exit, $LeadsTo|hanelitech",
+				"@area/daiwesfer_exit, $LeadsTo|hanelitech",
+				"@area/ferwesdai_exit, $LeadsTo|hanelitech",
+				"@area/elutragha_exit, $LeadsTo|hanelitech",
+				"@area/ghatraelu_exit, $LeadsTo|hanelitech",
+				"@area/fertragha_exit, $LeadsTo|hanelitech",
+				"@area/ghatrafer_exit, $LeadsTo|hanelitech",
+				"@area/fertrahan_exit, $LeadsTo|hanelitech",
+				"@area/hantrafer_exit, $LeadsTo|hanelitech",
+				"@area/ghatrahan_exit, $LeadsTo|hanelitech",
+				"@area/hantragha_exit, $LeadsTo|hanelitech",
+				"@area/hantraito_exit, $LeadsTo|hanelitech",
+				"@area/itotrahan_exit, $LeadsTo|hanelitech"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "itotrahan_entry",
+			"access_rules": [ 
+				"$IsStart|ito|nav|c",
+				"@area/hantraito"
+				],
+			"item_count": 1
+		},
+		{
+			"name": "itotrahan_exit",
+			"access_rules": [ 
+				"@area/itotrahan_entry"
+				],
+			"item_count": 1
+		},
+		// Artaria  - Red Teleport to Cataris
+		{
+			"name": "artredcat",
+			"access_rules": [ 
+				"$IsStart|art|int|c",
+				"$IsStart|art|map|c",
+				"$IsStart|art|nav|n",
+				"$IsStart|art|nav|s",
+				"$IsStart|art|sav|e",
+				"$IsStart|art|sav|n",
+				"$IsStart|art|sav|s",
+				"$IsStart|art|sav|w",
+				"@area/burtraart",
+				"@area/cattraart",
+				"@area/daitraart",
+				"@area/catredart",
+				"@area/daiyelart",
+				"@area/catbluart"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "catredart",
+			"access_rules": [ 
+				"$IsStart|cat|map|c",
+				"$IsStart|cat|nav|n",
+				"$IsStart|cat|nav|s",
+				"$IsStart|cat|sav|e",
+				"$IsStart|cat|sav|w",
+				"@area/arttracat",
+				"@area/daitracat",
+				"@area/artredcat",
+				"@area/artblucat",
+				"@area/daipurcat"
+				],
+			"item_count": 1
+			},
+		// Artaria - Yellow Teleport to Dairon
+		{
+			"name": "artyeldai",
+			"access_rules": [ 
+				"$IsStart|art|int|c",
+				"$IsStart|art|map|c",
+				"$IsStart|art|nav|n",
+				"$IsStart|art|nav|s",
+				"$IsStart|art|sav|e",
+				"$IsStart|art|sav|n",
+				"$IsStart|art|sav|s",
+				"$IsStart|art|sav|w",
+				"@area/burtraart",
+				"@area/cattraart",
+				"@area/daitraart",
+				"@area/catredart",
+				"@area/daiyelart",
+				"@area/catbluart"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "daiyelart",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+			},
+		// Artaria - Blue Teleport to Cataris
+		{
+			"name": "artblucat",
+			"access_rules": [ 
+				"$IsStart|art|int|c",
+				"$IsStart|art|map|c",
+				"$IsStart|art|nav|n",
+				"$IsStart|art|nav|s",
+				"$IsStart|art|sav|e",
+				"$IsStart|art|sav|n",
+				"$IsStart|art|sav|s",
+				"$IsStart|art|sav|w",
+				"@area/burtraart",
+				"@area/cattraart",
+				"@area/daitraart",
+				"@area/catredart",
+				"@area/daiyelart",
+				"@area/catbluart"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "catbluart",
+			"access_rules": [ 
+				"$IsStart|cat|map|c",
+				"$IsStart|cat|nav|n",
+				"$IsStart|cat|nav|s",
+				"$IsStart|cat|sav|e",
+				"$IsStart|cat|sav|w",
+				"@area/arttracat",
+				"@area/daitracat",
+				"@area/artredcat",
+				"@area/artblucat",
+				"@area/daipurcat"
+				],
+			"item_count": 1
+			},
+		// Cataris - Purple Teleport to Dairon
+		{
+			"name": "catpurdai",
+			"access_rules": [ 
+				"$IsStart|cat|map|c",
+				"$IsStart|cat|nav|n",
+				"$IsStart|cat|nav|s",
+				"$IsStart|cat|sav|e",
+				"$IsStart|cat|sav|w",
+				"@area/arttracat",
+				"@area/daitracat",
+				"@area/artredcat",
+				"@area/artblucat",
+				"@area/daipurcat"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "daipurcat",
+			"access_rules": [ 
+				"$IsStart|dai|map|c",
+				"$IsStart|dai|nav|n",
+				"$IsStart|dai|nav|s",
+				"$IsStart|dai|sav|e",
+				"$IsStart|dai|sav|w",
+				"@area/arttradai",
+				"@area/burlowdai",
+				"@area/buruppdai",
+				"@area/cattradai",
+				"@area/fereasdai",
+				"@area/ghatradai",
+				"@area/ferwesdai",
+				"@area/artyeldai",
+				"@area/catpurdai"
+				],
+			"item_count": 1
+			},
+		// Cataris - Orange Teleport to Ghavoran
+		{
+			"name": "catoragha",
+			"access_rules": [ 
+				"$IsStart|cat|map|c",
+				"$IsStart|cat|nav|n",
+				"$IsStart|cat|nav|s",
+				"$IsStart|cat|sav|e",
+				"$IsStart|cat|sav|w",
+				"@area/arttracat",
+				"@area/daitracat",
+				"@area/artredcat",
+				"@area/artblucat",
+				"@area/daipurcat"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "ghaoracat",
+			"access_rules": [ 
+				"$IsStart|gha|map|c",
+				"$IsStart|gha|nav|c",
+				"$IsStart|gha|sav|c",
+				"$IsStart|gha|sav|e",
+				"@area/burtragha",
+				"@area/daitragha",
+				"@area/elutragha",
+				"@area/fertragha",
+				"@area/hantragha",
+				"@area/catoragha",
+				"@area/burgregha"
+				],
+			"item_count": 1
+			},
+		// Ghavoran - Green Teleport to Burenia
+		{
+			"name": "ghagrebur",
+			"access_rules": [ 
+				"$IsStart|gha|map|c",
+				"$IsStart|gha|nav|c",
+				"$IsStart|gha|sav|c",
+				"$IsStart|gha|sav|e",
+				"@area/burtragha",
+				"@area/daitragha",
+				"@area/elutragha",
+				"@area/fertragha",
+				"@area/hantragha",
+				"@area/catoragha",
+				"@area/burgregha"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "burgregha",
+			"access_rules": [ 
+				"$IsStart|bur|map|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|sav|c",
+				"$IsStart|bur|sav|n",
+				"$IsStart|bur|sav|s",
+				"@area/arttrabur",
+				"@area/dailowbur",
+				"@area/ghatrabur",
+				"@area/daiuppbur",
+				"@area/ghagrebur",
+				"@area/fercyabur"
+				],
+			"item_count": 1
+			},
+		// Burenia - Cyan Teleport to Ferenia
+		{
+			"name": "burcyafer",
+			"access_rules": [ 
+				"$IsStart|bur|map|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|nav|c",
+				"$IsStart|bur|sav|c",
+				"$IsStart|bur|sav|n",
+				"$IsStart|bur|sav|s",
+				"@area/arttrabur",
+				"@area/dailowbur",
+				"@area/ghatrabur",
+				"@area/daiuppbur",
+				"@area/ghagrebur",
+				"@area/fercyabur"
+				],
+			"item_count": 1
+			},
+		{
+			"name": "fercyabur",
+			"access_rules": [ 
+				"$IsStart|fer|map|c",
+				"$IsStart|fer|nav|c",
+				"$IsStart|fer|sav|c",
+				"$IsStart|fer|sav|e",
+				"@area/daieasfer",
+				"@area/daiwesfer",
+				"@area/ghatrafer",
+				"@area/hantrafer",
+				"@area/burcyafer"
+				],
+			"item_count": 1
+			}
+		]
+	},
+
+	// Door Locks
+	{
+		"name": "lock",
+		"sections": [
+		{
+			"name": "beamdoor",
+			"access_rules": [ "" ],
+			"item_count": 1
+		},
+		{
+			"name": "chargedoor",
+			"access_rules": [ "charge" ],
+			"item_count": 1
+		},
+		{
+			"name": "plasmadoor",
+			"access_rules": [ "plasma" ],
+			"item_count": 1
+		},
+		{
+			"name": "wavedoor",
+			"access_rules": [ "wave" ],
+			"item_count": 1
+		},
+		{
+			"name": "missiledoor",
+			"access_rules": [ "" ],
+			"item_count": 1
+		},
+		{
+			"name": "superdoor",
+			"access_rules": [ "super" ],
+			"item_count": 1
+		},
+		{
+			"name": "icedoor",
+			"access_rules": [ "ice" ],
+			"item_count": 1
+		},
+		{
+			"name": "stormdoor",
+			"access_rules": [ "storm" ],
+			"item_count": 1
+		},
+		{
+			"name": "bombdoor",
+			"access_rules": [ "morph, bomb" ],
+			"item_count": 1
+		},
+		{
+			"name": "crossdoor",
+			"access_rules": [ "morph, cross" ],
+			"item_count": 1
+		},
+		{
+			"name": "pbombdoor",
+			"access_rules": [ "morph, pbomb" ],
+			"item_count": 1
+		},
+		{
+			"name": "grappledoor",
+			"access_rules": [ "grapple" ],
+			"item_count": 1
+		},
+		{
+			"name": "cloakdoor",
+			"access_rules": [ "cloak" ],
+			"item_count": 1
+		}
+		]
+	}
+]
